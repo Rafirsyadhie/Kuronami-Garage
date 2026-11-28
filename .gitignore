@@ -1,0 +1,15 @@
+node_modules
+dist
+*.local
+.evidence
+.image-cache
+.font-src
+npm-debug.log*
+
+# editor / agent tooling installed in this folder, not part of the site
+.agents
+.claude
+skills-lock.json
+.vscode/*
+!.vscode/extensions.json
+.DS_Store

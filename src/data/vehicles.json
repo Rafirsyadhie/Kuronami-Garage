@@ -1,0 +1,1689 @@
+[
+  {
+    "id": "kg-001",
+    "archiveNo": 1,
+    "slug": "nissan-skyline-gt-r-bnr32",
+    "brand": "nissan",
+    "model": "Skyline GT-R",
+    "variant": "",
+    "fullName": "Nissan Skyline GT-R",
+    "year": 1992,
+    "productionYears": "1989–1994",
+    "generation": "R32, eighth-generation Skyline",
+    "chassisCode": "BNR32",
+    "engine": {
+      "code": "RB26DETT",
+      "layout": "Inline-six, DOHC 24-valve",
+      "aspiration": "Twin-turbo",
+      "displacementCc": 2568
+    },
+    "power": {
+      "ps": 280,
+      "rpm": "6,800",
+      "rating": "net"
+    },
+    "torque": {
+      "nm": 353,
+      "rpm": "4,400",
+      "rating": "net"
+    },
+    "transmission": {
+      "type": "Manual",
+      "gears": 5
+    },
+    "drivetrain": "AWD",
+    "drivetrainNote": "ATTESA E-TS",
+    "engineLocation": "Front",
+    "bodyStyle": "2-door coupé",
+    "fuel": "Petrol",
+    "market": "Japan",
+    "description": "The car that brought the GT-R badge back after sixteen years, then made Group A racing its own. A twin-turbo straight-six built with the rulebook in mind, and an all-wheel-drive system that only woke the front axle when the rear tyres asked for help.",
+    "history": [
+      "Nissan had not sold a Skyline GT-R since the KPGC110 of 1973. When the badge returned on the R32 in 1989, it arrived with a clear purpose: to win the Group A class of the All Japan Touring Car Championship.",
+      "The RB26DETT's 2,568 cc capacity was set by the regulations. Group A multiplied turbocharged displacement by 1.7, and that figure placed the GT-R in the class whose weight and tyre limits suited a four-wheel-drive car. In racing trim the engine made far more than the road car's 280 PS.",
+      "The R32 went on to win every one of the 29 JTC races it entered between 1990 and 1993. In Australia it won the Bathurst 1000 in 1991 and 1992, and the local press gave it the nickname that stuck: Godzilla."
+    ],
+    "generationNotes": "R32 is the eighth-generation Skyline (1989–1994). The GT-R sat above the rear-drive GTS-t Type M. Factory variants included the lighter N1 for Group N racing, and the V-Spec and V-Spec II with larger Brembo brakes.",
+    "annotations": [
+      "ATTESA E-TS runs the car in rear-wheel drive and sends torque forward only when the rear wheels slip.",
+      "Super HICAS steers the rear wheels by a small angle for stability at speed.",
+      "280 PS was the industry's voluntary ceiling when the car was launched."
+    ],
+    "specifications": [
+      {
+        "label": "Drive system",
+        "value": "ATTESA E-TS electronic torque split"
+      },
+      {
+        "label": "Steering",
+        "value": "Super HICAS four-wheel steering"
+      }
+    ],
+    "collections": [
+      "golden-era",
+      "street-legends"
+    ],
+    "image": "bnr32-1",
+    "gallery": [
+      "bnr32-2",
+      "bnr32-3"
+    ],
+    "feature": "cover",
+    "availability": "on-floor"
+  },
+  {
+    "id": "kg-002",
+    "archiveNo": 2,
+    "slug": "nissan-skyline-gt-r-v-spec-ii-bnr34",
+    "brand": "nissan",
+    "model": "Skyline GT-R",
+    "variant": "V-Spec II",
+    "fullName": "Nissan Skyline GT-R V-Spec II",
+    "year": 2001,
+    "productionYears": "1999–2002",
+    "generation": "R34, tenth-generation Skyline",
+    "chassisCode": "BNR34",
+    "engine": {
+      "code": "RB26DETT",
+      "layout": "Inline-six, DOHC 24-valve",
+      "aspiration": "Twin-turbo",
+      "displacementCc": 2568
+    },
+    "power": {
+      "ps": 280,
+      "rpm": "6,800",
+      "rating": "net"
+    },
+    "torque": {
+      "nm": 392,
+      "rpm": "4,400",
+      "rating": "net"
+    },
+    "transmission": {
+      "type": "Manual",
+      "gears": 6,
+      "name": "Getrag six-speed"
+    },
+    "drivetrain": "AWD",
+    "drivetrainNote": "ATTESA E-TS Pro",
+    "engineLocation": "Front",
+    "bodyStyle": "2-door coupé",
+    "fuel": "Petrol",
+    "market": "Japan",
+    "description": "The last GT-R to carry the Skyline name, and the most developed version of the RB26 formula. Shorter, stiffer and more aerodynamically serious than the R33, with a carbon-fibre bonnet on the V-Spec II.",
+    "history": [
+      "Nissan shortened the wheelbase and stiffened the body for the R34, and gave the RB26DETT its strongest torque figure, 40.0 kgf·m, while power stayed at the agreed 280 PS.",
+      "V-Spec models added ATTESA E-TS Pro, with an active limited-slip differential at the rear, plus a front diffuser and an adjustable rear wing designed to produce real downforce. The V-Spec II of 2000 added a carbon-fibre bonnet.",
+      "Production ended in 2002 as tightening emissions rules caught up with the RB26. The next GT-R, launched in 2007, dropped the Skyline name entirely."
+    ],
+    "generationNotes": "R34 is the tenth-generation Skyline; the GT-R was built from 1999 to 2002. Variants included the standard car, V-Spec, V-Spec II, M-Spec and the late Nür editions named after the Nürburgring.",
+    "annotations": [
+      "A Getrag six-speed manual, a first for the GT-R.",
+      "ATTESA E-TS Pro adds an active rear limited-slip differential.",
+      "A multi-function display on the dash reads out boost pressure and temperatures."
+    ],
+    "specifications": [
+      {
+        "label": "Drive system",
+        "value": "ATTESA E-TS Pro with active rear LSD"
+      },
+      {
+        "label": "Bonnet",
+        "value": "Carbon fibre (V-Spec II)"
+      }
+    ],
+    "collections": [
+      "golden-era",
+      "street-legends"
+    ],
+    "image": "bnr34-1",
+    "gallery": [
+      "bnr34-2",
+      "bnr34-3"
+    ],
+    "availability": "on-floor"
+  },
+  {
+    "id": "kg-003",
+    "archiveNo": 3,
+    "slug": "nissan-silvia-spec-r-s15",
+    "brand": "nissan",
+    "model": "Silvia",
+    "variant": "Spec-R Aero",
+    "fullName": "Nissan Silvia Spec-R Aero",
+    "year": 1999,
+    "productionYears": "1999–2002",
+    "generation": "S15, seventh-generation Silvia",
+    "chassisCode": "S15",
+    "engine": {
+      "code": "SR20DET",
+      "layout": "Inline-four, DOHC 16-valve",
+      "aspiration": "Turbo",
+      "displacementCc": 1998
+    },
+    "power": {
+      "ps": 250,
+      "rpm": "6,400",
+      "rating": "net"
+    },
+    "torque": {
+      "nm": 275,
+      "rpm": "4,800",
+      "rating": "net"
+    },
+    "transmission": {
+      "type": "Manual",
+      "gears": 6
+    },
+    "drivetrain": "RWD",
+    "engineLocation": "Front",
+    "bodyStyle": "2-door coupé",
+    "fuel": "Petrol",
+    "market": "Japan",
+    "description": "The final Silvia, and the most powerful. A compact turbocharged coupé with a six-speed gearbox and rear-wheel drive, which made it a drift-competition staple almost as soon as it left the showroom.",
+    "history": [
+      "The S15 was the last car to wear the Silvia name. Nissan brought it back to a compact, under-1,700 mm-wide footprint after the larger S14, and gave the turbocharged Spec-R the line's first six-speed manual.",
+      "With 250 PS from the SR20DET, a limited-slip differential and a stiff shell, it became a favourite of drift drivers in Japan and abroad.",
+      "Production ended in 2002, closing a line of front-engine, rear-drive Nissan coupés that began with the first Silvia in 1965."
+    ],
+    "generationNotes": "S15 (1999–2002) is the seventh and final Silvia generation. The range split between the naturally aspirated Spec-S and the turbocharged Spec-R, each offered with Aero (rear wing) and comfort packages.",
+    "annotations": [
+      "SR20DET turbo four: 250 PS, the most of any Silvia.",
+      "The first six-speed manual in the Silvia line.",
+      "Front engine and rear drive, the layout drift drivers look for."
+    ],
+    "specifications": [
+      {
+        "label": "Aero package",
+        "value": "Rear wing and side skirts"
+      }
+    ],
+    "collections": [
+      "golden-era",
+      "street-legends"
+    ],
+    "image": "s15-1",
+    "gallery": [
+      "s15-2",
+      "s15-3"
+    ],
+    "availability": "arriving"
+  },
+  {
+    "id": "kg-004",
+    "archiveNo": 4,
+    "slug": "nissan-skyline-2000gt-r-kpgc10",
+    "brand": "nissan",
+    "model": "Skyline 2000GT-R",
+    "variant": "Hardtop",
+    "fullName": "Nissan Skyline 2000GT-R Hardtop",
+    "year": 1970,
+    "productionYears": "1969–1972",
+    "generation": "C10, third-generation Skyline (Hakosuka)",
+    "chassisCode": "KPGC10",
+    "engine": {
+      "code": "S20",
+      "layout": "Inline-six, DOHC 24-valve",
+      "aspiration": "Naturally aspirated, triple carburettors",
+      "displacementCc": 1989
+    },
+    "power": {
+      "ps": 160,
+      "rpm": "7,000",
+      "rating": "gross"
+    },
+    "torque": {
+      "nm": 177,
+      "rpm": "5,600",
+      "rating": "gross"
+    },
+    "transmission": {
+      "type": "Manual",
+      "gears": 5
+    },
+    "drivetrain": "RWD",
+    "engineLocation": "Front",
+    "bodyStyle": "2-door hardtop",
+    "fuel": "Petrol",
+    "market": "Japan",
+    "description": "The original GT-R. A boxy family Skyline fitted with a twin-cam, 24-valve straight-six descended from a racing prototype, and the touring-car record that made the badge mean something.",
+    "history": [
+      "The first Skyline GT-R arrived in 1969 as a four-door saloon, the PGC10. The two-door hardtop, KPGC10, followed in late 1970 with a shorter wheelbase and the riveted wheel-arch extensions that define it.",
+      "Its S20 engine had little in common with the single-cam sixes in lesser Skylines: twin overhead camshafts, four valves per cylinder and three twin-choke carburettors, developed from the GR8 engine of the Prince R380 racing prototype.",
+      "In domestic touring-car racing the GT-R is usually credited with 50 victories between 1969 and 1972. Enthusiasts nicknamed the boxy C10 \"Hakosuka\", from hako (box) and Skyline."
+    ],
+    "generationNotes": "C10 (1968–1972) is the third-generation Skyline and the first launched after Prince merged with Nissan in 1966. The GT-R came as the PGC10 saloon (1969) and the KPGC10 hardtop (1970–1972).",
+    "annotations": [
+      "S20: twin cams and 24 valves in 1969.",
+      "Riveted over-fenders on the hardtop.",
+      "Figures are gross, as Japanese catalogues listed them at the time."
+    ],
+    "specifications": [
+      {
+        "label": "Induction",
+        "value": "Three twin-choke carburettors"
+      }
+    ],
+    "collections": [
+      "timeless-machines",
+      "rare-forms"
+    ],
+    "image": "kpgc10-1",
+    "gallery": [
+      "kpgc10-2",
+      "kpgc10-3"
+    ],
+    "availability": "archive"
+  },
+  {
+    "id": "kg-005",
+    "archiveNo": 5,
+    "slug": "nissan-gt-r-premium-edition-r35",
+    "brand": "nissan",
+    "model": "GT-R",
+    "variant": "Premium Edition",
+    "fullName": "Nissan GT-R Premium Edition",
+    "year": 2017,
+    "productionYears": "2007–2025",
+    "generation": "R35, first standalone GT-R",
+    "chassisCode": "R35",
+    "engine": {
+      "code": "VR38DETT",
+      "layout": "V6, DOHC 24-valve",
+      "aspiration": "Twin-turbo",
+      "displacementCc": 3799
+    },
+    "power": {
+      "ps": 570,
+      "rpm": "6,800",
+      "rating": "net"
+    },
+    "torque": {
+      "nm": 637,
+      "rpm": "3,300–5,800",
+      "rating": "net"
+    },
+    "transmission": {
+      "type": "Dual-clutch",
+      "gears": 6,
+      "name": "GR6 rear transaxle"
+    },
+    "drivetrain": "AWD",
+    "drivetrainNote": "ATTESA E-TS",
+    "engineLocation": "Front",
+    "bodyStyle": "2-door coupé",
+    "fuel": "Petrol",
+    "market": "Japan",
+    "description": "The GT-R without the Skyline name: its own platform, a rear transaxle and a hand-built twin-turbo V6. The 2017 update brought a new nose, a reworked cabin and 570 PS.",
+    "history": [
+      "The R35 arrived in 2007 as the first GT-R sold without the Skyline name and the first built on its own platform. Its rear-mounted transaxle combines a six-speed dual-clutch gearbox with the transfer case, which let Nissan balance the car's weight with the engine up front.",
+      "Each VR38DETT engine is assembled by a single technician, or takumi, in a clean room at Nissan's Yokohama plant, and carries a plate with that person's name.",
+      "Nissan revised the car almost every year. The 2017 model brought a reshaped nose with a larger grille, a new interior and 570 PS in Japanese specification."
+    ],
+    "generationNotes": "R35 (2007–2025) is the first standalone GT-R. Output rose from 480 PS at launch to 570 PS for standard cars from 2017; NISMO versions went further.",
+    "annotations": [
+      "Rear transaxle: gearbox and transfer case sit behind the cabin.",
+      "Every engine is assembled by hand by one takumi.",
+      "570 PS from the 2017 model year, roughly double the old 280 PS ceiling."
+    ],
+    "specifications": [
+      {
+        "label": "Gearbox location",
+        "value": "Rear transaxle"
+      }
+    ],
+    "collections": [
+      "new-blood"
+    ],
+    "image": "r35-1",
+    "gallery": [
+      "r35-2",
+      "r35-3"
+    ],
+    "availability": "on-floor"
+  },
+  {
+    "id": "kg-006",
+    "archiveNo": 6,
+    "slug": "toyota-supra-rz-jza80",
+    "brand": "toyota",
+    "model": "Supra",
+    "variant": "RZ",
+    "fullName": "Toyota Supra RZ",
+    "year": 1994,
+    "productionYears": "1993–2002",
+    "generation": "A80, fourth-generation Supra",
+    "chassisCode": "JZA80",
+    "engine": {
+      "code": "2JZ-GTE",
+      "layout": "Inline-six, DOHC 24-valve",
+      "aspiration": "Sequential twin-turbo",
+      "displacementCc": 2997
+    },
+    "power": {
+      "ps": 280,
+      "rpm": "5,600",
+      "rating": "net"
+    },
+    "torque": {
+      "nm": 431,
+      "rpm": "3,600",
+      "rating": "net"
+    },
+    "transmission": {
+      "type": "Manual",
+      "gears": 6,
+      "name": "Getrag V160"
+    },
+    "drivetrain": "RWD",
+    "engineLocation": "Front",
+    "bodyStyle": "3-door liftback coupé",
+    "fuel": "Petrol",
+    "market": "Japan",
+    "description": "Toyota's 1990s flagship sports car: a 3.0-litre straight-six with two turbochargers working in sequence, a six-speed manual developed with Getrag, and an iron block that tuners still trust with far more than the catalogue figure.",
+    "history": [
+      "Toyota launched the fourth-generation Supra in 1993 with a new 3.0-litre straight-six, the 2JZ-GTE. Its two turbochargers worked in sequence, the second joining at higher revs, for strong response low down and a long pull at the top.",
+      "The RZ paired that engine with a six-speed manual developed with Getrag. Output was held to 280 PS in line with the industry agreement of the time, but the cast-iron block proved able to take much more, which is why tuners still favour it.",
+      "Japanese sales ended in 2002. When the name returned in 2019, the new Supra was developed jointly with BMW."
+    ],
+    "generationNotes": "A80 (1993–2002) is the fourth Supra generation. In Japan it came as the naturally aspirated SZ and SZ-R and the twin-turbo RZ and GZ; a 1997 update added VVT-i.",
+    "annotations": [
+      "Sequential twin turbochargers on the 2JZ-GTE.",
+      "Getrag six-speed manual in the RZ.",
+      "An iron-block straight-six known for its tuning headroom."
+    ],
+    "specifications": [
+      {
+        "label": "Turbocharging",
+        "value": "Two turbochargers in sequence"
+      }
+    ],
+    "collections": [
+      "golden-era",
+      "street-legends"
+    ],
+    "image": "jza80-1",
+    "gallery": [
+      "jza80-2",
+      "jza80-3"
+    ],
+    "availability": "on-floor"
+  },
+  {
+    "id": "kg-007",
+    "archiveNo": 7,
+    "slug": "toyota-sprinter-trueno-gt-apex-ae86",
+    "brand": "toyota",
+    "model": "Sprinter Trueno",
+    "variant": "GT-APEX",
+    "fullName": "Toyota Sprinter Trueno GT-APEX",
+    "year": 1983,
+    "productionYears": "1983–1987",
+    "generation": "AE86, rear-drive coupé of the fifth-generation Corolla family",
+    "chassisCode": "AE86",
+    "engine": {
+      "code": "4A-GEU",
+      "layout": "Inline-four, DOHC 16-valve",
+      "aspiration": "Naturally aspirated",
+      "displacementCc": 1587
+    },
+    "power": {
+      "ps": 130,
+      "rpm": "6,600",
+      "rating": "gross"
+    },
+    "torque": {
+      "nm": 149,
+      "rpm": "5,200",
+      "rating": "gross"
+    },
+    "transmission": {
+      "type": "Manual",
+      "gears": 5
+    },
+    "drivetrain": "RWD",
+    "engineLocation": "Front",
+    "bodyStyle": "3-door hatchback coupé",
+    "fuel": "Petrol",
+    "market": "Japan",
+    "description": "A light, rev-happy, rear-drive coupé that should have been a footnote and became a legend instead. The pop-up-headlamp Trueno is the face most people picture when they hear \"eight-six\".",
+    "history": [
+      "When Toyota moved the 1983 Corolla range to front-wheel drive, the sporting Levin and Sprinter Trueno coupés kept the old rear-drive platform. AE86 is the code for the 1.6-litre twin-cam versions of those cars.",
+      "The 4A-GE engine revved freely, the car weighed little, and the live rear axle was easy to control at the limit. That made it a favourite on Japan's mountain roads and in club racing. Racing driver Keiichi Tsuchiya, known as the Drift King, built much of his early reputation in one.",
+      "Interest in the AE86 has grown steadily since production ended in 1987. Clean, unmodified GT-APEX cars are now hard to find."
+    ],
+    "generationNotes": "The AE85 and AE86 Levin and Sprinter Trueno (1983–1987) were sold alongside the front-drive fifth-generation Corolla. The Trueno has pop-up headlamps; the Levin has fixed lamps. GT-APEX was the top trim.",
+    "annotations": [
+      "4A-GEU twin-cam with 16 valves.",
+      "Rear-wheel drive with a live rear axle.",
+      "Gross ratings from the 1983 catalogue."
+    ],
+    "specifications": [
+      {
+        "label": "Headlamps",
+        "value": "Pop-up (Trueno)"
+      }
+    ],
+    "collections": [
+      "street-legends",
+      "timeless-machines"
+    ],
+    "image": "ae86-1",
+    "gallery": [
+      "ae86-2",
+      "ae86-3"
+    ],
+    "availability": "on-floor"
+  },
+  {
+    "id": "kg-008",
+    "archiveNo": 8,
+    "slug": "toyota-2000gt-mf10",
+    "brand": "toyota",
+    "model": "2000GT",
+    "variant": "",
+    "fullName": "Toyota 2000GT",
+    "year": 1968,
+    "productionYears": "1967–1970",
+    "generation": "MF10, single generation",
+    "chassisCode": "MF10",
+    "engine": {
+      "code": "3M",
+      "layout": "Inline-six, DOHC 12-valve",
+      "aspiration": "Naturally aspirated, triple carburettors",
+      "displacementCc": 1988
+    },
+    "power": {
+      "ps": 150,
+      "rpm": "6,600",
+      "rating": "gross"
+    },
+    "torque": {
+      "nm": 177,
+      "rpm": "5,000",
+      "rating": "gross"
+    },
+    "transmission": {
+      "type": "Manual",
+      "gears": 5
+    },
+    "drivetrain": "RWD",
+    "engineLocation": "Front",
+    "bodyStyle": "2-door fastback coupé",
+    "fuel": "Petrol",
+    "market": "Japan",
+    "description": "Japan's first car to stand comfortably beside the European grand tourers of the 1960s. Built with Yamaha, assembled almost by hand, and made in a run of only around 350 cars.",
+    "history": [
+      "The 2000GT was built for Toyota by Yamaha, which handled much of the engineering and assembled the cars. Toyota supplied a straight-six from its Crown saloon; Yamaha gave it a twin-cam cylinder head.",
+      "Long, low and built on a backbone chassis with disc brakes at all four wheels, it was Japan's first serious answer to Europe's grand tourers. Two open-top cars were made for the 1967 James Bond film You Only Live Twice.",
+      "Around 350 were built between 1967 and 1970, and it is now one of the most sought-after Japanese cars of any era."
+    ],
+    "generationNotes": "Single generation (1967–1970), chassis MF10 with the 3M engine. A handful of MF12L cars used the 2.3-litre single-cam 2M engine instead.",
+    "annotations": [
+      "A Yamaha-developed twin-cam head on Toyota's straight-six.",
+      "Backbone chassis and four-wheel disc brakes.",
+      "Gross output figures from the period catalogue."
+    ],
+    "specifications": [
+      {
+        "label": "Chassis",
+        "value": "Steel backbone frame"
+      },
+      {
+        "label": "Brakes",
+        "value": "Discs front and rear"
+      }
+    ],
+    "collections": [
+      "timeless-machines",
+      "rare-forms"
+    ],
+    "image": "2000gt-1",
+    "gallery": [
+      "2000gt-2",
+      "2000gt-3"
+    ],
+    "availability": "archive"
+  },
+  {
+    "id": "kg-009",
+    "archiveNo": 9,
+    "slug": "toyota-gr-yaris-rz-gxpa16",
+    "brand": "toyota",
+    "model": "GR Yaris",
+    "variant": "RZ GR-DAT",
+    "fullName": "Toyota GR Yaris RZ GR-DAT",
+    "year": 2024,
+    "productionYears": "2020–present",
+    "generation": "GXPA16, GR Yaris",
+    "chassisCode": "GXPA16",
+    "engine": {
+      "code": "G16E-GTS",
+      "layout": "Inline-three, DOHC 12-valve",
+      "aspiration": "Turbo",
+      "displacementCc": 1618
+    },
+    "power": {
+      "ps": 304,
+      "rpm": "6,500",
+      "rating": "net"
+    },
+    "torque": {
+      "nm": 400,
+      "rpm": "3,250–4,600",
+      "rating": "net"
+    },
+    "transmission": {
+      "type": "Automatic",
+      "gears": 8,
+      "name": "GR-DAT"
+    },
+    "drivetrain": "AWD",
+    "drivetrainNote": "GR-FOUR",
+    "engineLocation": "Front",
+    "bodyStyle": "3-door hatchback",
+    "fuel": "Petrol",
+    "market": "Japan",
+    "description": "A homologation special in the old sense: a rally car's road-going twin with its own three-door body, a 1.6-litre turbo three and selectable all-wheel drive. The 2024 update added power and an eight-speed automatic.",
+    "history": [
+      "Toyota built the GR Yaris to homologate its World Rally Championship car, so it has a body of its own: three doors, a lower carbon-composite roof and aluminium panels. It shares little beyond the name with the regular Yaris.",
+      "The G16E-GTS three-cylinder turbo and the GR-FOUR all-wheel-drive system, which lets the driver change the front-to-rear torque split, were developed alongside Toyota's rally programme.",
+      "For 2024 Toyota raised output to 304 PS and 400 N·m, redesigned the cockpit with a lower seating position, and added the eight-speed GR-DAT automatic as an alternative to the six-speed manual."
+    ],
+    "generationNotes": "GXPA16 (2020–present). The 2024 update brought more power, the GR-DAT automatic option and a redesigned driving position.",
+    "annotations": [
+      "GR-FOUR lets the driver choose the front-to-rear torque split.",
+      "Three cylinders, 1.6 litres, 304 PS.",
+      "GR-DAT eight-speed automatic with manual control."
+    ],
+    "specifications": [
+      {
+        "label": "Drive system",
+        "value": "GR-FOUR selectable torque split"
+      },
+      {
+        "label": "Roof",
+        "value": "Carbon-fibre-reinforced polymer"
+      }
+    ],
+    "collections": [
+      "new-blood"
+    ],
+    "image": "gryaris-1",
+    "gallery": [
+      "gryaris-2",
+      "gryaris-3"
+    ],
+    "availability": "on-floor"
+  },
+  {
+    "id": "kg-010",
+    "archiveNo": 10,
+    "slug": "honda-nsx-na1",
+    "brand": "honda",
+    "model": "NSX",
+    "variant": "",
+    "fullName": "Honda NSX",
+    "year": 1991,
+    "productionYears": "1990–2005",
+    "generation": "NA1, first-generation NSX",
+    "chassisCode": "NA1",
+    "engine": {
+      "code": "C30A",
+      "layout": "V6, DOHC 24-valve VTEC",
+      "aspiration": "Naturally aspirated",
+      "displacementCc": 2977
+    },
+    "power": {
+      "ps": 280,
+      "rpm": "7,300",
+      "rating": "net"
+    },
+    "torque": {
+      "nm": 294,
+      "rpm": "5,400",
+      "rating": "net"
+    },
+    "transmission": {
+      "type": "Manual",
+      "gears": 5
+    },
+    "drivetrain": "RWD",
+    "engineLocation": "Mid",
+    "bodyStyle": "2-door coupé",
+    "fuel": "Petrol",
+    "market": "Japan",
+    "description": "The supercar you could drive every day. An all-aluminium mid-engined coupé with a high-revving VTEC V6, tuned with input from Honda's Formula 1 drivers, and a cockpit with the view of a fighter jet.",
+    "history": [
+      "Honda set out to build a mid-engined car that could match European exotics on performance while being easy to live with. The NSX went on sale in 1990 with the first all-aluminium monocoque body used in a series-production car.",
+      "Its 3.0-litre V6 used VTEC variable valve timing and titanium connecting rods, and revved to 8,000 rpm. Honda's Formula 1 drivers, Ayrton Senna among them, drove development cars, and their feedback is widely credited with stiffening the final chassis.",
+      "The NSX changed how the industry thought about supercars: it proved one could be reliable, easy to see out of and comfortable. The first generation stayed in production until 2005."
+    ],
+    "generationNotes": "First generation (1990–2005): NA1 with the 3.0-litre C30A, then NA2 with the 3.2-litre C32B for manual cars from 1997. Type R versions were built in 1992 and 2002.",
+    "annotations": [
+      "All-aluminium monocoque and body panels.",
+      "C30A V6 with VTEC and titanium connecting rods.",
+      "A canopy-style cockpit inspired by fighter jets."
+    ],
+    "specifications": [
+      {
+        "label": "Body structure",
+        "value": "All-aluminium monocoque"
+      }
+    ],
+    "collections": [
+      "golden-era",
+      "timeless-machines"
+    ],
+    "image": "na1-1",
+    "gallery": [
+      "na1-2",
+      "na1-3"
+    ],
+    "feature": "month",
+    "availability": "on-floor"
+  },
+  {
+    "id": "kg-011",
+    "archiveNo": 11,
+    "slug": "honda-civic-type-r-ek9",
+    "brand": "honda",
+    "model": "Civic Type R",
+    "variant": "",
+    "fullName": "Honda Civic Type R",
+    "year": 1997,
+    "productionYears": "1997–2000",
+    "generation": "EK9, sixth-generation Civic",
+    "chassisCode": "EK9",
+    "engine": {
+      "code": "B16B",
+      "layout": "Inline-four, DOHC 16-valve VTEC",
+      "aspiration": "Naturally aspirated",
+      "displacementCc": 1595
+    },
+    "power": {
+      "ps": 185,
+      "rpm": "8,200",
+      "rating": "net"
+    },
+    "torque": {
+      "nm": 160,
+      "rpm": "7,500",
+      "rating": "net"
+    },
+    "transmission": {
+      "type": "Manual",
+      "gears": 5
+    },
+    "drivetrain": "FWD",
+    "drivetrainNote": "Helical limited-slip differential",
+    "engineLocation": "Front",
+    "bodyStyle": "3-door hatchback",
+    "fuel": "Petrol",
+    "market": "Japan",
+    "description": "The first Civic Type R: a Japan-only hatchback with 185 PS from 1.6 litres and no turbocharger, red Recaro seats and a helical limited-slip differential. It set the template every later Type R followed.",
+    "history": [
+      "The EK9 was the first Civic to wear the Type R badge, sold only in Japan from 1997. Honda took the three-door Civic, stiffened the shell, cut sound deadening and fitted a helical limited-slip differential.",
+      "The B16B engine produced 185 PS from 1.6 litres, about 116 PS per litre, without a turbocharger. Peak power arrived at 8,200 rpm.",
+      "Red Recaro seats, a Momo steering wheel and a titanium gear knob set the pattern for the Type R interiors that followed."
+    ],
+    "generationNotes": "Sixth-generation Civic (1995–2000). The EK9 Type R ran from 1997 to 2000, with a facelift in 1998.",
+    "annotations": [
+      "185 PS from 1.6 litres, naturally aspirated.",
+      "Helical limited-slip differential.",
+      "Championship White paint and the red Type R badge, as on the NSX-R."
+    ],
+    "specifications": [
+      {
+        "label": "Seats",
+        "value": "Red Recaro buckets"
+      }
+    ],
+    "collections": [
+      "golden-era",
+      "street-legends"
+    ],
+    "image": "ek9-1",
+    "gallery": [
+      "ek9-2",
+      "ek9-3"
+    ],
+    "availability": "arriving"
+  },
+  {
+    "id": "kg-012",
+    "archiveNo": 12,
+    "slug": "honda-s2000-ap1",
+    "brand": "honda",
+    "model": "S2000",
+    "variant": "",
+    "fullName": "Honda S2000",
+    "year": 2000,
+    "productionYears": "1999–2009",
+    "generation": "AP1, S2000",
+    "chassisCode": "AP1",
+    "engine": {
+      "code": "F20C",
+      "layout": "Inline-four, DOHC 16-valve VTEC",
+      "aspiration": "Naturally aspirated",
+      "displacementCc": 1997
+    },
+    "power": {
+      "ps": 250,
+      "rpm": "8,300",
+      "rating": "net"
+    },
+    "torque": {
+      "nm": 218,
+      "rpm": "7,500",
+      "rating": "net"
+    },
+    "transmission": {
+      "type": "Manual",
+      "gears": 6
+    },
+    "drivetrain": "RWD",
+    "engineLocation": "Front",
+    "bodyStyle": "2-door roadster",
+    "fuel": "Petrol",
+    "market": "Japan",
+    "description": "Honda's 50th-anniversary roadster: 250 PS from two litres without a turbocharger, a 9,000 rpm redline, and an engine mounted entirely behind the front axle line.",
+    "history": [
+      "Honda launched the S2000 in 1999 to mark its 50th anniversary, naming it in the line of its 1960s S500, S600 and S800 roadsters.",
+      "The F20C engine sat behind the front axle line and produced 250 PS in Japanese specification without forced induction, with a 9,000 rpm redline. A high X-bone frame gave the open body the stiffness of a coupé.",
+      "In Japan the AP1 gave way to the 2.2-litre AP2 in 2005, and production ended in 2009."
+    ],
+    "generationNotes": "One model line (1999–2009). AP1 cars used the 2.0-litre F20C; Japanese AP2 cars from 2005 used the 2.2-litre F22C with a lower redline.",
+    "annotations": [
+      "9,000 rpm redline.",
+      "Engine mounted behind the front axle line.",
+      "High X-bone frame for open-top stiffness."
+    ],
+    "specifications": [
+      {
+        "label": "Frame",
+        "value": "High X-bone"
+      }
+    ],
+    "collections": [
+      "golden-era"
+    ],
+    "image": "ap1-1",
+    "gallery": [
+      "ap1-2",
+      "ap1-3"
+    ],
+    "availability": "on-floor"
+  },
+  {
+    "id": "kg-013",
+    "archiveNo": 13,
+    "slug": "honda-civic-type-r-fl5",
+    "brand": "honda",
+    "model": "Civic Type R",
+    "variant": "",
+    "fullName": "Honda Civic Type R",
+    "year": 2022,
+    "productionYears": "2022–present",
+    "generation": "FL5, eleventh-generation Civic",
+    "chassisCode": "FL5",
+    "engine": {
+      "code": "K20C1",
+      "layout": "Inline-four, DOHC 16-valve VTEC",
+      "aspiration": "Turbo",
+      "displacementCc": 1995
+    },
+    "power": {
+      "ps": 330,
+      "rpm": "6,500",
+      "rating": "net"
+    },
+    "torque": {
+      "nm": 420,
+      "rpm": "2,600–4,000",
+      "rating": "net"
+    },
+    "transmission": {
+      "type": "Manual",
+      "gears": 6
+    },
+    "drivetrain": "FWD",
+    "drivetrainNote": "Helical limited-slip differential",
+    "engineLocation": "Front",
+    "bodyStyle": "5-door hatchback",
+    "fuel": "Petrol",
+    "market": "Japan",
+    "description": "The sixth Civic Type R refines rather than reinvents: front-wheel drive, a six-speed manual only, 330 PS and noticeably calmer bodywork than the car it replaced.",
+    "history": [
+      "The FL5 is the sixth Civic Type R and the first based on the eleventh-generation car. Honda kept front-wheel drive and the six-speed manual, and refined the formula instead of changing it.",
+      "The turbocharged K20C1 makes 330 PS in Japanese specification. Compared with the FK8, the FL5 has a longer wheelbase, a wider rear track and a cleaner body without many of the earlier car's add-on vents.",
+      "Honda validated the car at Suzuka and the Nürburgring, setting front-wheel-drive lap records at both."
+    ],
+    "generationNotes": "FL5 (2022–present), based on the eleventh-generation Civic five-door hatchback.",
+    "annotations": [
+      "Front-wheel drive and a six-speed manual, no automatic offered.",
+      "330 PS from the turbocharged K20C1.",
+      "Calmer bodywork than the FK8 it replaced."
+    ],
+    "specifications": [
+      {
+        "label": "Exhaust",
+        "value": "Triple centre outlets"
+      }
+    ],
+    "collections": [
+      "new-blood"
+    ],
+    "image": "fl5-1",
+    "gallery": [
+      "fl5-2",
+      "fl5-3"
+    ],
+    "availability": "on-floor"
+  },
+  {
+    "id": "kg-014",
+    "archiveNo": 14,
+    "slug": "mazda-rx-7-spirit-r-type-a-fd3s",
+    "brand": "mazda",
+    "model": "RX-7",
+    "variant": "Spirit R Type A",
+    "fullName": "Mazda RX-7 Spirit R Type A",
+    "year": 2002,
+    "productionYears": "1991–2002",
+    "generation": "FD3S, third-generation RX-7",
+    "chassisCode": "FD3S",
+    "engine": {
+      "code": "13B-REW",
+      "layout": "Twin-rotor Wankel",
+      "aspiration": "Sequential twin-turbo",
+      "displacementCc": 1308
+    },
+    "power": {
+      "ps": 280,
+      "rpm": "6,500",
+      "rating": "net"
+    },
+    "torque": {
+      "nm": 314,
+      "rpm": "5,000",
+      "rating": "net"
+    },
+    "transmission": {
+      "type": "Manual",
+      "gears": 5
+    },
+    "drivetrain": "RWD",
+    "engineLocation": "Front",
+    "bodyStyle": "2-door coupé",
+    "fuel": "Petrol",
+    "market": "Japan",
+    "description": "The final edition of the last rotary RX-7. A sequential twin-turbo twin-rotor engine, a bonnet line only a rotary allows, near-even weight distribution and, in Type A form, two Recaro seats and a manual gearbox.",
+    "history": [
+      "Mazda launched the third-generation RX-7 in 1991 with a sequential twin-turbo version of its 13B rotary engine, a low bonnet made possible by the compact rotary, and weight distribution close to 50:50.",
+      "Output rose through the car's life, reaching 280 PS from 1999. The Spirit R of 2002 was the run-out edition, built in limited numbers as production ended.",
+      "The Type A Spirit R pairs two Recaro bucket seats with the five-speed manual, BBS wheels and uprated brakes."
+    ],
+    "generationNotes": "FD3S (1991–2002) is the third RX-7. Japanese cars were sold under the Efini brand until 1997, then as the Mazda RX-7. The Spirit R came as Type A (two seats, manual), Type B (2+2, manual) and Type C (2+2, automatic).",
+    "annotations": [
+      "Sequential twin turbochargers on a 1.3-litre twin-rotor engine.",
+      "Weight distribution close to 50:50.",
+      "Spirit R: the last rotary RX-7."
+    ],
+    "specifications": [
+      {
+        "label": "Rotor capacity",
+        "value": "2 × 654 cc"
+      }
+    ],
+    "collections": [
+      "golden-era",
+      "rare-forms",
+      "street-legends"
+    ],
+    "image": "fd3s-1",
+    "gallery": [
+      "fd3s-2",
+      "fd3s-3"
+    ],
+    "availability": "arriving"
+  },
+  {
+    "id": "kg-015",
+    "archiveNo": 15,
+    "slug": "mazda-eunos-roadster-na6ce",
+    "brand": "mazda",
+    "model": "Eunos Roadster",
+    "variant": "",
+    "fullName": "Mazda Eunos Roadster",
+    "year": 1989,
+    "productionYears": "1989–1997",
+    "generation": "NA, first-generation Roadster",
+    "chassisCode": "NA6CE",
+    "engine": {
+      "code": "B6-ZE",
+      "layout": "Inline-four, DOHC 16-valve",
+      "aspiration": "Naturally aspirated",
+      "displacementCc": 1597
+    },
+    "power": {
+      "ps": 120,
+      "rpm": "6,500",
+      "rating": "net"
+    },
+    "torque": {
+      "nm": 137,
+      "rpm": "5,500",
+      "rating": "net"
+    },
+    "transmission": {
+      "type": "Manual",
+      "gears": 5
+    },
+    "drivetrain": "RWD",
+    "engineLocation": "Front",
+    "bodyStyle": "2-door roadster",
+    "fuel": "Petrol",
+    "market": "Japan",
+    "description": "The small roadster revived: light, front-engined, rear-driven and reliable, built around the idea of rider and horse as one. Sold in Japan as the Eunos Roadster and abroad as the MX-5.",
+    "history": [
+      "Mazda launched the Roadster in 1989 and sold it in Japan through its new Eunos dealer network. Export markets knew it as the MX-5, or MX-5 Miata in North America.",
+      "The brief was simple: a light, front-engined, rear-drive two-seater in the spirit of 1960s British roadsters, but dependable. Mazda's engineers summed up the target as jinba ittai, rider and horse as one.",
+      "The car revived the small roadster across the industry. Across all its generations, Guinness World Records recognises the MX-5 as the best-selling two-seat sports car."
+    ],
+    "generationNotes": "First generation (1989–1997). NA6CE cars used the 1.6-litre B6-ZE; NA8C cars from 1993 used the 1.8-litre BP-ZE.",
+    "annotations": [
+      "Pop-up headlamps and a 1.6-litre twin-cam four.",
+      "Jinba ittai: Mazda's development motto.",
+      "The photographed cars are export MX-5s, identical in body."
+    ],
+    "specifications": [
+      {
+        "label": "Export name",
+        "value": "MX-5 / MX-5 Miata"
+      }
+    ],
+    "collections": [
+      "golden-era",
+      "timeless-machines"
+    ],
+    "image": "na6-1",
+    "gallery": [
+      "na6-2",
+      "na6-3"
+    ],
+    "availability": "on-floor"
+  },
+  {
+    "id": "kg-016",
+    "archiveNo": 16,
+    "slug": "mazda-cosmo-sport-l10b",
+    "brand": "mazda",
+    "model": "Cosmo Sport",
+    "variant": "",
+    "fullName": "Mazda Cosmo Sport",
+    "year": 1969,
+    "productionYears": "1967–1972",
+    "generation": "L10, first-generation Cosmo",
+    "chassisCode": "L10B",
+    "engine": {
+      "code": "10A",
+      "layout": "Twin-rotor Wankel",
+      "aspiration": "Naturally aspirated",
+      "displacementCc": 982
+    },
+    "power": {
+      "ps": 128,
+      "rpm": "7,000",
+      "rating": "gross"
+    },
+    "torque": {
+      "nm": 139,
+      "rpm": "5,000",
+      "rating": "gross"
+    },
+    "transmission": {
+      "type": "Manual",
+      "gears": 5
+    },
+    "drivetrain": "RWD",
+    "engineLocation": "Front",
+    "bodyStyle": "2-door coupé",
+    "fuel": "Petrol",
+    "market": "Japan",
+    "description": "The world's first production car with a two-rotor rotary engine, wrapped in a body that still looks like the future it promised. Mazda staked its reputation on it, and won.",
+    "history": [
+      "Mazda licensed the Wankel rotary engine from NSU in 1961 and spent six years making it durable enough to sell. The Cosmo Sport of 1967 was the result: the first production car powered by a two-rotor rotary engine.",
+      "To prove its reliability, Mazda entered two Cosmos in the 84-hour Marathon de la Route at the Nürburgring in 1968. One finished fourth overall.",
+      "The 1968 L10B update brought a longer wheelbase, a five-speed gearbox and 128 PS. Around 1,200 Cosmo Sports were built in total."
+    ],
+    "generationNotes": "L10A (1967–1968) had 110 PS and a four-speed gearbox; L10B (1968–1972) had 128 PS, a five-speed gearbox and a 150 mm longer wheelbase.",
+    "annotations": [
+      "Twin-rotor 10A engine, under 1.0 litre.",
+      "Five-speed manual on the L10B.",
+      "Gross output figures from the period catalogue."
+    ],
+    "specifications": [
+      {
+        "label": "Rotor capacity",
+        "value": "2 × 491 cc"
+      }
+    ],
+    "collections": [
+      "timeless-machines",
+      "rare-forms"
+    ],
+    "image": "cosmo-1",
+    "gallery": [
+      "cosmo-2",
+      "cosmo-3"
+    ],
+    "availability": "archive"
+  },
+  {
+    "id": "kg-017",
+    "archiveNo": 17,
+    "slug": "mitsubishi-lancer-evolution-vi-tommi-makinen-edition",
+    "brand": "mitsubishi",
+    "model": "Lancer Evolution VI",
+    "variant": "GSR Tommi Mäkinen Edition",
+    "fullName": "Mitsubishi Lancer Evolution VI GSR Tommi Mäkinen Edition",
+    "year": 2000,
+    "productionYears": "2000–2001",
+    "generation": "CP9A, Lancer Evolution VI",
+    "chassisCode": "CP9A",
+    "engine": {
+      "code": "4G63",
+      "layout": "Inline-four, DOHC 16-valve",
+      "aspiration": "Turbo",
+      "displacementCc": 1997
+    },
+    "power": {
+      "ps": 280,
+      "rpm": "6,500",
+      "rating": "net"
+    },
+    "torque": {
+      "nm": 373,
+      "rpm": "2,750",
+      "rating": "net"
+    },
+    "transmission": {
+      "type": "Manual",
+      "gears": 5
+    },
+    "drivetrain": "AWD",
+    "drivetrainNote": "Active Yaw Control",
+    "engineLocation": "Front",
+    "bodyStyle": "4-door saloon",
+    "fuel": "Petrol",
+    "market": "Japan",
+    "description": "A road car built to celebrate four rally titles in a row. Quicker turbo response, a lower stance and sharper steering than the standard Evolution VI, on the last of the compact Lancer bodies.",
+    "history": [
+      "Mitsubishi built the Tommi Mäkinen Edition to celebrate the Finnish driver's fourth consecutive World Rally Championship drivers' title in 1999.",
+      "The changes from the standard Evolution VI were aimed at the road: a titanium-aluminide turbine wheel for quicker turbo response, a lower ride height, quicker steering and a redesigned front bumper.",
+      "Enthusiasts often call it the Evolution 6.5. It was the last Lancer Evolution on the compact CP-series body before the larger Evolution VII arrived in 2001."
+    ],
+    "generationNotes": "The Lancer Evolution IV to VI (1996–2001) used the CN9A and CP9A bodies. The Evolution VI ran from 1999, with the Tommi Mäkinen Edition from 2000.",
+    "annotations": [
+      "Titanium-aluminide turbine wheel for faster spool.",
+      "Active Yaw Control rear differential on the GSR.",
+      "Lower ride height and quicker steering than the standard VI."
+    ],
+    "specifications": [
+      {
+        "label": "Rear differential",
+        "value": "Active Yaw Control (AYC)"
+      }
+    ],
+    "collections": [
+      "golden-era",
+      "rare-forms"
+    ],
+    "image": "evo6-3",
+    "gallery": [
+      "evo6-1",
+      "evo6-2"
+    ],
+    "availability": "on-floor"
+  },
+  {
+    "id": "kg-018",
+    "archiveNo": 18,
+    "slug": "mitsubishi-gto-twin-turbo-z16a",
+    "brand": "mitsubishi",
+    "model": "GTO",
+    "variant": "Twin Turbo",
+    "fullName": "Mitsubishi GTO Twin Turbo",
+    "year": 1991,
+    "productionYears": "1990–2000",
+    "generation": "Z16A, GTO",
+    "chassisCode": "Z16A",
+    "engine": {
+      "code": "6G72",
+      "layout": "V6, DOHC 24-valve",
+      "aspiration": "Twin-turbo",
+      "displacementCc": 2972
+    },
+    "power": {
+      "ps": 280,
+      "rpm": "6,000",
+      "rating": "net"
+    },
+    "torque": {
+      "nm": 417,
+      "rpm": "2,500",
+      "rating": "net"
+    },
+    "transmission": {
+      "type": "Manual",
+      "gears": 5
+    },
+    "drivetrain": "AWD",
+    "engineLocation": "Front",
+    "bodyStyle": "3-door liftback coupé",
+    "fuel": "Petrol",
+    "market": "Japan",
+    "description": "Mitsubishi's technology flagship of the 1990s: twin turbos, full-time all-wheel drive, four-wheel steering and active aerodynamics, all in one heavy, fast grand tourer.",
+    "history": [
+      "Mitsubishi's flagship coupé packed in technology: full-time all-wheel drive, four-wheel steering, electronically adjustable suspension and active aerodynamics that changed the front spoiler and rear wing with speed.",
+      "The Twin Turbo's 3.0-litre V6 made the agreed 280 PS with a broad spread of torque. Outside Japan the car was sold as the Mitsubishi 3000GT, and in the United States also as the Dodge Stealth.",
+      "Heavier than its rivals, the GTO was more grand tourer than sports car, and it has become a cult classic for the sheer density of its engineering."
+    ],
+    "generationNotes": "Z16A (1990–2000). Early cars had a five-speed manual and pop-up headlamps; a 1994 update brought a six-speed manual and fixed headlamps.",
+    "annotations": [
+      "Active aero: front spoiler and rear wing adjust with speed.",
+      "Four-wheel steering and full-time all-wheel drive.",
+      "Pop-up headlamps on early cars, replaced in 1994."
+    ],
+    "specifications": [
+      {
+        "label": "Steering",
+        "value": "Four-wheel steering"
+      },
+      {
+        "label": "Aerodynamics",
+        "value": "Active front spoiler and rear wing"
+      }
+    ],
+    "collections": [
+      "golden-era"
+    ],
+    "image": "gto-1",
+    "gallery": [
+      "gto-2",
+      "gto-3"
+    ],
+    "availability": "on-floor"
+  },
+  {
+    "id": "kg-019",
+    "archiveNo": 19,
+    "slug": "subaru-impreza-22b-sti-version-gc8",
+    "brand": "subaru",
+    "model": "Impreza 22B STi",
+    "variant": "",
+    "fullName": "Subaru Impreza 22B STi Version",
+    "year": 1998,
+    "productionYears": "1998",
+    "generation": "GC8, first-generation Impreza",
+    "chassisCode": "GC8",
+    "engine": {
+      "code": "EJ22",
+      "layout": "Flat-four, DOHC 16-valve",
+      "aspiration": "Turbo",
+      "displacementCc": 2212
+    },
+    "power": {
+      "ps": 280,
+      "rpm": "6,000",
+      "rating": "net"
+    },
+    "torque": {
+      "nm": 363,
+      "rpm": "3,200",
+      "rating": "net"
+    },
+    "transmission": {
+      "type": "Manual",
+      "gears": 5
+    },
+    "drivetrain": "AWD",
+    "engineLocation": "Front",
+    "bodyStyle": "2-door widebody coupé",
+    "fuel": "Petrol",
+    "market": "Japan",
+    "description": "Subaru's rally car for the road, quite literally: a two-door Impreza with the blistered arches of the WRC car, a 2.2-litre flat-four and a run of 400 cars for Japan that sold out quickly.",
+    "history": [
+      "Subaru built the 22B in 1998 to mark the 40th anniversary of its cars and its third consecutive World Rally Championship manufacturers' title. It took the two-door Impreza coupé and gave it the blistered wheel arches of the WRC car.",
+      "Under the bonnet was a 2.2-litre version of the EJ flat-four, rated at the agreed 280 PS but with more torque than the 2.0-litre STi. Four hundred were offered in Japan, and they sold out quickly.",
+      "A small number were built for export, most of them for the United Kingdom. Today the 22B is one of the most sought-after Subarus ever made."
+    ],
+    "generationNotes": "GC8 (1992–2000) is the first-generation Impreza. STi versions ran from 1994; the 22B STi Version of 1998 was a limited widebody two-door.",
+    "annotations": [
+      "Widebody arches taken from the Impreza WRC97.",
+      "2.2-litre EJ22 turbo flat-four.",
+      "400 cars for the Japanese market."
+    ],
+    "specifications": [
+      {
+        "label": "Japanese allocation",
+        "value": "400 cars"
+      }
+    ],
+    "collections": [
+      "golden-era",
+      "rare-forms"
+    ],
+    "image": "22b-1",
+    "gallery": [
+      "22b-2",
+      "22b-3"
+    ],
+    "availability": "archive"
+  },
+  {
+    "id": "kg-020",
+    "archiveNo": 20,
+    "slug": "subaru-wrx-sti-type-s-vab",
+    "brand": "subaru",
+    "model": "WRX STI",
+    "variant": "Type S",
+    "fullName": "Subaru WRX STI Type S",
+    "year": 2014,
+    "productionYears": "2014–2019",
+    "generation": "VAB, WRX STI",
+    "chassisCode": "VAB",
+    "engine": {
+      "code": "EJ20",
+      "layout": "Flat-four, DOHC 16-valve",
+      "aspiration": "Turbo",
+      "displacementCc": 1994
+    },
+    "power": {
+      "ps": 308,
+      "rpm": "6,400",
+      "rating": "net"
+    },
+    "torque": {
+      "nm": 422,
+      "rpm": "4,400",
+      "rating": "net"
+    },
+    "transmission": {
+      "type": "Manual",
+      "gears": 6
+    },
+    "drivetrain": "AWD",
+    "drivetrainNote": "Driver-controlled centre differential",
+    "engineLocation": "Front",
+    "bodyStyle": "4-door saloon",
+    "fuel": "Petrol",
+    "market": "Japan",
+    "description": "The last STI built around the EJ20, an engine Subaru first used in 1989. Six-speed manual only, a driver-controlled centre differential, and a tall wing on the Type S.",
+    "history": [
+      "From 2014 the WRX became a model line of its own, no longer badged as an Impreza. The STI kept the turbocharged EJ20 flat-four, the six-speed manual and the driver-controlled centre differential.",
+      "Type S cars added 18-inch wheels, revised suspension and a tall rear wing.",
+      "The VAB was the last STI built around the EJ20, an engine Subaru had used since 1989. Production ended in 2019 with the EJ20 Final Edition."
+    ],
+    "generationNotes": "VAB (2014–2019). Japanese cars kept the 2.0-litre EJ20 throughout; most export markets used the 2.5-litre EJ25.",
+    "annotations": [
+      "Driver-controlled centre differential.",
+      "Six-speed manual only.",
+      "The final car for the EJ20 engine."
+    ],
+    "specifications": [
+      {
+        "label": "Centre differential",
+        "value": "DCCD, driver-adjustable"
+      }
+    ],
+    "collections": [
+      "new-blood"
+    ],
+    "image": "vab-1",
+    "gallery": [
+      "vab-2",
+      "vab-3"
+    ],
+    "availability": "on-floor"
+  },
+  {
+    "id": "kg-021",
+    "archiveNo": 21,
+    "slug": "subaru-brz-s-zd8",
+    "brand": "subaru",
+    "model": "BRZ",
+    "variant": "S",
+    "fullName": "Subaru BRZ S",
+    "year": 2021,
+    "productionYears": "2021–present",
+    "generation": "ZD8, second-generation BRZ",
+    "chassisCode": "ZD8",
+    "engine": {
+      "code": "FA24",
+      "layout": "Flat-four, DOHC 16-valve",
+      "aspiration": "Naturally aspirated",
+      "displacementCc": 2387
+    },
+    "power": {
+      "ps": 235,
+      "rpm": "7,000",
+      "rating": "net"
+    },
+    "torque": {
+      "nm": 250,
+      "rpm": "3,700",
+      "rating": "net"
+    },
+    "transmission": {
+      "type": "Manual",
+      "gears": 6
+    },
+    "drivetrain": "RWD",
+    "engineLocation": "Front",
+    "bodyStyle": "2-door coupé",
+    "fuel": "Petrol",
+    "market": "Japan",
+    "description": "A modern answer to the AE86 question: light, low, rear-driven and naturally aspirated, with a six-speed manual. Developed with Toyota, built by Subaru in Gunma.",
+    "history": [
+      "The second BRZ was developed with Toyota, which sells its twin as the GR86. Subaru handled most of the engineering and builds both cars at its plant in Gunma.",
+      "The larger 2.4-litre FA24 flat-four addressed the main complaint about the first car, a lack of mid-range torque. Output rose to 235 PS while the layout stayed the same: front engine, rear drive, low centre of gravity.",
+      "It is one of very few new cars still sold with a manual gearbox, rear-wheel drive and a naturally aspirated engine."
+    ],
+    "generationNotes": "ZD8 (2021–present), successor to the first-generation ZC6 (2012–2021).",
+    "annotations": [
+      "2.4-litre naturally aspirated flat-four.",
+      "Front engine, rear drive, six-speed manual.",
+      "Built in Gunma alongside its Toyota GR86 twin."
+    ],
+    "specifications": [
+      {
+        "label": "Sister model",
+        "value": "Toyota GR86"
+      }
+    ],
+    "collections": [
+      "new-blood",
+      "street-legends"
+    ],
+    "image": "brz-1",
+    "gallery": [
+      "brz-2",
+      "brz-3"
+    ],
+    "availability": "on-floor"
+  },
+  {
+    "id": "kg-022",
+    "archiveNo": 22,
+    "slug": "suzuki-cappuccino-ea11r",
+    "brand": "suzuki",
+    "model": "Cappuccino",
+    "variant": "",
+    "fullName": "Suzuki Cappuccino",
+    "year": 1991,
+    "productionYears": "1991–1998",
+    "generation": "EA11R, Cappuccino",
+    "chassisCode": "EA11R",
+    "engine": {
+      "code": "F6A",
+      "layout": "Inline-three, DOHC 12-valve",
+      "aspiration": "Turbo",
+      "displacementCc": 657
+    },
+    "power": {
+      "ps": 64,
+      "rpm": "6,500",
+      "rating": "net"
+    },
+    "torque": {
+      "nm": 85,
+      "rpm": "4,000",
+      "rating": "net"
+    },
+    "transmission": {
+      "type": "Manual",
+      "gears": 5
+    },
+    "drivetrain": "RWD",
+    "engineLocation": "Front",
+    "bodyStyle": "2-door roadster",
+    "fuel": "Petrol",
+    "market": "Japan",
+    "description": "A front-engined, rear-drive sports car shrunk to kei-car rules: 657 cc, 64 PS and around 700 kg, with a hard roof that comes apart in three pieces.",
+    "history": [
+      "Japan's kei car rules cap engine size at 660 cc and limit exterior dimensions tightly. In the early 1990s Suzuki, Honda and Mazda each used those limits to build tiny sports cars; the Cappuccino was Suzuki's.",
+      "Its turbocharged three-cylinder sits behind the front axle and drives the rear wheels. The hard roof comes apart in three pieces, so the car can be driven closed, as a targa, as a T-top or fully open.",
+      "Output was the voluntary kei maximum of 64 PS. At around 700 kg, that was enough to make it genuinely quick on a winding road."
+    ],
+    "generationNotes": "EA11R (1991–1995) used the F6A engine; the EA21R (1995–1998) switched to the all-aluminium K6A.",
+    "annotations": [
+      "657 cc turbo three, 64 PS.",
+      "Three-piece removable hard roof.",
+      "Engine behind the front axle, drive to the rear."
+    ],
+    "specifications": [
+      {
+        "label": "Kerb weight",
+        "value": "700 kg (catalogue)"
+      },
+      {
+        "label": "Roof",
+        "value": "Three-piece removable hardtop"
+      }
+    ],
+    "collections": [
+      "golden-era",
+      "rare-forms"
+    ],
+    "image": "capp-1",
+    "gallery": [
+      "capp-2",
+      "capp-3"
+    ],
+    "availability": "on-floor"
+  },
+  {
+    "id": "kg-023",
+    "archiveNo": 23,
+    "slug": "suzuki-swift-sport-zc33s",
+    "brand": "suzuki",
+    "model": "Swift Sport",
+    "variant": "",
+    "fullName": "Suzuki Swift Sport",
+    "year": 2018,
+    "productionYears": "2017 on",
+    "generation": "ZC33S, fourth-generation Swift Sport",
+    "chassisCode": "ZC33S",
+    "engine": {
+      "code": "K14C",
+      "layout": "Inline-four, DOHC 16-valve",
+      "aspiration": "Turbo (Boosterjet)",
+      "displacementCc": 1371
+    },
+    "power": {
+      "ps": 140,
+      "rpm": "5,500",
+      "rating": "net"
+    },
+    "torque": {
+      "nm": 230,
+      "rpm": "2,500–3,500",
+      "rating": "net"
+    },
+    "transmission": {
+      "type": "Manual",
+      "gears": 6
+    },
+    "drivetrain": "FWD",
+    "engineLocation": "Front",
+    "bodyStyle": "5-door hatchback",
+    "fuel": "Petrol",
+    "market": "Japan",
+    "description": "A small hot hatch that proves performance is a ratio: 140 PS and strong low-down torque in a car that weighs under a tonne with the manual gearbox.",
+    "history": [
+      "The Swift Sport has long been Suzuki's small hot hatch. For the fourth generation, ZC33S, Suzuki replaced the naturally aspirated 1.6 with a turbocharged 1.4-litre Boosterjet engine.",
+      "Peak torque of 230 N·m arrives at 2,500 rpm, and the six-speed manual car weighs 970 kg. It feels quicker than its 140 PS suggests.",
+      "It is the first Swift Sport with a turbocharger, and the first registered in Japan as a three-number car, its body widened beyond the 1,700 mm compact-class limit."
+    ],
+    "generationNotes": "ZC33S (2017 on), the fourth Swift Sport, built on Suzuki's HEARTECT platform.",
+    "annotations": [
+      "1.4-litre Boosterjet turbo.",
+      "Under 1,000 kg with the manual gearbox.",
+      "The first Swift Sport with a turbocharger."
+    ],
+    "specifications": [
+      {
+        "label": "Kerb weight",
+        "value": "970 kg (6MT, catalogue)"
+      }
+    ],
+    "collections": [
+      "new-blood",
+      "street-legends"
+    ],
+    "image": "swift-1",
+    "gallery": [
+      "swift-2",
+      "swift-3"
+    ],
+    "availability": "arriving"
+  },
+  {
+    "id": "kg-024",
+    "archiveNo": 24,
+    "slug": "lexus-lfa-lfa10",
+    "brand": "lexus",
+    "model": "LFA",
+    "variant": "",
+    "fullName": "Lexus LFA",
+    "year": 2011,
+    "productionYears": "2010–2012",
+    "generation": "LFA10, single generation",
+    "chassisCode": "LFA10",
+    "engine": {
+      "code": "1LR-GUE",
+      "layout": "V10, DOHC 40-valve",
+      "aspiration": "Naturally aspirated",
+      "displacementCc": 4805
+    },
+    "power": {
+      "ps": 560,
+      "rpm": "8,700",
+      "rating": "net"
+    },
+    "torque": {
+      "nm": 480,
+      "rpm": "6,800",
+      "rating": "net"
+    },
+    "transmission": {
+      "type": "Automated manual",
+      "gears": 6,
+      "name": "ASG single-clutch"
+    },
+    "drivetrain": "RWD",
+    "engineLocation": "Front",
+    "bodyStyle": "2-door coupé",
+    "fuel": "Petrol",
+    "market": "Japan",
+    "description": "Ten years in development, a carbon-fibre structure woven in-house, and a V10 that revs so quickly an analogue needle could not keep up. Five hundred were built.",
+    "history": [
+      "The LFA took close to a decade to develop. Toyota began with an aluminium structure, then switched to carbon-fibre-reinforced plastic, building a circular loom in-house to weave parts of the chassis.",
+      "Its 4.8-litre V10 revs to 9,000 rpm and can climb from idle to the redline in about six-tenths of a second, too fast for an analogue needle, so the LFA has a digital tachometer. Yamaha helped tune the intake and exhaust sound.",
+      "Production was limited to 500 cars, built by hand at Toyota's Motomachi plant between 2010 and 2012."
+    ],
+    "generationNotes": "Single generation (2010–2012). Fifty of the 500 cars were built to Nürburgring Package specification with more power and revised aerodynamics.",
+    "annotations": [
+      "4.8-litre V10 with a 9,000 rpm redline.",
+      "Carbon-fibre-reinforced plastic structure.",
+      "500 built, 50 of them to Nürburgring Package specification."
+    ],
+    "specifications": [
+      {
+        "label": "Structure",
+        "value": "Carbon-fibre-reinforced plastic"
+      },
+      {
+        "label": "Production",
+        "value": "500 cars"
+      }
+    ],
+    "collections": [
+      "new-blood",
+      "rare-forms"
+    ],
+    "image": "lfa-1",
+    "gallery": [
+      "lfa-2",
+      "lfa-3"
+    ],
+    "availability": "archive"
+  },
+  {
+    "id": "kg-025",
+    "archiveNo": 25,
+    "slug": "lexus-lc-500-urz100",
+    "brand": "lexus",
+    "model": "LC 500",
+    "variant": "",
+    "fullName": "Lexus LC 500",
+    "year": 2017,
+    "productionYears": "2017–present",
+    "generation": "URZ100, LC",
+    "chassisCode": "URZ100",
+    "engine": {
+      "code": "2UR-GSE",
+      "layout": "V8, DOHC 32-valve",
+      "aspiration": "Naturally aspirated",
+      "displacementCc": 4968
+    },
+    "power": {
+      "ps": 477,
+      "rpm": "7,100",
+      "rating": "net"
+    },
+    "torque": {
+      "nm": 540,
+      "rpm": "4,800",
+      "rating": "net"
+    },
+    "transmission": {
+      "type": "Automatic",
+      "gears": 10
+    },
+    "drivetrain": "RWD",
+    "engineLocation": "Front",
+    "bodyStyle": "2-door coupé",
+    "fuel": "Petrol",
+    "market": "Japan",
+    "description": "A concept car that made it to production almost unchanged, powered by a naturally aspirated V8 at a time when rivals were downsizing. The LFA's successor as the Lexus design flagship.",
+    "history": [
+      "The LC began as the LF-LC concept of 2012, and Lexus kept most of the concept's proportions for production. It launched in 2017 as the first car on the company's GA-L rear-drive platform.",
+      "The LC 500 uses a naturally aspirated 5.0-litre V8 with a ten-speed automatic, in an era when most rivals had moved to smaller turbocharged engines. A hybrid LC 500h was sold alongside it.",
+      "It took over from the LFA as the brand's design flagship."
+    ],
+    "generationNotes": "URZ100 (2017–present). A convertible joined the coupé in 2020.",
+    "annotations": [
+      "Naturally aspirated 5.0-litre V8.",
+      "Ten-speed automatic gearbox.",
+      "The first model on the GA-L platform."
+    ],
+    "specifications": [
+      {
+        "label": "Platform",
+        "value": "GA-L"
+      }
+    ],
+    "collections": [
+      "new-blood"
+    ],
+    "image": "lc500-1",
+    "gallery": [
+      "lc500-2",
+      "lc500-3"
+    ],
+    "availability": "on-floor"
+  }
+]

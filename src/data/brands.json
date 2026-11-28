@@ -1,0 +1,10 @@
+[
+  { "id": "nissan", "name": "Nissan", "jp": "日産", "founded": 1933, "foundedNote": "founded as Jidosha Seizo", "headquarters": "Yokohama, Kanagawa", "note": "Skyline GT-R, Silvia and the standalone GT-R: four decades of Nissan performance." },
+  { "id": "toyota", "name": "Toyota", "jp": "トヨタ", "founded": 1937, "foundedNote": "Toyota Motor Co. established", "headquarters": "Toyota City, Aichi", "note": "From the hand-built 2000GT to the rally-bred GR Yaris." },
+  { "id": "honda", "name": "Honda", "jp": "ホンダ", "founded": 1948, "foundedNote": "Honda Motor Co. established", "headquarters": "Minato, Tokyo", "note": "High-revving engines, the NSX and the Type R badge." },
+  { "id": "mazda", "name": "Mazda", "jp": "マツダ", "founded": 1920, "foundedNote": "founded as Toyo Cork Kogyo", "headquarters": "Fuchū, Hiroshima", "note": "The only maker to build rotary engines in volume, and the Roadster." },
+  { "id": "mitsubishi", "name": "Mitsubishi", "jp": "三菱", "founded": 1970, "foundedNote": "Mitsubishi Motors established", "headquarters": "Minato, Tokyo", "note": "Four rally titles in a row and the technology-laden GTO." },
+  { "id": "subaru", "name": "Subaru", "jp": "スバル", "founded": 1953, "foundedNote": "founded as Fuji Heavy Industries", "headquarters": "Shibuya, Tokyo", "note": "Flat-four engines, all-wheel drive and three rally titles." },
+  { "id": "suzuki", "name": "Suzuki", "jp": "スズキ", "founded": 1909, "foundedNote": "founded as Suzuki Loom Works", "headquarters": "Hamamatsu, Shizuoka", "note": "Small cars, taken seriously: kei roadsters and light hot hatches." },
+  { "id": "lexus", "name": "Lexus", "jp": "レクサス", "founded": 1989, "foundedNote": "brand launched by Toyota", "headquarters": "Nagoya, Aichi", "note": "Toyota's luxury marque, and the V10 LFA." }
+]

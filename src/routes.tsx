@@ -1,0 +1,28 @@
+import type { ComponentType } from 'react';
+import { createBrowserRouter } from 'react-router';
+import { SiteLayout, PageLoading } from './components/layout/SiteLayout';
+import { RouteError } from './pages/RouteError';
+
+const page = (load: () => Promise<{ default: ComponentType }>) => async () => ({ Component: (await load()).default });
+
+export const router = createBrowserRouter([
+  {
+    path: '/',
+    Component: SiteLayout,
+    ErrorBoundary: RouteError,
+    HydrateFallback: PageLoading,
+    children: [
+      { index: true, lazy: page(() => import('./pages/Home')) },
+      { path: 'inventory', lazy: page(() => import('./pages/Inventory')) },
+      { path: 'inventory/:slug', lazy: page(() => import('./pages/VehicleDetail')) },
+      { path: 'collections', lazy: page(() => import('./pages/Collections')) },
+      { path: 'brands', lazy: page(() => import('./pages/Brands')) },
+      { path: 'journal', lazy: page(() => import('./pages/Journal')) },
+      { path: 'journal/:slug', lazy: page(() => import('./pages/Article')) },
+      { path: 'compare', lazy: page(() => import('./pages/Compare')) },
+      { path: 'contact', lazy: page(() => import('./pages/Contact')) },
+      { path: 'credits', lazy: page(() => import('./pages/Credits')) },
+      { path: '*', lazy: page(() => import('./pages/NotFound')) },
+    ],
+  },
+]);

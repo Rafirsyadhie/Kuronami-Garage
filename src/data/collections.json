@@ -1,0 +1,57 @@
+[
+  {
+    "id": "golden-era",
+    "title": "The Golden Era",
+    "category": "90s JDM Legends",
+    "jp": "黄金時代",
+    "jpReading": "ōgon jidai",
+    "jpMeaning": "golden age",
+    "intro": "The decade when Japanese makers had money, confidence and a 280 PS ceiling to push against. These are the cars that defined it.",
+    "body": "Between the late 1980s and the early 2000s, Japan's car industry produced an extraordinary run of performance cars. A voluntary 280 PS limit kept brochure figures identical, so engineers competed on everything else: all-wheel-drive systems, sequential turbos, aluminium bodies and rotary engines. This collection gathers the cars from that window, from the R32 GT-R to the kei-sized Cappuccino.",
+    "image": "bnr34-3"
+  },
+  {
+    "id": "rare-forms",
+    "title": "Rare Forms",
+    "category": "Rare & Collector JDM",
+    "jp": "希少車",
+    "jpReading": "kishōsha",
+    "jpMeaning": "rare car",
+    "intro": "Limited runs, run-out editions and cars built in the hundreds rather than the thousands.",
+    "body": "Some cars were rare from the day they were announced: 400 Impreza 22Bs for Japan, around 350 Toyota 2000GTs, 500 Lexus LFAs. Others became rare through time and attrition. Rare Forms brings together the low-volume specials and celebration editions that collectors seek out, each one documented with its production story.",
+    "image": "22b-2"
+  },
+  {
+    "id": "timeless-machines",
+    "title": "Timeless Machines",
+    "category": "Classic Japanese Cars",
+    "jp": "名車",
+    "jpReading": "meisha",
+    "jpMeaning": "celebrated car",
+    "intro": "The designs that put Japan on the map and have never really aged.",
+    "body": "Long before the 280 PS era, a handful of Japanese cars proved the country could build machines to rival anyone's. The Cosmo Sport made the rotary engine real, the 2000GT answered Europe's grand tourers, and the Hakosuka GT-R turned a family saloon into a race winner. Timeless Machines is our archive of the cars whose design and history still carry weight.",
+    "image": "2000gt-2"
+  },
+  {
+    "id": "new-blood",
+    "title": "New Blood",
+    "category": "Modern JDM Performance",
+    "jp": "新世代",
+    "jpReading": "shinsedai",
+    "jpMeaning": "new generation",
+    "intro": "Japanese performance after the ceiling came off: turbo triples, hand-built V6s and a naturally aspirated V8.",
+    "body": "When the 280 PS agreement ended in 2004, Japanese performance cars split in two directions. Some chased outright numbers, like the R35 GT-R and the Lexus LFA. Others went back to fundamentals, like the BRZ and the Swift Sport. New Blood collects the modern cars that carry the tradition forward, many of them still in production.",
+    "image": "fl5-2"
+  },
+  {
+    "id": "street-legends",
+    "title": "Street Legends",
+    "category": "Street & Drift Culture",
+    "jp": "走り屋",
+    "jpReading": "hashiriya",
+    "jpMeaning": "street racer",
+    "intro": "The cars that grew up on mountain passes and drift courses, and the tuning culture built around them.",
+    "body": "Japanese performance culture did not only happen on race circuits. It grew on mountain roads, in tuning shops and, later, at organised drift events. The cars in this collection are the ones that culture adopted: light, rear-driven coupés, turbocharged icons and hot hatches that respond to modification. We document them in standard specification, the way they left the factory.",
+    "image": "ae86-3"
+  }
+]

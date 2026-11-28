@@ -1,0 +1,428 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/archivo/wdth.css';
+@import '@fontsource-variable/archivo/wdth-italic.css';
+
+/* Shippori Mincho (SIL OFL 1.1), subset to the Japanese text used on the
+   site by scripts/fonts/subset.mjs. */
+@font-face {
+  font-family: 'Shippori Mincho';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('../assets/fonts/shippori-mincho-500.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Shippori Mincho';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url('../assets/fonts/shippori-mincho-800.woff2') format('woff2');
+}
+
+/*
+  Kuronami Garage design tokens.
+  Paper + ink print palette, one accent (vermilion), warm grey family,
+  square corners everywhere (print has no radii).
+*/
+@theme {
+  --color-paper: #f4f1e9;
+  --color-paper-deep: #ebe6da;
+  --color-white: #ffffff;
+  --color-ink: #252525;
+  --color-ink-soft: #3a3936;
+  --color-vermilion: #c83b32;
+  --color-vermilion-deep: #a9302a;
+  --color-muted: #777777;
+  --color-meta: #5c5954;
+  --color-line: #dcd8d0;
+  --color-line-strong: #c4bfb4;
+
+  --font-sans: 'Archivo Variable', 'Archivo', ui-sans-serif, system-ui, sans-serif;
+  --font-jp: 'Shippori Mincho', 'Hiragino Mincho ProN', 'Yu Mincho', serif;
+
+  --ease-out-strong: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out-soft: cubic-bezier(0.65, 0, 0.35, 1);
+
+  --breakpoint-xs: 26rem;
+}
+
+@layer base {
+  html {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-stretch: 100%;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    scroll-padding-top: 6rem;
+  }
+
+  body {
+    min-height: 100dvh;
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+
+  ::selection {
+    background: var(--color-vermilion);
+    color: var(--color-white);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-vermilion-deep);
+    outline-offset: 3px;
+  }
+
+  [hidden] {
+    display: none !important;
+  }
+
+  img {
+    color: transparent;
+  }
+
+  /* Japanese text uses the mincho face and never gets letter-spacing tricks */
+  :lang(ja) {
+    font-family: var(--font-jp);
+    letter-spacing: 0.02em;
+  }
+
+  input,
+  select,
+  textarea,
+  button {
+    font: inherit;
+    color: inherit;
+  }
+}
+
+/* ---------- Type roles ---------- */
+
+/* Expanded motorsport display face for headlines */
+@utility t-display {
+  font-family: var(--font-sans);
+  font-stretch: 112%;
+  font-weight: 760;
+  letter-spacing: -0.022em;
+  line-height: 1;
+  text-wrap: balance;
+}
+
+/* Wide italic for chassis codes and archive numerals */
+@utility t-code {
+  font-family: var(--font-sans);
+  font-style: italic;
+  font-stretch: 125%;
+  font-weight: 820;
+  letter-spacing: -0.01em;
+  line-height: 0.9;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Condensed caps for catalog labels and metadata */
+@utility t-label {
+  font-family: var(--font-sans);
+  font-stretch: 80%;
+  font-weight: 620;
+  font-size: 0.75rem;
+  letter-spacing: 0.09em;
+  line-height: 1.3;
+  text-transform: uppercase;
+}
+
+@utility t-num {
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+/* ---------- Layout ---------- */
+
+@utility shell {
+  width: 100%;
+  max-width: 90rem;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+  @media (width >= 48rem) {
+    padding-inline: 2rem;
+  }
+  @media (width >= 80rem) {
+    padding-inline: 3rem;
+  }
+}
+
+/* ---------- Controls ---------- */
+
+@utility btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.625rem;
+  min-height: 3rem;
+  padding: 0.75rem 1.25rem;
+  border: 1px solid var(--color-ink);
+  font-stretch: 88%;
+  font-weight: 640;
+  font-size: 0.8125rem;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  line-height: 1.1;
+  text-decoration: none;
+  cursor: pointer;
+  user-select: none;
+  transition:
+    background-color 160ms var(--ease-out-strong),
+    border-color 160ms var(--ease-out-strong),
+    color 160ms var(--ease-out-strong),
+    transform 120ms var(--ease-out-strong);
+  &:active {
+    transform: scale(0.97);
+  }
+  & svg {
+    transition: transform 200ms var(--ease-out-strong);
+    flex: none;
+  }
+  @media (hover: hover) {
+    &:hover svg.arrow {
+      transform: translateX(3px);
+    }
+  }
+  &:disabled,
+  &[aria-disabled='true'] {
+    opacity: 0.45;
+    cursor: not-allowed;
+    transform: none;
+  }
+}
+
+@utility btn-primary {
+  background: var(--color-ink);
+  color: var(--color-paper);
+  @media (hover: hover) {
+    &:hover:not(:disabled) {
+      background: var(--color-vermilion-deep);
+      border-color: var(--color-vermilion-deep);
+    }
+  }
+}
+
+@utility btn-ghost {
+  background: transparent;
+  color: var(--color-ink);
+  @media (hover: hover) {
+    &:hover:not(:disabled) {
+      background: var(--color-ink);
+      color: var(--color-paper);
+    }
+  }
+}
+
+/* Underlined inline action used in editorial copy and section heads */
+@utility link-rule {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-stretch: 88%;
+  font-weight: 640;
+  font-size: 0.8125rem;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.4em;
+  text-decoration-color: var(--color-line-strong);
+  transition:
+    color 160ms var(--ease-out-strong),
+    text-decoration-color 160ms var(--ease-out-strong);
+  & svg {
+    transition: transform 200ms var(--ease-out-strong);
+  }
+  @media (hover: hover) {
+    &:hover {
+      color: var(--color-vermilion-deep);
+      text-decoration-color: currentColor;
+    }
+    &:hover svg {
+      transform: translateX(3px);
+    }
+  }
+}
+
+@utility field {
+  width: 100%;
+  min-height: 3rem;
+  padding: 0.7rem 0.875rem;
+  background: var(--color-white);
+  border: 1px solid var(--color-line-strong);
+  border-radius: 0;
+  font-size: 1rem;
+  transition: border-color 140ms var(--ease-out-strong);
+  &::placeholder {
+    color: var(--color-meta);
+    opacity: 1;
+  }
+  &:hover {
+    border-color: var(--color-muted);
+  }
+  &:focus-visible {
+    outline: 2px solid var(--color-vermilion-deep);
+    outline-offset: 0;
+    border-color: var(--color-ink);
+  }
+  &[aria-invalid='true'] {
+    border-color: var(--color-vermilion-deep);
+  }
+}
+
+/* Square checkbox that keeps native semantics and keyboard behaviour */
+@utility checkbox {
+  appearance: none;
+  flex: none;
+  width: 1.125rem;
+  height: 1.125rem;
+  border: 1px solid var(--color-ink-soft);
+  background: var(--color-white) center / 0.75rem no-repeat;
+  cursor: pointer;
+  transition:
+    background-color 140ms var(--ease-out-strong),
+    border-color 140ms var(--ease-out-strong);
+  &:checked {
+    border-color: var(--color-ink);
+    background-color: var(--color-ink);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2 6.2l2.6 2.6L10 3.4' fill='none' stroke='%23f4f1e9' stroke-width='1.8'/%3E%3C/svg%3E");
+  }
+  &:focus-visible {
+    outline: 2px solid var(--color-vermilion-deep);
+    outline-offset: 2px;
+  }
+}
+
+/* Native select restyled to match fields while staying a real select */
+@utility select-field {
+  appearance: none;
+  padding-right: 2.5rem;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23252525' stroke-width='1.5'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.9rem center;
+  cursor: pointer;
+}
+
+/* ---------- Editorial details ---------- */
+
+/* Drop cap for editorial introductions */
+@utility dropcap {
+  &::first-letter {
+    float: left;
+    font-stretch: 112%;
+    font-weight: 800;
+    font-size: 3.6em;
+    line-height: 0.82;
+    margin: 0.06em 0.12em 0 0;
+    color: var(--color-ink);
+  }
+}
+
+@utility vertical-jp {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: var(--font-jp);
+  letter-spacing: 0.18em;
+}
+
+/* Image hover: gentle push-in, used inside overflow-hidden frames */
+@utility zoom-media {
+  transition: transform 700ms var(--ease-out-strong);
+  @media (hover: hover) {
+    .group:hover & {
+      transform: scale(1.035);
+    }
+  }
+}
+
+/* ---------- Motion ---------- */
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes unveil {
+  from {
+    clip-path: inset(0 0 0 100%);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+@keyframes draw-x {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .anim-rise {
+    animation: rise 700ms var(--ease-out-strong) both;
+    animation-delay: var(--d, 0ms);
+  }
+  .anim-unveil {
+    animation: unveil 1100ms var(--ease-in-out-soft) both;
+    animation-delay: var(--d, 0ms);
+  }
+  .anim-draw {
+    transform-origin: left;
+    animation: draw-x 900ms var(--ease-out-strong) both;
+    animation-delay: var(--d, 0ms);
+  }
+
+  /* Section reveals use scroll-driven timelines where supported; content is
+     fully visible without support. */
+  @supports (animation-timeline: view()) {
+    .reveal {
+      animation: rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 40%;
+    }
+  }
+
+  ::view-transition-old(root) {
+    animation: 180ms var(--ease-out-strong) both vt-out;
+  }
+  ::view-transition-new(root) {
+    animation: 320ms var(--ease-out-strong) both vt-in;
+  }
+}
+
+@keyframes vt-out {
+  to {
+    opacity: 0;
+  }
+}
+@keyframes vt-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 1ms !important;
+  }
+}
