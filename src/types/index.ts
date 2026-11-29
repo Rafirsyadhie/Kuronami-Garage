@@ -120,6 +120,8 @@ export interface ImageAsset {
   height: number;
   widths: number[];
   color: string;
+  /** Tiny blurred WebP data URI shown while the photo loads (scripts/images/lqip.mjs). */
+  lqip?: string;
   focus?: string;
   credit: {
     title: string;

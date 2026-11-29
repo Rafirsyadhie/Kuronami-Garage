@@ -55,6 +55,7 @@ Requires Node 20+ (developed on Node 24).
 | `npm run check` | TypeScript (`tsc -b`) plus `scripts/validate-data.mjs` |
 | `npm run validate:data` | Referential checks: brands, collections, images, related vehicles, cover/month features, chassis-code entries, subset-font coverage |
 | `npm run images:fetch` | Downloads the photos listed in `scripts/images/picks.json` from Wikimedia Commons, writes WebP sizes to `public/images/photos/` and regenerates `src/data/images.json` |
+| `npm run images:lqip` | Regenerates the blurred placeholders in `src/data/images.json` from the 640px WebP files |
 | `npm run fonts:subset` | Re-subsets Shippori Mincho to the Japanese characters used in `src/` (run after adding Japanese text; `validate:data` fails if a glyph is missing) |
 
 ## Project structure
@@ -102,6 +103,10 @@ it (for example, the Supra entry uses a twin-turbo RZ-S, the RZ's sister trim, n
 and converted to WebP (640/1280/1920 px) with no other edits. Credits appear when the
 pointer is over a photograph (or focus is inside it), in the lightbox, and on `/credits`. Photographs show representative examples of each model,
 not specific cars for sale.
+
+Each entry also carries a 20px blurred placeholder (`lqip`, about 140 bytes) that `<Photo>`
+paints behind the image, so a soft preview shows while the photograph loads.
+`npm run images:lqip` regenerates them; `images:fetch` runs it automatically.
 
 To replace a photo, edit its entry in `scripts/images/picks.json`, delete the matching
 file in `.image-cache/`, and run `npm run images:fetch`.

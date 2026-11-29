@@ -8,6 +8,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
+import { addPlaceholders } from './lqip.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const picks = JSON.parse(await fs.readFile(path.join(root, 'scripts/images/picks.json'), 'utf8'));
@@ -125,4 +126,5 @@ await sharp(path.join(cacheDir, `${OG_SOURCE}.jpg`)).rotate()
   .toFile(path.join(root, 'public/og-image.jpg'));
 
 await fs.writeFile(dataFile, JSON.stringify(images, null, 2) + '\n');
+await addPlaceholders();
 console.log(`wrote ${Object.keys(images).length} images`);

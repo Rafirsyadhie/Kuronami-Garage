@@ -14,7 +14,8 @@ interface PhotoProps {
 
 /**
  * Responsive photograph from the local library. Renders a plain <img> with a
- * WebP srcset; the parent controls aspect ratio and cropping.
+ * WebP srcset and a blurred placeholder behind it; the parent controls aspect
+ * ratio and cropping.
  */
 export function Photo({ id, sizes, className = '', priority = false, alt, position }: PhotoProps) {
   const img = getImage(id);
@@ -44,7 +45,14 @@ export function Photo({ id, sizes, className = '', priority = false, alt, positi
       decoding={priority ? 'sync' : 'async'}
       fetchPriority={priority ? 'high' : 'auto'}
       className={`object-cover ${className}`}
-      style={{ objectPosition: position ?? img.focus ?? '50% 55%', backgroundColor: img.color }}
+      style={{
+        objectPosition: position ?? img.focus ?? '50% 55%',
+        // Blurred preview behind the photo until it loads; the dominant colour covers the gap before that.
+        backgroundColor: img.color,
+        backgroundImage: img.lqip ? `url(${img.lqip})` : undefined,
+        backgroundSize: 'cover',
+        backgroundPosition: position ?? img.focus ?? '50% 55%',
+      }}
     />
   );
 }
