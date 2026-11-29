@@ -25,6 +25,13 @@ React, TypeScript and Tailwind CSS, with a static JSON dataset and no backend.
   related stories and vehicles, and a prefilled inquiry link.
 - **Comparison** (`/compare`): up to three vehicles, selectable from cards or directly
   on the page, persisted in `localStorage`, with the highest figure in each row marked.
+- **Chassis code decoder** (`/decoder`): type a code such as `BNR32`, `E-JZA80` or
+  `CBA R35` and see each part explained (engine, drivetrain, model line, generation,
+  version), with the car it belongs to. Emissions prefixes are recognised and explained;
+  unknown codes get close suggestions instead of a guess. Breakdowns live in
+  `src/data/chassis.json`, where only well-documented parts are split out, and
+  `validate:data` checks that every car has an entry whose parts spell its code.
+  Each detail page links to its own decoding.
 - **Collections** (`/collections`) and **makers** (`/brands`), both generated from the dataset.
 - **Journal** (`/journal`, `/journal/:slug`): eight demo stories with category filter,
   related vehicles and related stories.
@@ -46,7 +53,7 @@ Requires Node 20+ (developed on Node 24).
 | Script | What it does |
 | --- | --- |
 | `npm run check` | TypeScript (`tsc -b`) plus `scripts/validate-data.mjs` |
-| `npm run validate:data` | Referential checks: brands, collections, images, related vehicles, cover/month features, subset-font coverage |
+| `npm run validate:data` | Referential checks: brands, collections, images, related vehicles, cover/month features, chassis-code entries, subset-font coverage |
 | `npm run images:fetch` | Downloads the photos listed in `scripts/images/picks.json` from Wikimedia Commons, writes WebP sizes to `public/images/photos/` and regenerates `src/data/images.json` |
 | `npm run fonts:subset` | Re-subsets Shippori Mincho to the Japanese characters used in `src/` (run after adding Japanese text; `validate:data` fails if a glyph is missing) |
 
@@ -54,7 +61,7 @@ Requires Node 20+ (developed on Node 24).
 
 ```
 src/
-  data/            vehicles, collections, brands, articles, images, site (JSON)
+  data/            vehicles, collections, brands, articles, images, chassis codes, site (JSON)
   lib/             data access + formatting, inventory filtering, comparison state, journal, page meta
   components/
     layout/        header (with <dialog> mobile menu), footer, site layout

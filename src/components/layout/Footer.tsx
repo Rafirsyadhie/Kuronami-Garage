@@ -40,6 +40,11 @@ export function Footer() {
                   Compare
                 </Link>
               </li>
+              <li>
+                <Link to="/decoder" viewTransition className={linkCls}>
+                  Code decoder
+                </Link>
+              </li>
             </ul>
           </div>
           <div>

@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router';
 import { Menu, X, Columns3 } from 'lucide-react';
-import { navItems } from './nav';
+import { extraItems, navItems } from './nav';
 import { Wordmark } from './Wordmark';
 import { useCompare } from '../../lib/compare';
 import { site } from '../../lib/data';
@@ -130,6 +130,15 @@ export function Header() {
                   >
                     <span className="t-label t-num text-meta">{String(i + 1).padStart(2, '0')}</span>
                     <span className="t-display text-[1.75rem]">{item.label}</span>
+                  </NavLink>
+                </li>
+              ))}
+            </ul>
+            <ul className="mt-6 flex flex-wrap gap-x-6 gap-y-2">
+              {extraItems.map((item) => (
+                <li key={item.to}>
+                  <NavLink to={item.to} viewTransition onClick={() => dialogRef.current?.close()} className="link-rule">
+                    {item.label}
                   </NavLink>
                 </li>
               ))}

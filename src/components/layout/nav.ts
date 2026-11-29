@@ -6,3 +6,9 @@ export const navItems = [
   { to: '/journal', label: 'Journal', end: false },
   { to: '/contact', label: 'Contact', end: false },
 ] as const;
+
+/** Secondary destinations listed under the main links in the mobile menu. */
+export const extraItems = [
+  { to: '/decoder', label: 'Code decoder' },
+  { to: '/compare', label: 'Compare' },
+] as const;

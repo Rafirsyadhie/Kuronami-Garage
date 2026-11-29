@@ -14,6 +14,7 @@ const brands = read('brands.json');
 const articles = read('articles.json');
 const images = read('images.json');
 const site = read('site.json');
+const chassis = read('chassis.json');
 
 const errors = [];
 const fail = (msg) => errors.push(msg);
@@ -84,6 +85,22 @@ for (const [id, img] of Object.entries(images)) {
 const covered = new Set(fs.readFileSync(path.join(root, 'src/assets/fonts/jp-glyphs.txt'), 'utf8').trim());
 const missing = [...(await collectJapanese(root))].filter((ch) => !covered.has(ch));
 if (missing.length) fail(`Japanese characters missing from the subset font: ${missing.join('')} (run npm run fonts:subset)`);
+
+// Chassis-code decoder: one entry per vehicle, and its parts must spell the code.
+const kinds = new Set(['engine', 'drive', 'body', 'model', 'generation', 'variant']);
+for (const v of vehicles) {
+  const entry = chassis[v.chassisCode];
+  if (!entry) {
+    fail(`chassis.json: no entry for ${v.chassisCode} (${v.slug})`);
+    continue;
+  }
+  const joined = entry.segments.map((s) => s.text).join('');
+  if (joined !== v.chassisCode) fail(`chassis.json: ${v.chassisCode} segments spell "${joined}"`);
+  for (const s of entry.segments) if (!kinds.has(s.kind)) fail(`chassis.json: ${v.chassisCode} has unknown kind "${s.kind}"`);
+}
+for (const code of Object.keys(chassis)) {
+  if (!vehicles.some((v) => v.chassisCode === code)) fail(`chassis.json: ${code} matches no vehicle`);
+}
 
 if (errors.length) {
   console.error(`Data validation failed with ${errors.length} problem(s):`);

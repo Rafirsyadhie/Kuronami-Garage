@@ -101,6 +101,10 @@ export default function VehicleDetail() {
             <div className="lg:text-right">
               <p className="t-label text-meta">Chassis code</p>
               <p className="t-code mt-2 text-[clamp(3rem,7vw,5.5rem)] text-ink">{v.chassisCode}</p>
+              <Link to={`/decoder?code=${v.chassisCode}`} viewTransition className="link-rule mt-1">
+                What does {v.chassisCode} mean?
+                <ArrowRight aria-hidden size={15} strokeWidth={1.75} />
+              </Link>
             </div>
           </div>
         </div>

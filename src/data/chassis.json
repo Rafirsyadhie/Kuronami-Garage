@@ -1,0 +1,165 @@
+{
+  "BNR32": {
+    "segments": [
+      { "text": "B", "kind": "engine", "meaning": "RB26DETT engine: the 2.6-litre twin-turbo six built for the GT-R." },
+      { "text": "N", "kind": "drive", "meaning": "Four-wheel drive, here the ATTESA E-TS system." },
+      { "text": "R", "kind": "model", "meaning": "Skyline model line." },
+      { "text": "32", "kind": "generation", "meaning": "The R32, eighth-generation Skyline." }
+    ],
+    "note": "Lesser R32s show how the letters move: HCR32 has the RB20 engine (H) and HICAS steering (C), ECR32 the RB25 (E)."
+  },
+  "BNR34": {
+    "segments": [
+      { "text": "B", "kind": "engine", "meaning": "RB26DETT engine, carried over from the R32 and R33 GT-R." },
+      { "text": "N", "kind": "drive", "meaning": "Four-wheel drive (ATTESA E-TS Pro)." },
+      { "text": "R", "kind": "model", "meaning": "Skyline model line." },
+      { "text": "34", "kind": "generation", "meaning": "The R34, tenth-generation Skyline." }
+    ],
+    "note": "The R33 GT-R in between was the BCNR33: the extra C marks HICAS four-wheel steering."
+  },
+  "S15": {
+    "segments": [
+      { "text": "S", "kind": "model", "meaning": "Nissan's S platform, home of the Silvia." },
+      { "text": "15", "kind": "generation", "meaning": "The S15, seventh and final Silvia (after the S13 and S14)." }
+    ]
+  },
+  "KPGC10": {
+    "segments": [
+      { "text": "K", "kind": "body", "meaning": "Two-door hardtop body. The four-door GT-R was the PGC10." },
+      { "text": "PG", "kind": "engine", "meaning": "Series code of the GT-R with the Prince-designed S20 twin-cam six." },
+      { "text": "C10", "kind": "generation", "meaning": "The C10, third-generation Skyline, nicknamed Hakosuka." }
+    ]
+  },
+  "R35": {
+    "segments": [
+      { "text": "R", "kind": "model", "meaning": "The R carried over from the Skyline line, though the car is no longer a Skyline." },
+      { "text": "35", "kind": "generation", "meaning": "Numbered on from the R34: the first standalone GT-R." }
+    ]
+  },
+  "JZA80": {
+    "segments": [
+      { "text": "JZ", "kind": "engine", "meaning": "JZ engine family, here the 2JZ-GTE twin-turbo six." },
+      { "text": "A", "kind": "model", "meaning": "Toyota's A series: the Celica XX and Supra line (A40, A60, A70, A80)." },
+      { "text": "80", "kind": "generation", "meaning": "The A80, fourth-generation Supra." }
+    ],
+    "note": "Registration papers often show E-JZA80. The E- is a Japanese emissions-regulation prefix, not part of the model code."
+  },
+  "AE86": {
+    "segments": [
+      { "text": "A", "kind": "engine", "meaning": "A-series engine, here the 4A-GEU twin-cam four." },
+      { "text": "E", "kind": "model", "meaning": "Toyota's E series: the Corolla family." },
+      { "text": "86", "kind": "variant", "meaning": "The rear-drive coupé within the fifth-generation (E80) Corolla range." }
+    ],
+    "note": "The 1.5-litre version was the AE85: same body, different engine number."
+  },
+  "MF10": {
+    "segments": [
+      { "text": "M", "kind": "engine", "meaning": "M-series engine, here the 3M twin-cam six." },
+      { "text": "F10", "kind": "model", "meaning": "Model code of the 2000GT, which had a single generation." }
+    ]
+  },
+  "GXPA16": {
+    "segments": [
+      { "text": "G", "kind": "engine", "meaning": "G-series engine, here the G16E-GTS turbo three." },
+      { "text": "XPA16", "kind": "model", "meaning": "Model code within Toyota's XP (Yaris) family." }
+    ]
+  },
+  "NA1": {
+    "segments": [
+      { "text": "NA", "kind": "model", "meaning": "Honda's model code for the NSX." },
+      { "text": "1", "kind": "variant", "meaning": "First version, with the 3.0-litre C30A. The 3.2-litre manual car is the NA2." }
+    ]
+  },
+  "EK9": {
+    "segments": [
+      { "text": "EK", "kind": "model", "meaning": "Sixth-generation Civic hatchback." },
+      { "text": "9", "kind": "variant", "meaning": "Type R, with the B16B. The EK4 was the SiR." }
+    ]
+  },
+  "AP1": {
+    "segments": [
+      { "text": "AP", "kind": "model", "meaning": "Honda's model code for the S2000." },
+      { "text": "1", "kind": "variant", "meaning": "First version, with the 2.0-litre F20C. The later 2.2-litre car is the AP2." }
+    ]
+  },
+  "FL5": {
+    "segments": [
+      { "text": "FL", "kind": "model", "meaning": "Eleventh-generation Civic." },
+      { "text": "5", "kind": "variant", "meaning": "Type R, with the K20C1 turbo four." }
+    ]
+  },
+  "FD3S": {
+    "segments": [
+      { "text": "FD", "kind": "generation", "meaning": "Third-generation RX-7, following the SA/FB and the FC." },
+      { "text": "3S", "kind": "variant", "meaning": "Suffix for this body with the 13B-REW twin-turbo rotary." }
+    ]
+  },
+  "NA6CE": {
+    "segments": [
+      { "text": "NA", "kind": "generation", "meaning": "First-generation Roadster (MX-5 / Miata)." },
+      { "text": "6", "kind": "engine", "meaning": "1.6-litre B6 engine. The later 1.8-litre car is the NA8C." },
+      { "text": "CE", "kind": "variant", "meaning": "Market and body suffix of the Japanese Eunos Roadster." }
+    ]
+  },
+  "L10B": {
+    "segments": [
+      { "text": "L10", "kind": "model", "meaning": "Cosmo Sport, Mazda's first rotary car, with the 10A twin-rotor." },
+      { "text": "B", "kind": "variant", "meaning": "Second series from 1968, with a longer wheelbase. The first series is the L10A." }
+    ]
+  },
+  "CP9A": {
+    "segments": [
+      { "text": "CP", "kind": "model", "meaning": "Body of the Lancer Evolution V and VI (IV was CN, VII to IX were CT)." },
+      { "text": "9", "kind": "engine", "meaning": "4G63 2.0-litre turbo, the number every Evolution up to IX carries." },
+      { "text": "A", "kind": "variant", "meaning": "Mitsubishi model suffix." }
+    ]
+  },
+  "Z16A": {
+    "segments": [
+      { "text": "Z16A", "kind": "model", "meaning": "Mitsubishi's code for the twin-turbo, four-wheel-drive GTO." }
+    ]
+  },
+  "GC8": {
+    "segments": [
+      { "text": "GC", "kind": "model", "meaning": "First-generation Impreza saloon and coupé (the wagon is GF)." },
+      { "text": "8", "kind": "engine", "meaning": "Turbocharged engine version, shared with the WRX." }
+    ]
+  },
+  "VAB": {
+    "segments": [
+      { "text": "VA", "kind": "generation", "meaning": "First WRX generation sold as its own model, apart from the Impreza." },
+      { "text": "B", "kind": "variant", "meaning": "STI, with the EJ20 turbo in Japan. The FA20-engined WRX S4 is the VAG." }
+    ]
+  },
+  "ZD8": {
+    "segments": [
+      { "text": "ZD8", "kind": "generation", "meaning": "Second-generation BRZ with the 2.4-litre FA24. The first generation was the ZC6." }
+    ]
+  },
+  "EA11R": {
+    "segments": [
+      { "text": "EA", "kind": "model", "meaning": "Suzuki's model code for the Cappuccino." },
+      { "text": "11", "kind": "engine", "meaning": "First version, with the F6A three. The later K6A car is the EA21R." },
+      { "text": "R", "kind": "variant", "meaning": "Body suffix." }
+    ]
+  },
+  "ZC33S": {
+    "segments": [
+      { "text": "ZC", "kind": "model", "meaning": "Swift model series." },
+      { "text": "33", "kind": "generation", "meaning": "Fourth Swift Sport, with the K14C turbo, after the ZC31S and ZC32S." },
+      { "text": "S", "kind": "variant", "meaning": "Body suffix." }
+    ]
+  },
+  "LFA10": {
+    "segments": [
+      { "text": "LFA", "kind": "model", "meaning": "Lexus LFA." },
+      { "text": "10", "kind": "generation", "meaning": "First and only series: 500 cars were built." }
+    ]
+  },
+  "URZ100": {
+    "segments": [
+      { "text": "UR", "kind": "engine", "meaning": "UR V8 family, here the 5.0-litre 2UR-GSE." },
+      { "text": "Z100", "kind": "model", "meaning": "LC model series. The hybrid LC 500h is the GWZ100." }
+    ]
+  }
+}
