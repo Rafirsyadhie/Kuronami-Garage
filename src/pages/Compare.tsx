@@ -21,35 +21,32 @@ import { SectionHead } from '../components/ui/SectionHead';
 
 interface Row {
   label: string;
-  jp: string;
   value: (v: Vehicle) => string;
   /** Numeric accessor: the highest value in the row is marked. */
   metric?: (v: Vehicle) => number;
 }
 
 const rows: Row[] = [
-  { label: 'Model year', jp: '年式', value: (v) => String(v.year) },
-  { label: 'Chassis code', jp: '型式', value: (v) => v.chassisCode },
-  { label: 'Engine', jp: 'エンジン', value: (v) => `${v.engine.code}, ${engineLayoutShort(v)}` },
-  { label: 'Induction', jp: '吸気方式', value: (v) => v.engine.aspiration },
-  { label: 'Displacement', jp: '総排気量', value: (v) => `${num(v.engine.displacementCc)} cc`, metric: (v) => v.engine.displacementCc },
+  { label: 'Model year', value: (v) => String(v.year) },
+  { label: 'Chassis code', value: (v) => v.chassisCode },
+  { label: 'Engine', value: (v) => `${v.engine.code}, ${engineLayoutShort(v)}` },
+  { label: 'Induction', value: (v) => v.engine.aspiration },
+  { label: 'Displacement', value: (v) => `${num(v.engine.displacementCc)} cc`, metric: (v) => v.engine.displacementCc },
   {
     label: 'Horsepower',
-    jp: '最高出力',
     value: (v) => `${v.power.ps} PS at ${v.power.rpm} rpm${v.power.rating === 'gross' ? ' (gross)' : ''}`,
     metric: (v) => v.power.ps,
   },
   {
     label: 'Torque',
-    jp: '最大トルク',
     value: (v) => `${v.torque.nm} N·m at ${v.torque.rpm} rpm${v.torque.rating === 'gross' ? ' (gross)' : ''}`,
     metric: (v) => v.torque.nm,
   },
-  { label: 'Specific output', jp: 'リッター出力', value: (v) => `${specificOutput(v)} PS per litre`, metric: specificOutput },
-  { label: 'Transmission', jp: '変速機', value: (v) => (v.transmission.name ? `${formatTransmission(v)} (${v.transmission.name})` : formatTransmission(v)) },
-  { label: 'Drivetrain', jp: '駆動方式', value: (v) => (v.drivetrainNote ? `${v.drivetrain}, ${v.drivetrainNote}` : v.drivetrain) },
-  { label: 'Engine position', jp: 'エンジン配置', value: (v) => `${v.engineLocation}-engine` },
-  { label: 'Body style', jp: 'ボディ形状', value: (v) => v.bodyStyle },
+  { label: 'Specific output', value: (v) => `${specificOutput(v)} PS per litre`, metric: specificOutput },
+  { label: 'Transmission', value: (v) => (v.transmission.name ? `${formatTransmission(v)} (${v.transmission.name})` : formatTransmission(v)) },
+  { label: 'Drivetrain', value: (v) => (v.drivetrainNote ? `${v.drivetrain}, ${v.drivetrainNote}` : v.drivetrain) },
+  { label: 'Engine position', value: (v) => `${v.engineLocation}-engine` },
+  { label: 'Body style', value: (v) => v.bodyStyle },
 ];
 
 function SlotSelect({ index, current }: { index: number; current?: Vehicle }) {
@@ -97,8 +94,7 @@ export default function Compare() {
     <div className="shell pt-10 md:pt-14">
       <SectionHead
         as="h1"
-        jp="比較"
-        jpGloss="Comparison"
+        kicker="Comparison"
         title="Compare vehicles"
         meta={`${vehicles.length} of ${COMPARE_LIMIT} selected`}
       />
@@ -116,10 +112,7 @@ export default function Compare() {
 
       {vehicles.length === 0 && (
         <div className="mt-8 border border-dashed border-line-strong bg-white px-6 py-8 text-center">
-          <p lang="ja" className="font-jp text-2xl text-vermilion-deep">
-            未選択
-          </p>
-          <p className="mt-2 text-ink-soft">No vehicles selected yet. Use the menus below or browse the inventory.</p>
+          <p className="text-ink-soft">No vehicles selected yet. Use the menus below or browse the inventory.</p>
         </div>
       )}
 
@@ -178,9 +171,6 @@ export default function Compare() {
               return (
                 <tr key={r.label} className="border-t border-line">
                   <th scope="row" className="sticky left-0 z-10 bg-paper py-3 pr-3 align-top font-normal">
-                    <span lang="ja" className="block font-jp text-xs text-meta">
-                      {r.jp}
-                    </span>
                     <span className="t-label text-ink-soft">{r.label}</span>
                   </th>
                   {slots.map((v, i) => {

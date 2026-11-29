@@ -25,6 +25,8 @@
   square corners everywhere (print has no radii).
 */
 @theme {
+  /* One fixed gap between page sections, the same on every screen size. */
+  --spacing-section: 5rem;
   --color-paper: #f4f1e9;
   --color-paper-deep: #ebe6da;
   --color-white: #ffffff;
@@ -325,6 +327,25 @@
   text-orientation: upright;
   font-family: var(--font-jp);
   letter-spacing: 0.18em;
+}
+
+/* Photo credit revealed on hover or keyboard focus (see PhotoCredit) */
+.credit-host .photo-credit {
+  opacity: 0;
+  transform: translateY(4px);
+  transition:
+    opacity 200ms var(--ease-out-strong),
+    transform 200ms var(--ease-out-strong);
+}
+.credit-host:hover .photo-credit,
+.credit-host:focus-within .photo-credit {
+  opacity: 1;
+  transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .credit-host .photo-credit {
+    transform: none;
+  }
 }
 
 /* Image hover: gentle push-in, used inside overflow-hidden frames */

@@ -11,16 +11,16 @@ React, TypeScript and Tailwind CSS, with a static JSON dataset and no backend.
 
 ## Features
 
-- **Homepage as a magazine cover**: nameplate, cover car with a catalogue plate,
-  cover lines that link to real stories, a cover-story spread, collections index,
-  maker directory, curated inventory, journal, Car of the Month and inquiry block.
+- **Homepage as a magazine cover**: nameplate, cover car with a spec strip under the
+  photograph, cover lines that link to real stories, collections index, maker
+  directory, curated inventory, journal, Car of the Month and inquiry block.
 - **Inventory** (`/inventory`): search by name, maker, model, chassis or engine code
   (diacritic- and hyphen-insensitive, so `gtr` finds GT-R and `makinen` finds
   Mäkinen); faceted filters for maker, collection, era, transmission and drivetrain
   with live counts; seven sort orders; grid and list views; an empty state with reset.
   All state lives in the URL, so filtered views can be linked and the back button works.
 - **Vehicle detail** (`/inventory/:slug`): editorial profile, editor's notes, history,
-  generation, a 諸元 (specification) panel, full technical table, performance meters
+  generation, a specification panel, full technical table, performance meters
   against the archive, gallery with a keyboard-accessible lightbox, collections,
   related stories and vehicles, and a prefilled inquiry link.
 - **Comparison** (`/compare`): up to three vehicles, selectable from cards or directly
@@ -62,7 +62,7 @@ src/
     inventory/     filter panel, active filters, empty state
     vehicle/       card, list row, spec table, compare toggle, lightbox, meters
     compare/       floating comparison tray
-    journal/       article card, demo note
+    journal/       article card
     contact/       inquiry form
     ui/            photo, seal, section heads, no-break helper
   pages/           route components (lazy-loaded)
@@ -91,9 +91,9 @@ certain it was left out rather than estimated.
 All 83 photographs come from Wikimedia Commons under CC0, public domain, CC BY or
 CC BY-SA licences, as listed on each file page at download time. Each was checked by
 eye to show the correct model, and trim or year where the Commons description states
-it (for example, the Supra entry uses photos labelled RZ, not SZ). They are resized
-and converted to WebP (640/1280/1920 px) with no other edits. Credits appear under
-each image and on `/credits`. Photographs show representative examples of each model,
+it (for example, the Supra entry uses a twin-turbo RZ-S, the RZ's sister trim, not an SZ). They are resized
+and converted to WebP (640/1280/1920 px) with no other edits. Credits appear when the
+pointer is over a photograph (or focus is inside it), in the lightbox, and on `/credits`. Photographs show representative examples of each model,
 not specific cars for sale.
 
 To replace a photo, edit its entry in `scripts/images/picks.json`, delete the matching
@@ -108,12 +108,13 @@ file in `.image-cache/`, and run `npm run images:fetch`.
   display and the masthead, wide italic for chassis codes, condensed caps for
   catalogue labels. Shippori Mincho is used only for Japanese text, subset to the
   glyphs on the site.
+- **Spacing**: one fixed gap between page sections (`--spacing-section`, 5rem) on
+  every screen size.
 - **Shape**: square corners everywhere, hairline rules and catalogue tables instead
   of shadows and rounded cards.
-- **Japanese details**: every Japanese label has a meaning tied to its context:
-  catalogue specification terms (型式 chassis code, 最高出力 max power), section labels
-  (在庫 inventory, 読み物 journal), collection names (黄金時代 golden age, 走り屋 street
-  racer) and the brand seal 黒波, "black wave".
+- **Japanese details**: used sparingly as accents: the brand seal 黒波 ("black wave"),
+  the vertical cover line on the hero photograph, 今月の一台 on Car of the Month, the
+  inquiry stamp and the makers' names in katakana. Interface labels are English.
 - **Motion**: one orchestrated hero entrance, scroll-linked section reveals where
   supported, cross-fading route transitions via the View Transitions API, small hover
   and press feedback. Everything is disabled under `prefers-reduced-motion`.

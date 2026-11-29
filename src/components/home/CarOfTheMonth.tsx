@@ -1,7 +1,7 @@
 import { Link } from 'react-router';
 import { ArrowRight } from 'lucide-react';
 import { archiveNo, displayName, getBrand, litres, monthVehicle as v, site } from '../../lib/data';
-import { Credit, Photo } from '../ui/Photo';
+import { Photo, PhotoCredit } from '../ui/Photo';
 
 /**
  * Car of the Month: a full-bleed photograph with an overlapping data panel,
@@ -20,10 +20,11 @@ export function CarOfTheMonth() {
   ];
 
   return (
-    <section aria-labelledby="month-title" className="mt-24 md:mt-32">
+    <section aria-labelledby="month-title" className="mt-section">
       <div className="relative">
-        <div className="relative h-[clamp(20rem,52vw,44rem)] overflow-hidden bg-paper-deep">
+        <div className="credit-host relative h-[clamp(20rem,52vw,44rem)] overflow-hidden bg-paper-deep">
           <Photo id={v.image} sizes="100vw" className="size-full" position="50% 60%" />
+          <PhotoCredit id={v.image} corner="tl" />
         </div>
 
         <div className="shell relative -mt-24 md:-mt-40">
@@ -41,9 +42,6 @@ export function CarOfTheMonth() {
                 </p>
                 <p className="t-label t-num text-meta">{archiveNo(v)}</p>
               </div>
-              <p lang="ja" className="mt-1 font-jp text-sm text-meta md:hidden">
-                今月の一台
-              </p>
 
               <h2 id="month-title" className="t-display mt-5 text-[clamp(2rem,4vw,3.5rem)]">
                 {brand.name} {displayName(v)}
@@ -73,17 +71,14 @@ export function CarOfTheMonth() {
                 ))}
               </dl>
 
-              <div className="mt-7 flex flex-wrap items-center justify-between gap-4">
-                <div className="flex flex-wrap gap-3">
-                  <Link to={`/inventory/${v.slug}`} viewTransition className="btn btn-primary">
-                    View the {displayName(v)}
-                    <ArrowRight aria-hidden size={16} className="arrow" />
-                  </Link>
-                  <Link to={`/contact?vehicle=${v.slug}`} viewTransition className="btn btn-ghost">
-                    Inquire
-                  </Link>
-                </div>
-                <Credit id={v.image} className="text-xs text-meta" />
+              <div className="mt-7 flex flex-wrap gap-3">
+                <Link to={`/inventory/${v.slug}`} viewTransition className="btn btn-primary">
+                  View the {displayName(v)}
+                  <ArrowRight aria-hidden size={16} className="arrow" />
+                </Link>
+                <Link to={`/contact?vehicle=${v.slug}`} viewTransition className="btn btn-ghost">
+                  Inquire
+                </Link>
               </div>
             </div>
           </div>

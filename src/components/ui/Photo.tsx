@@ -49,6 +49,36 @@ export function Photo({ id, sizes, className = '', priority = false, alt, positi
   );
 }
 
+const creditCorner = {
+  tl: 'left-0 top-0',
+  bl: 'bottom-0 left-0',
+  br: 'bottom-0 right-0',
+} as const;
+
+/**
+ * Photo credit that stays hidden until the pointer is over (or focus is
+ * inside) the nearest `.credit-host` ancestor, so it never crowds the layout.
+ */
+export function PhotoCredit({ id, corner = 'bl', className = '' }: { id: string; corner?: keyof typeof creditCorner; className?: string }) {
+  const img = getImage(id);
+  if (!img) return null;
+  return (
+    <span
+      className={`photo-credit absolute z-10 max-w-[calc(100%-1rem)] bg-ink/80 px-2.5 py-1.5 text-[0.6875rem] leading-snug text-paper ${creditCorner[corner]} ${className}`}
+    >
+      Photo: {img.credit.author}, {img.credit.license}.{' '}
+      <a
+        href={img.credit.sourceUrl}
+        target="_blank"
+        rel="noreferrer"
+        className="underline decoration-paper/50 underline-offset-2 hover:decoration-current"
+      >
+        Source<span className="sr-only"> on Wikimedia Commons (opens in a new tab)</span>
+      </a>
+    </span>
+  );
+}
+
 /** Photographer + licence line for a library image. */
 export function Credit({ id, className = '' }: { id: string; className?: string }) {
   const img = getImage(id);

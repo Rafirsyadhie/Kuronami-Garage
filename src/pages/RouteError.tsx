@@ -9,9 +9,7 @@ export function RouteError() {
   return (
     <div className="grid min-h-dvh place-items-center bg-paper px-6 text-center text-ink">
       <div className="max-w-md">
-        <p lang="ja" className="font-jp text-2xl text-vermilion-deep">
-          エラー
-        </p>
+        <p className="t-label text-vermilion-deep">Error</p>
         <h1 className="t-display mt-4 text-3xl">{status === 404 ? 'Page not found' : 'Something went wrong'}</h1>
         <p className="mt-3 text-ink-soft">
           {chunkFailed

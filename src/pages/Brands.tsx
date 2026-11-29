@@ -14,8 +14,7 @@ export default function Brands() {
     <div className="shell pt-10 md:pt-14">
       <SectionHead
         as="h1"
-        jp="メーカー"
-        jpGloss="Manufacturers"
+        kicker="Manufacturers"
         title="Maker directory"
         meta={`${activeBrands.length} makers · ${vehicles.length} vehicles`}
       />

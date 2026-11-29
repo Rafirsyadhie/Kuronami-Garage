@@ -15,11 +15,10 @@ export function CollectionsIndex() {
   const current = collections[active];
 
   return (
-    <section aria-labelledby="collections-title" className="shell mt-24 md:mt-32">
+    <section aria-labelledby="collections-title" className="shell mt-section">
       <SectionHead
         id="collections-title"
-        jp="コレクション"
-        jpGloss="Collections"
+        kicker="Collections"
         title="Five ways into the archive"
         meta={`${collections.length} editorial collections`}
         action={{ to: '/collections', label: 'About the collections' }}
@@ -45,15 +44,7 @@ export function CollectionsIndex() {
                     {String(i + 1).padStart(2, '0')}
                   </span>
                   <span className="min-w-0">
-                    <span className="flex flex-wrap items-baseline gap-x-3">
-                      <span className="t-display text-[clamp(1.5rem,2.4vw,2.125rem)]">{c.title}</span>
-                      <span
-                        lang="ja"
-                        className={`font-jp text-base transition-colors duration-200 ${isActive ? 'text-vermilion-deep' : 'text-meta'}`}
-                      >
-                        {c.jp}
-                      </span>
-                    </span>
+                    <span className="t-display block text-[clamp(1.5rem,2.4vw,2.125rem)]">{c.title}</span>
                     <span className="t-label mt-1.5 block text-ink-soft">{c.category}</span>
                     <span className="mt-2 block max-w-xl text-[0.9375rem] leading-snug text-meta lg:hidden">{c.intro}</span>
                   </span>
@@ -89,9 +80,6 @@ export function CollectionsIndex() {
                   <Photo id={c.image} sizes="38vw" alt="" className="size-full" />
                 </div>
               ))}
-              <p lang="ja" className="vertical-jp absolute left-0 top-0 bg-paper px-2 py-4 text-xl text-ink">
-                {current.jp}
-              </p>
             </div>
             <p className="mt-4 text-[0.9375rem] leading-relaxed text-ink-soft">{current.intro}</p>
             <p className="t-label mt-2 text-meta">

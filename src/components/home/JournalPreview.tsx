@@ -10,11 +10,10 @@ export function JournalPreview() {
   const lead = featuredArticle;
   const rest = articles.filter((a) => a.slug !== lead.slug).slice(0, 3);
   return (
-    <section aria-labelledby="journal-title" className="shell mt-24 md:mt-32">
+    <section aria-labelledby="journal-title" className="shell mt-section">
       <SectionHead
         id="journal-title"
-        jp="読み物"
-        jpGloss="The Journal"
+        kicker="The Journal"
         title="Japanese automotive journal"
         meta={`${articles.length} stories`}
         action={{ to: '/journal', label: 'All stories' }}

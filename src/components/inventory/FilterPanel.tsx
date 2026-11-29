@@ -6,28 +6,24 @@ interface Option {
   value: string;
   label: string;
   hint?: string;
-  jp?: string;
 }
 
-const groups: { key: FacetKey; legend: string; jp: string; options: Option[] }[] = [
+const groups: { key: FacetKey; legend: string; options: Option[] }[] = [
   {
     key: 'brand',
     legend: 'Maker',
-    jp: 'メーカー',
-    options: activeBrands.map((b) => ({ value: b.id, label: b.name, jp: b.jp })),
+    options: activeBrands.map((b) => ({ value: b.id, label: b.name })),
   },
   {
     key: 'collection',
     legend: 'Collection',
-    jp: 'コレクション',
     options: collections.map((c) => ({ value: c.id, label: c.title, hint: c.category })),
   },
-  { key: 'era', legend: 'Era', jp: '年代', options: eras.map((e) => ({ value: e, label: e })) },
-  { key: 'trans', legend: 'Transmission', jp: '変速機', options: transmissionOptions.map((t) => ({ value: t, label: t })) },
+  { key: 'era', legend: 'Era', options: eras.map((e) => ({ value: e, label: e })) },
+  { key: 'trans', legend: 'Transmission', options: transmissionOptions.map((t) => ({ value: t, label: t })) },
   {
     key: 'drive',
     legend: 'Drivetrain',
-    jp: '駆動方式',
     options: drivetrainOptions.map((d) => ({ value: d.value, label: `${d.value}`, hint: d.label })),
   },
 ];
@@ -47,12 +43,7 @@ export function FilterPanel({ filters, onToggle }: FilterPanelProps) {
         const selected = filters[g.key] as string[];
         return (
           <fieldset key={g.key} className="py-4">
-            <legend className="float-left mb-2 flex w-full items-baseline justify-between">
-              <span className="t-label text-ink">{g.legend}</span>
-              <span lang="ja" className="font-jp text-xs text-meta">
-                {g.jp}
-              </span>
-            </legend>
+            <legend className="t-label float-left mb-2 w-full text-ink">{g.legend}</legend>
             <ul className="clear-both space-y-0.5">
               {g.options.map((o) => {
                 const id = `${uid}-${g.key}-${o.value}`;
@@ -76,11 +67,6 @@ export function FilterPanel({ filters, onToggle }: FilterPanelProps) {
                         <span className="truncate group-hover:underline group-hover:decoration-line-strong group-hover:underline-offset-4">
                           {o.label}
                         </span>
-                        {o.jp && (
-                          <span lang="ja" className="font-jp text-xs text-meta">
-                            {o.jp}
-                          </span>
-                        )}
                         {o.hint && <span className="truncate text-xs text-meta">{o.hint}</span>}
                       </span>
                       <span className="t-num text-xs text-meta">

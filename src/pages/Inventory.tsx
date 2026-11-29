@@ -56,8 +56,7 @@ export default function Inventory() {
     <div className="shell pt-10 md:pt-14">
       <SectionHead
         as="h1"
-        jp="在庫"
-        jpGloss="Inventory"
+        kicker="Inventory"
         title="The inventory"
         meta={`${vehicles.length} vehicles in the archive`}
       />

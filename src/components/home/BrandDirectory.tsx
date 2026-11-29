@@ -6,11 +6,10 @@ import { SectionHead } from '../ui/SectionHead';
 /** Manufacturer directory: a ruled catalogue grid connected to the dataset. */
 export function BrandDirectory() {
   return (
-    <section aria-labelledby="brands-title" className="shell mt-24 md:mt-32">
+    <section aria-labelledby="brands-title" className="shell mt-section">
       <SectionHead
         id="brands-title"
-        jp="メーカー"
-        jpGloss="Manufacturers"
+        kicker="Manufacturers"
         title="Browse by maker"
         meta={`${activeBrands.length} makers · ${vehicles.length} vehicles`}
         action={{ to: '/brands', label: 'Full directory' }}

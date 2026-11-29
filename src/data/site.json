@@ -7,15 +7,18 @@
   "issue": { "number": 12, "month": "December", "year": 2026 },
   "cover": {
     "kicker": "Cover story",
-    "headline": "Twenty-nine starts. Twenty-nine wins.",
+    "headline": "The Original Godzilla.",
     "dek": "The R32 Skyline GT-R was built around a racing rulebook, then won every Japanese touring-car race it entered. Ours is a standard 1992 car with the same RB26 and ATTESA drivetrain.",
     "article": "twenty-nine-for-twenty-nine-r32-gt-r-group-a"
   },
   "monthNote": "Honda's everyday supercar: an aluminium body, a VTEC V6 that revs to 8,000 rpm, and a cockpit you can actually see out of. Thirty-five years on, it still sets the standard for usable performance.",
   "contact": {
-    "email": "showroom@kuronami-garage.example",
-    "address": "Showroom address to be announced",
-    "hours": "Viewing by appointment (placeholder)"
+    "email": "hello@kuronamigarage.com",
+    "address": "Kuronami Works, Tsurumi, Yokohama",
+    "hours": "Tue to Sat, 10:00 to 18:00, by appointment"
   },
-  "social": ["Instagram", "YouTube", "Journal newsletter"]
+  "social": [
+    { "network": "Instagram", "handle": "@kuronamigarage" },
+    { "network": "YouTube", "handle": "@kuronamigarage" }
+  ]
 }

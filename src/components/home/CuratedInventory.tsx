@@ -18,11 +18,10 @@ function pickFloor(limit = 6): Vehicle[] {
 export function CuratedInventory() {
   const picks = pickFloor();
   return (
-    <section aria-labelledby="floor-title" className="shell mt-24 md:mt-32">
+    <section aria-labelledby="floor-title" className="shell mt-section">
       <SectionHead
         id="floor-title"
-        jp="在庫"
-        jpGloss="Inventory"
+        kicker="Inventory"
         title="On the floor this month"
         meta={`${picks.length} of ${vehicles.length} vehicles`}
         action={{ to: '/inventory', label: 'Full inventory' }}

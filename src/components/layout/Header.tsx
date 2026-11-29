@@ -33,13 +33,7 @@ export function Header() {
           <p className="t-num">
             Issue No. {issue.number} <span aria-hidden>—</span> {issue.month} {issue.year}
           </p>
-          <p className="flex items-center gap-3">
-            <span lang="ja" className="font-jp normal-case tracking-[0.18em] text-ink-soft">
-              {site.taglineJp}
-            </span>
-            <span aria-hidden className="h-3 w-px bg-line-strong" />
-            <span>{site.tagline}</span>
-          </p>
+          <p>{site.tagline}</p>
         </div>
       </aside>
 
@@ -132,27 +126,17 @@ export function Header() {
                     end={item.end}
                     viewTransition
                     onClick={() => dialogRef.current?.close()}
-                    className={({ isActive }) =>
-                      `flex items-baseline justify-between gap-4 py-4 ${isActive ? 'text-vermilion-deep' : 'text-ink'}`
-                    }
+                    className={({ isActive }) => `flex items-baseline gap-4 py-4 ${isActive ? 'text-vermilion-deep' : 'text-ink'}`}
                   >
-                    <span className="flex items-baseline gap-4">
-                      <span className="t-label t-num text-meta">{String(i + 1).padStart(2, '0')}</span>
-                      <span className="t-display text-[1.75rem]">{item.label}</span>
-                    </span>
-                    <span lang="ja" className="font-jp text-sm text-meta">
-                      {item.jp}
-                    </span>
+                    <span className="t-label t-num text-meta">{String(i + 1).padStart(2, '0')}</span>
+                    <span className="t-display text-[1.75rem]">{item.label}</span>
                   </NavLink>
                 </li>
               ))}
             </ul>
           </nav>
           <div className="shell border-t border-line py-5 t-label text-meta">
-            <p lang="ja" className="font-jp normal-case tracking-[0.18em] text-ink-soft">
-              {site.taglineJp}
-            </p>
-            <p className="mt-1">{site.tagline}</p>
+            <p>{site.tagline}</p>
           </div>
         </div>
       </dialog>

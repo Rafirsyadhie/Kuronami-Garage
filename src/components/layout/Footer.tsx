@@ -8,9 +8,9 @@ const linkCls = 'inline-block py-1 text-[0.9375rem] text-ink-soft transition-col
 
 export function Footer() {
   return (
-    <footer className="mt-24 border-t-2 border-ink bg-paper md:mt-32">
-      <div className="shell grid gap-12 py-14 md:py-16 lg:grid-cols-12">
-        <div className="lg:col-span-4">
+    <footer className="mt-section border-t-2 border-ink bg-paper">
+      <div className="shell grid gap-12 py-14 md:py-16 xl:grid-cols-12">
+        <div className="xl:col-span-4">
           <div className="flex items-center gap-4">
             <Seal size={52} label={false} />
             <div>
@@ -19,15 +19,12 @@ export function Footer() {
             </div>
           </div>
           <p className="mt-6 max-w-sm text-lg leading-snug">{site.tagline}</p>
-          <p lang="ja" className="mt-1 font-jp text-sm tracking-[0.18em] text-meta">
-            {site.taglineJp}
-          </p>
           <p className="mt-6 max-w-sm text-sm text-meta">
             A curated archive of Japanese performance cars, presented as a showroom and a magazine.
           </p>
         </div>
 
-        <nav aria-label="Footer" className="grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-4 lg:col-span-8">
+        <nav aria-label="Footer" className="grid grid-cols-2 gap-x-6 gap-y-10 md:grid-cols-4 xl:col-span-8">
           <div>
             <h2 className="t-label mb-3 text-meta">Explore</h2>
             <ul>
@@ -69,11 +66,11 @@ export function Footer() {
               ))}
             </ul>
           </div>
-          <div>
+          <div className="col-span-2 md:col-span-1">
             <h2 className="t-label mb-3 text-meta">Contact</h2>
             <ul className="space-y-2 text-[0.9375rem] text-ink-soft">
               <li>
-                <span className="block t-label text-meta">Email (placeholder)</span>
+                <span className="block t-label text-meta">Email</span>
                 {site.contact.email}
               </li>
               <li>
@@ -81,8 +78,16 @@ export function Footer() {
                 {site.contact.address}
               </li>
               <li>
+                <span className="block t-label text-meta">Hours</span>
+                {site.contact.hours}
+              </li>
+              <li>
                 <span className="block t-label text-meta">Social</span>
-                Channels to be announced
+                {site.social.map((s) => (
+                  <span key={s.network} className="block">
+                    {s.network} <span className="text-meta">{s.handle}</span>
+                  </span>
+                ))}
               </li>
             </ul>
             <Link to="/contact" viewTransition className="link-rule mt-4">
@@ -95,8 +100,7 @@ export function Footer() {
       <div className="border-t border-line">
         <div className="shell flex flex-col gap-4 py-6 text-sm text-meta md:flex-row md:items-center md:justify-between">
           <p>
-            © {site.issue.year} Kuronami Garage. A fictional brand built as a frontend portfolio project; listings and
-            availability are illustrative.
+            © {site.issue.year} Kuronami Garage. By rafirsyadhie.
           </p>
           <div className="flex items-center gap-6">
             <Link to="/credits" viewTransition className="underline decoration-line-strong underline-offset-4 hover:text-ink">

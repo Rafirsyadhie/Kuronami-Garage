@@ -19,8 +19,8 @@ import {
   vehiclesInCollection,
 } from '../lib/data';
 import { articlesForVehicle, formatDate } from '../lib/journal';
-import { Credit, Photo } from '../components/ui/Photo';
-import { JpLabel, SectionHead } from '../components/ui/SectionHead';
+import { Photo, PhotoCredit } from '../components/ui/Photo';
+import { SectionHead } from '../components/ui/SectionHead';
 import { Nb } from '../components/ui/Nb';
 import { SpecTable } from '../components/vehicle/SpecTable';
 import { CompareToggle } from '../components/vehicle/CompareToggle';
@@ -48,11 +48,11 @@ export default function VehicleDetail() {
   const related = relatedVehicles(v);
   const stories = articlesForVehicle(v.slug);
   const quick = [
-    { jp: 'エンジン', en: 'Engine', value: v.engine.code, sub: `${formatDisplacement(v)}, ${aspirationShort(v)}` },
-    { jp: '最高出力', en: 'Power', value: `${v.power.ps} PS`, sub: `at ${v.power.rpm} rpm${v.power.rating === 'gross' ? ' (gross)' : ''}` },
-    { jp: '最大トルク', en: 'Torque', value: `${v.torque.nm} N·m`, sub: `at ${v.torque.rpm} rpm` },
-    { jp: '変速機', en: 'Gearbox', value: formatTransmission(v), sub: v.transmission.name ?? engineLayoutShort(v) },
-    { jp: '駆動方式', en: 'Drive', value: v.drivetrain, sub: v.drivetrainNote ?? `${v.engineLocation}-engine` },
+    { en: 'Engine', value: v.engine.code, sub: `${formatDisplacement(v)}, ${aspirationShort(v)}` },
+    { en: 'Power', value: `${v.power.ps} PS`, sub: `at ${v.power.rpm} rpm${v.power.rating === 'gross' ? ' (gross)' : ''}` },
+    { en: 'Torque', value: `${v.torque.nm} N·m`, sub: `at ${v.torque.rpm} rpm` },
+    { en: 'Gearbox', value: formatTransmission(v), sub: v.transmission.name ?? engineLayoutShort(v) },
+    { en: 'Drive', value: v.drivetrain, sub: v.drivetrainNote ?? `${v.engineLocation}-engine` },
   ];
 
   return (
@@ -88,12 +88,7 @@ export default function VehicleDetail() {
                 {availabilityLabel[v.availability]}
               </span>
             </p>
-            <p className="mt-4 flex items-baseline gap-3">
-              <span lang="ja" className="font-jp text-lg text-vermilion-deep">
-                {brand.jp}
-              </span>
-              <span className="t-label text-ink-soft">{brand.name}</span>
-            </p>
+            <p className="t-label mt-4 text-ink-soft">{brand.name}</p>
             <h1 className="t-display mt-2 text-[clamp(2.25rem,5vw,4.5rem)] leading-[0.98]">
               <Nb text={v.model} />
               {v.variant && <span className="block text-[0.5em] font-[640] leading-tight text-ink-soft [font-stretch:104%]"><Nb text={v.variant} /></span>}
@@ -104,7 +99,7 @@ export default function VehicleDetail() {
           </div>
           <div className="flex items-end lg:col-span-4 lg:justify-end">
             <div className="lg:text-right">
-              <JpLabel jp="型式" en="Chassis code" />
+              <p className="t-label text-meta">Chassis code</p>
               <p className="t-code mt-2 text-[clamp(3rem,7vw,5.5rem)] text-ink">{v.chassisCode}</p>
             </div>
           </div>
@@ -113,6 +108,7 @@ export default function VehicleDetail() {
 
       {/* Lead photograph */}
       <figure className="shell mt-8">
+        <div className="credit-host relative">
         <button
           type="button"
           onClick={() => lightbox.current?.open(0)}
@@ -124,10 +120,9 @@ export default function VehicleDetail() {
             <Expand aria-hidden size={14} /> {photos.length} photographs
           </span>
         </button>
-        <figcaption className="mt-3 flex flex-col gap-1 text-sm text-meta sm:flex-row sm:justify-between sm:gap-6">
-          <span className="text-ink-soft">{getImage(v.image)?.caption}</span>
-          <Credit id={v.image} className="shrink-0" />
-        </figcaption>
+        <PhotoCredit id={v.image} />
+        </div>
+        {getImage(v.image)?.caption && <figcaption className="mt-3 text-sm text-ink-soft">{getImage(v.image)?.caption}</figcaption>}
       </figure>
 
       {/* Quick facts */}
@@ -140,12 +135,7 @@ export default function VehicleDetail() {
                 i < 3 ? 'sm:col-span-2 lg:col-span-1' : i === 3 ? 'sm:col-span-3 lg:col-span-1' : 'col-span-2 sm:col-span-3 lg:col-span-1'
               }`}
             >
-              <dt className="flex items-baseline gap-2">
-                <span lang="ja" className="font-jp text-xs text-vermilion-deep">
-                  {q.jp}
-                </span>
-                <span className="t-label text-meta">{q.en}</span>
-              </dt>
+              <dt className="t-label text-meta">{q.en}</dt>
               <dd className="mt-1.5">
                 <span className="t-num block text-lg font-[680] leading-tight [font-stretch:104%]">{q.value}</span>
                 <span className="mt-0.5 block text-sm text-meta">{q.sub}</span>
@@ -161,11 +151,8 @@ export default function VehicleDetail() {
           <p className="dropcap text-[1.1875rem] leading-relaxed md:text-xl">{v.description}</p>
 
           <section aria-labelledby="notes-title" className="mt-10">
-            <h2 id="notes-title" className="flex items-baseline gap-3 border-b border-ink pb-2">
-              <span lang="ja" className="font-jp text-sm text-vermilion-deep">
-                注記
-              </span>
-              <span className="t-label">Editor's notes</span>
+            <h2 id="notes-title" className="t-label border-b border-ink pb-2">
+              Editor's notes
             </h2>
             <ol className="divide-y divide-line">
               {v.annotations.map((a, i) => (
@@ -179,7 +166,7 @@ export default function VehicleDetail() {
 
           <section aria-labelledby="history-title" className="mt-12">
             <h2 id="history-title" className="t-display text-[clamp(1.6rem,2.6vw,2.25rem)]">
-              History <span lang="ja" className="ml-2 font-jp text-base font-normal text-meta">歴史</span>
+              History
             </h2>
             <div className="mt-5 space-y-5 text-[1.0625rem] leading-[1.7] text-ink-soft">
               {v.history.map((p) => (
@@ -189,11 +176,8 @@ export default function VehicleDetail() {
           </section>
 
           <section aria-labelledby="generation-title" className="mt-12 border border-line bg-white p-5 sm:p-6">
-            <h2 id="generation-title" className="flex items-baseline justify-between gap-4">
-              <span className="t-label">Generation</span>
-              <span lang="ja" className="font-jp text-sm text-meta">
-                世代
-              </span>
+            <h2 id="generation-title" className="t-label">
+              Generation
             </h2>
             <p className="t-display mt-3 text-xl">{v.generation}</p>
             <p className="mt-1 t-num text-sm text-meta">Built {v.productionYears}</p>
@@ -204,7 +188,7 @@ export default function VehicleDetail() {
         <aside className="lg:col-span-5" aria-label="Specification and actions">
           <div className="border border-ink bg-white p-5 sm:p-6 lg:sticky lg:top-24">
             <div className="flex items-baseline justify-between">
-              <JpLabel jp="諸元" en="Specification" />
+              <p className="t-label text-meta">Specification</p>
               <span className="t-code text-lg text-vermilion-deep">{v.chassisCode}</span>
             </div>
             <SpecTable vehicle={v} className="mt-3" />
@@ -221,8 +205,8 @@ export default function VehicleDetail() {
       </div>
 
       {/* Performance + full specification */}
-      <section aria-labelledby="spec-title" className="shell mt-24">
-        <SectionHead id="spec-title" jp="主要諸元" jpGloss="Technical data" title="Specification and performance" meta="Catalogue figures" />
+      <section aria-labelledby="spec-title" className="shell mt-section">
+        <SectionHead id="spec-title" kicker="Technical data" title="Specification and performance" meta="Catalogue figures" />
         <div className="mt-8 grid gap-12 lg:grid-cols-12 lg:gap-10">
           <SpecTable vehicle={v} mode="full" className="lg:col-span-8" />
           <div className="lg:col-span-4">
@@ -233,43 +217,34 @@ export default function VehicleDetail() {
       </section>
 
       {/* Gallery */}
-      <section aria-labelledby="gallery-title" className="shell mt-24">
-        <SectionHead id="gallery-title" jp="写真" jpGloss="Gallery" title="Photographs" meta={`${photos.length} images`} />
+      <section aria-labelledby="gallery-title" className="shell mt-section">
+        <SectionHead id="gallery-title" kicker="Gallery" title="Photographs" meta={`${photos.length} images`} />
         <ul className="mt-8 grid gap-5 md:grid-cols-2">
           {v.gallery.map((id, i) => (
             <li key={id}>
               <figure>
-                <button
-                  type="button"
-                  onClick={() => lightbox.current?.open(i + 1)}
-                  className="group relative block aspect-[3/2] w-full overflow-hidden bg-paper-deep"
-                  aria-label={`Enlarge photograph: ${getImage(id)?.alt ?? ''}`}
-                >
-                  <Photo id={id} sizes="(min-width: 768px) 45vw, 100vw" className="zoom-media size-full" />
-                </button>
-                <figcaption className="mt-3 text-sm">
-                  <span className="text-ink-soft">{getImage(id)?.caption}</span>
-                  <Credit id={id} className="mt-1 block text-xs text-meta" />
-                </figcaption>
+                <div className="credit-host relative">
+                  <button
+                    type="button"
+                    onClick={() => lightbox.current?.open(i + 1)}
+                    className="group relative block aspect-[3/2] w-full overflow-hidden bg-paper-deep"
+                    aria-label={`Enlarge photograph: ${getImage(id)?.alt ?? ''}`}
+                  >
+                    <Photo id={id} sizes="(min-width: 768px) 45vw, 100vw" className="zoom-media size-full" />
+                  </button>
+                  <PhotoCredit id={id} />
+                </div>
+                {getImage(id)?.caption && <figcaption className="mt-3 text-sm text-ink-soft">{getImage(id)?.caption}</figcaption>}
               </figure>
             </li>
           ))}
         </ul>
-        <p className="mt-6 max-w-3xl text-sm text-meta">
-          Photographs show representative examples of this model from Wikimedia Commons, not a specific car offered for
-          sale. See <Link to="/credits" viewTransition className="underline decoration-line-strong underline-offset-4 hover:text-ink">photo credits</Link> for licences.
-        </p>
       </section>
 
       {/* Collections + journal */}
-      <section aria-label="Collections and stories" className="shell mt-24 grid gap-12 lg:grid-cols-2">
+      <section aria-label="Collections and stories" className="shell mt-section grid gap-12 lg:grid-cols-2">
         <div>
-          <h2 className="flex items-baseline gap-3 border-b-2 border-ink pb-3">
-            <span lang="ja" className="font-jp text-sm text-vermilion-deep">
-              収録
-            </span>
-            <span className="t-display text-2xl">In these collections</span>
-          </h2>
+          <h2 className="t-display border-b-2 border-ink pb-3 text-2xl">In these collections</h2>
           <ul>
             {v.collections.map((id) => {
               const c = getCollection(id);
@@ -277,12 +252,7 @@ export default function VehicleDetail() {
                 <li key={id} className="border-b border-line">
                   <Link to={`/inventory?collection=${id}`} viewTransition className="group flex items-center justify-between gap-4 py-4">
                     <span>
-                      <span className="flex items-baseline gap-3">
-                        <span className="text-lg font-[680] [font-stretch:104%] group-hover:text-vermilion-deep">{c.title}</span>
-                        <span lang="ja" className="font-jp text-sm text-meta">
-                          {c.jp}
-                        </span>
-                      </span>
+                      <span className="block text-lg font-[680] [font-stretch:104%] group-hover:text-vermilion-deep">{c.title}</span>
                       <span className="t-label mt-1 block text-meta">{c.category}</span>
                     </span>
                     <span className="t-label t-num flex items-center gap-2 text-meta">
@@ -295,12 +265,7 @@ export default function VehicleDetail() {
           </ul>
         </div>
         <div>
-          <h2 className="flex items-baseline gap-3 border-b-2 border-ink pb-3">
-            <span lang="ja" className="font-jp text-sm text-vermilion-deep">
-              読み物
-            </span>
-            <span className="t-display text-2xl">In the journal</span>
-          </h2>
+          <h2 className="t-display border-b-2 border-ink pb-3 text-2xl">In the journal</h2>
           {stories.length ? (
             <ul>
               {stories.map((a) => (
@@ -328,8 +293,8 @@ export default function VehicleDetail() {
       </section>
 
       {/* Related */}
-      <section aria-labelledby="related-title" className="shell mt-24">
-        <SectionHead id="related-title" jp="関連" jpGloss="Related" title="You may also look at" action={{ to: '/inventory', label: 'Full inventory' }} />
+      <section aria-labelledby="related-title" className="shell mt-section">
+        <SectionHead id="related-title" kicker="Related" title="You may also look at" action={{ to: '/inventory', label: 'Full inventory' }} />
         <ul className="mt-8 grid gap-5 sm:grid-cols-2 xl:grid-cols-3">
           {related.map((r) => (
             <li key={r.slug}>

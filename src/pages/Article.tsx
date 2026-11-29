@@ -3,11 +3,10 @@ import { useDocumentMeta } from '../lib/meta';
 import { formatDate, getArticle, readMinutes, relatedArticles } from '../lib/journal';
 import { displayName, getBrand, getImage, getVehicle } from '../lib/data';
 import type { ArticleBlock, Vehicle } from '../types';
-import { Credit, Photo } from '../components/ui/Photo';
+import { Photo, PhotoCredit } from '../components/ui/Photo';
 import { SectionHead } from '../components/ui/SectionHead';
 import { Nb } from '../components/ui/Nb';
 import { ArticleCard } from '../components/journal/ArticleCard';
-import { DemoNote } from '../components/journal/DemoNote';
 import NotFound from './NotFound';
 
 function Block({ block }: { block: ArticleBlock }) {
@@ -40,12 +39,11 @@ function Block({ block }: { block: ArticleBlock }) {
       const img = getImage(block.image);
       return (
         <figure className="my-10">
-          <div className="aspect-[3/2] overflow-hidden bg-paper-deep">
+          <div className="credit-host relative aspect-[3/2] overflow-hidden bg-paper-deep">
             <Photo id={block.image} sizes="(min-width: 1024px) 50vw, 100vw" className="size-full" />
+            <PhotoCredit id={block.image} />
           </div>
-          <figcaption className="mt-2 text-sm text-meta">
-            <span className="text-ink-soft">{img?.caption}</span> <Credit id={block.image} className="text-xs" />
-          </figcaption>
+          {img?.caption && <figcaption className="mt-2 text-sm text-ink-soft">{img.caption}</figcaption>}
         </figure>
       );
     }
@@ -118,13 +116,11 @@ export default function Article() {
       </header>
 
       <figure className="shell mt-10">
-        <div className="aspect-[16/10] overflow-hidden bg-paper-deep md:aspect-[2/1]">
+        <div className="credit-host relative aspect-[16/10] overflow-hidden bg-paper-deep md:aspect-[2/1]">
           <Photo id={a.cover} priority sizes="(min-width: 1440px) 1344px, 100vw" className="size-full" />
+          <PhotoCredit id={a.cover} />
         </div>
-        <figcaption className="mt-2 flex flex-col gap-1 text-sm text-meta sm:flex-row sm:justify-between sm:gap-6">
-          <span className="text-ink-soft">{getImage(a.cover)?.caption}</span>
-          <Credit id={a.cover} className="shrink-0" />
-        </figcaption>
+        {getImage(a.cover)?.caption && <figcaption className="mt-2 text-sm text-ink-soft">{getImage(a.cover)?.caption}</figcaption>}
       </figure>
 
       <div className="shell mt-12 grid gap-12 lg:grid-cols-12 lg:gap-10">
@@ -136,11 +132,8 @@ export default function Article() {
 
         <aside aria-labelledby="in-story" className="lg:col-span-3 lg:col-start-10">
           <div className="lg:sticky lg:top-24">
-            <h2 id="in-story" className="flex items-baseline gap-3 border-b-2 border-ink pb-2">
-              <span lang="ja" className="font-jp text-sm text-vermilion-deep">
-                登場車
-              </span>
-              <span className="t-label">Cars in this story</span>
+            <h2 id="in-story" className="t-label border-b-2 border-ink pb-2">
+              Cars in this story
             </h2>
             {vehicles.map((v) => (
               <VehicleLink key={v.slug} v={v} />
@@ -149,12 +142,8 @@ export default function Article() {
         </aside>
       </div>
 
-      <div className="shell mt-16">
-        <DemoNote className="lg:ml-[calc(100%/12)] lg:max-w-[calc(100%*7/12)]" />
-      </div>
-
-      <section aria-labelledby="more-title" className="shell mt-24">
-        <SectionHead id="more-title" jp="関連記事" jpGloss="Related" title="Keep reading" action={{ to: '/journal', label: 'All stories' }} />
+      <section aria-labelledby="more-title" className="shell mt-section">
+        <SectionHead id="more-title" kicker="Related" title="Keep reading" action={{ to: '/journal', label: 'All stories' }} />
         <ul className="mt-8 grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
           {related.map((r) => (
             <li key={r.slug}>

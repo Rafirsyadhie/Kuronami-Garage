@@ -51,7 +51,7 @@ export default function Credits() {
 
   return (
     <div className="shell pt-10 md:pt-14">
-      <SectionHead as="h1" jp="写真提供" jpGloss="Photo credits" title="Photographs and licences" meta={`${Object.keys(images).length} photographs`} />
+      <SectionHead as="h1" kicker="Photo credits" title="Photographs and licences" meta={`${Object.keys(images).length} photographs`} />
       <div className="mt-5 max-w-3xl space-y-3 text-[1.0625rem] leading-relaxed text-ink-soft">
         <p>
           Every photograph on this site comes from Wikimedia Commons and is used under the licence shown, as listed on its

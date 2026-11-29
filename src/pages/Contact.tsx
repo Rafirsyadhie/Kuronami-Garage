@@ -15,7 +15,7 @@ export default function Contact() {
 
   return (
     <div className="shell pt-10 md:pt-14">
-      <SectionHead as="h1" jp="お問い合わせ" jpGloss="Inquiries" title="Make an inquiry" />
+      <SectionHead as="h1" kicker="Inquiries" title="Make an inquiry" />
 
       <div className="mt-10 grid gap-12 lg:grid-cols-12 lg:gap-10">
         <div className="lg:col-span-5">
@@ -32,10 +32,10 @@ export default function Contact() {
 
           <dl className="mt-10 border-t border-ink text-[0.9375rem]">
             {[
-              ['Email', `${site.contact.email} (placeholder address)`],
+              ['Email', site.contact.email],
               ['Showroom', site.contact.address],
               ['Hours', site.contact.hours],
-              ['Social', 'Channels to be announced'],
+              ['Social', site.social.map((s) => `${s.network} ${s.handle}`).join(' · ')],
             ].map(([k, v]) => (
               <div key={k} className="grid grid-cols-[7rem_1fr] gap-4 border-b border-line py-3">
                 <dt className="t-label pt-0.5 text-meta">{k}</dt>

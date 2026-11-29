@@ -2,7 +2,7 @@ import { Link } from 'react-router';
 import { ArrowRight } from 'lucide-react';
 import { useDocumentMeta } from '../lib/meta';
 import { collections, getBrand, vehiclesInCollection } from '../lib/data';
-import { Credit, Photo } from '../components/ui/Photo';
+import { Photo, PhotoCredit } from '../components/ui/Photo';
 import { SectionHead } from '../components/ui/SectionHead';
 
 export default function Collections() {
@@ -14,7 +14,7 @@ export default function Collections() {
 
   return (
     <div className="shell pt-10 md:pt-14">
-      <SectionHead as="h1" jp="コレクション" jpGloss="Collections" title="Editorial collections" meta={`${collections.length} collections`} />
+      <SectionHead as="h1" kicker="Collections" title="Editorial collections" meta={`${collections.length} collections`} />
       <p className="mt-5 max-w-2xl text-[1.0625rem] leading-relaxed text-ink-soft">
         Collections group cars by character rather than by maker. A car can belong to more than one: the RX-7 Spirit R is
         a Golden Era car, a rare run-out edition and a street favourite all at once.
@@ -28,14 +28,11 @@ export default function Collections() {
             className="inline-flex min-h-10 items-center gap-2 border border-line-strong bg-white px-3 text-sm transition-colors hover:border-ink"
           >
             {c.title}
-            <span lang="ja" className="font-jp text-xs text-meta">
-              {c.jp}
-            </span>
           </a>
         ))}
       </nav>
 
-      <div className="mt-16 space-y-24 md:space-y-32">
+      <div className="mt-16 space-y-section">
         {collections.map((c, i) => {
           const list = vehiclesInCollection(c.id);
           const flip = i % 2 === 1;
@@ -43,15 +40,10 @@ export default function Collections() {
             <section key={c.id} id={c.id} aria-labelledby={`${c.id}-title`} className="scroll-mt-28 border-t-2 border-ink pt-6">
               <div className="grid gap-10 lg:grid-cols-12 lg:gap-12">
                 <figure className={`lg:col-span-6 ${flip ? 'lg:order-2' : ''}`}>
-                  <div className="relative aspect-[4/3] overflow-hidden bg-paper-deep">
+                  <div className="credit-host relative aspect-[4/3] overflow-hidden bg-paper-deep">
                     <Photo id={c.image} sizes="(min-width: 1024px) 46vw, 100vw" className="size-full" />
-                    <p lang="ja" className="vertical-jp absolute left-0 top-0 bg-paper px-2.5 py-4 text-2xl">
-                      {c.jp}
-                    </p>
+                    <PhotoCredit id={c.image} />
                   </div>
-                  <figcaption className="mt-2 text-xs text-meta">
-                    <Credit id={c.image} />
-                  </figcaption>
                 </figure>
 
                 <div className="lg:col-span-6">
@@ -63,10 +55,7 @@ export default function Collections() {
                     {c.title}
                   </h2>
                   <p className="t-label mt-2 text-meta">
-                    <span lang="ja" className="font-jp normal-case tracking-normal text-ink-soft">
-                      {c.jp}
-                    </span>{' '}
-                    · {c.jpReading}, “{c.jpMeaning}”
+                    {c.jpReading}, “{c.jpMeaning}”
                   </p>
                   <p className="mt-5 text-lg leading-relaxed">{c.intro}</p>
                   <p className="mt-4 leading-relaxed text-ink-soft">{c.body}</p>

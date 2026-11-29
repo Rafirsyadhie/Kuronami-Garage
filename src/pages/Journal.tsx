@@ -3,11 +3,10 @@ import { ArrowRight } from 'lucide-react';
 import { useDocumentMeta } from '../lib/meta';
 import { articleCategories, articles, featuredArticle, formatDate, readMinutes } from '../lib/journal';
 import type { ArticleCategory } from '../types';
-import { Credit, Photo } from '../components/ui/Photo';
+import { Photo, PhotoCredit } from '../components/ui/Photo';
 import { SectionHead } from '../components/ui/SectionHead';
 import { Nb } from '../components/ui/Nb';
 import { ArticleCard } from '../components/journal/ArticleCard';
-import { DemoNote } from '../components/journal/DemoNote';
 
 export default function Journal() {
   const [params, setParams] = useSearchParams();
@@ -31,17 +30,15 @@ export default function Journal() {
 
   return (
     <div className="shell pt-10 md:pt-14">
-      <SectionHead as="h1" jp="読み物" jpGloss="The Journal" title="Japanese automotive journal" meta={`${articles.length} stories`} />
+      <SectionHead as="h1" kicker="The Journal" title="Japanese automotive journal" meta={`${articles.length} stories`} />
 
       {/* Lead story */}
       <article className="group relative mt-10 grid gap-6 lg:grid-cols-12 lg:gap-10">
         <figure className="lg:col-span-8">
-          <div className="aspect-[16/10] overflow-hidden bg-paper-deep">
+          <div className="credit-host relative aspect-[16/10] overflow-hidden bg-paper-deep">
             <Photo id={lead.cover} priority sizes="(min-width: 1024px) 62vw, 100vw" className="zoom-media size-full" />
+            <PhotoCredit id={lead.cover} />
           </div>
-          <figcaption className="relative z-10 mt-2 text-xs text-meta">
-            <Credit id={lead.cover} />
-          </figcaption>
         </figure>
         <div className="flex flex-col lg:col-span-4">
           <p className="t-label flex items-center gap-2.5 text-ink-soft">
@@ -69,7 +66,7 @@ export default function Journal() {
       </article>
 
       {/* Category filter */}
-      <section aria-labelledby="stories-title" className="mt-20">
+      <section aria-labelledby="stories-title" className="mt-section">
         <div className="flex flex-col gap-5 border-t-2 border-ink pt-5 md:flex-row md:items-end md:justify-between">
           <h2 id="stories-title" className="t-display text-[clamp(1.6rem,2.6vw,2.25rem)]">
             {category ? `${category} stories` : 'More stories'}
@@ -104,7 +101,6 @@ export default function Journal() {
         </ul>
       </section>
 
-      <DemoNote className="mt-20" />
     </div>
   );
 }

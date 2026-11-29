@@ -1,6 +1,5 @@
 import { useDocumentMeta } from '../lib/meta';
 import { CoverHero } from '../components/home/CoverHero';
-import { CoverStory } from '../components/home/CoverStory';
 import { CollectionsIndex } from '../components/home/CollectionsIndex';
 import { BrandDirectory } from '../components/home/BrandDirectory';
 import { CuratedInventory } from '../components/home/CuratedInventory';
@@ -16,7 +15,6 @@ export default function Home() {
   return (
     <>
       <CoverHero />
-      <CoverStory />
       <CollectionsIndex />
       <BrandDirectory />
       <CuratedInventory />

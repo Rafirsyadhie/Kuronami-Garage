@@ -15,7 +15,7 @@ export function InquiryCta({
   vehicleSlug,
 }: InquiryCtaProps) {
   return (
-    <section aria-labelledby="inquiry-title" className="shell mt-24 md:mt-32">
+    <section aria-labelledby="inquiry-title" className="shell mt-section">
       <div className="grid gap-8 border-y-2 border-ink py-10 md:grid-cols-12 md:items-center md:py-14">
         <div className="md:col-span-1">
           <Stamp text="相談" sub="Inquiry" />
