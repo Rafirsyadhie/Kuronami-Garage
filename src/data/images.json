@@ -301,62 +301,63 @@
   },
   "jza80-1": {
     "id": "jza80-1",
-    "alt": "Dark blue-green Toyota Supra RZ (JZA80) with its tall rear wing, front three-quarter view",
-    "caption": "Supra RZ (E-JZA80): the pre-1996 twin-turbo car.",
+    "alt": "Silver Toyota Supra (JZA80) with its tall rear wing, front three-quarter view between two white brick walls",
+    "caption": "A silver twin-turbo JZA80 in factory trim, down to the original five-spoke wheels.",
     "width": 1920,
-    "height": 1440,
+    "height": 1200,
     "widths": [
       640,
       1280,
       1920
     ],
-    "color": "#585868",
+    "color": "#f8f8f8",
+    "focus": "50% 68%",
     "credit": {
-      "title": "Toyota Supra RZ (E-JZA80)",
-      "author": "Tokumeigakarinoaoshima",
-      "license": "CC0",
-      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Supra_RZ_(E-JZA80).jpg"
+      "title": "1995 Toyota Supra RZ-S - JSpec Auto 01",
+      "author": "guyoniii",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1995_Toyota_Supra_RZ-S_-_JSpec_Auto_01.jpg"
     }
   },
   "jza80-2": {
     "id": "jza80-2",
-    "alt": "Grey Toyota Supra RZ (JZA80) parked beside a stone wall, front view",
-    "caption": "Supra RZ (JZA80) from the front.",
+    "alt": "Silver Toyota Supra (JZA80) seen from the rear three-quarter in evening light, showing the hoop wing and round tail lamps",
+    "caption": "The hoop wing and four round tail lamps that made the A80 recognisable from any distance.",
     "width": 1920,
-    "height": 1417,
+    "height": 1200,
     "widths": [
       640,
       1280,
       1920
     ],
-    "color": "#989898",
+    "color": "#f8f8f8",
     "credit": {
-      "title": "Toyota Supra RZ (JZA80) front",
-      "author": "Tokumeigakarinoaoshima",
-      "license": "CC0",
-      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Supra_RZ_(JZA80)_front.JPG"
+      "title": "1995 Toyota Supra RZ-S - JSpec Auto 16",
+      "author": "guyoniii",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1995_Toyota_Supra_RZ-S_-_JSpec_Auto_16.jpg"
     }
   },
   "jza80-3": {
     "id": "jza80-3",
-    "alt": "Champagne 1993 Toyota Supra (JZA80) on display at the Toyota Automobile Museum",
-    "caption": "A 1993 Supra at the Toyota Automobile Museum, Nagakute.",
+    "alt": "Engine bay of a Toyota Supra (JZA80) showing the 2JZ-GTE twin-turbo inline-six from above",
+    "caption": "The 2JZ-GTE: rated at the agreed 280 PS, with a great deal more left in reserve.",
     "width": 1920,
-    "height": 1282,
+    "height": 1200,
     "widths": [
       640,
       1280,
       1920
     ],
-    "color": "#684818",
+    "color": "#080808",
     "credit": {
-      "title": "1993 Toyota Supra (JZA80) Coupe",
-      "author": "Coolalabright",
+      "title": "1995 Toyota Supra RZ-S - JSpec Auto 34",
+      "author": "guyoniii",
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1993_Toyota_Supra_(JZA80)_Coupe.jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1995_Toyota_Supra_RZ-S_-_JSpec_Auto_34.jpg"
     }
   },
   "ae86-1": {
