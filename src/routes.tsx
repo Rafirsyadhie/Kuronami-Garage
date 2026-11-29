@@ -1,11 +1,12 @@
 import type { ComponentType } from 'react';
-import { createBrowserRouter } from 'react-router';
+import type { RouteObject } from 'react-router';
 import { SiteLayout, PageLoading } from './components/layout/SiteLayout';
 import { RouteError } from './pages/RouteError';
 
 const page = (load: () => Promise<{ default: ComponentType }>) => async () => ({ Component: (await load()).default });
 
-export const router = createBrowserRouter([
+/** Route table, shared by the browser router (main.tsx) and the pre-renderer (entry-server.tsx). */
+export const routes: RouteObject[] = [
   {
     path: '/',
     Component: SiteLayout,
@@ -26,4 +27,4 @@ export const router = createBrowserRouter([
       { path: '*', lazy: page(() => import('./pages/NotFound')) },
     ],
   },
-]);
+];

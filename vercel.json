@@ -1,3 +1,4 @@
 {
-  "rewrites": [{ "source": "/((?!images/|assets/|favicon.svg|og-image.jpg).*)", "destination": "/index.html" }]
+  "cleanUrls": true,
+  "rewrites": [{ "source": "/((?!images/|assets/|og/|favicon.svg|og-image.jpg|sitemap.xml|robots.txt).*)", "destination": "/spa.html" }]
 }

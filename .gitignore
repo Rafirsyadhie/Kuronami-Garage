@@ -13,3 +13,5 @@ skills-lock.json
 .vscode/*
 !.vscode/extensions.json
 .DS_Store
+
+dist-ssr

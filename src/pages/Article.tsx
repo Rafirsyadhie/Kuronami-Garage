@@ -7,6 +7,7 @@ import { Photo, PhotoCredit } from '../components/ui/Photo';
 import { SectionHead } from '../components/ui/SectionHead';
 import { Nb } from '../components/ui/Nb';
 import { ArticleCard } from '../components/journal/ArticleCard';
+import { articleJsonLd } from '../lib/structured';
 import NotFound from './NotFound';
 
 function Block({ block }: { block: ArticleBlock }) {
@@ -78,6 +79,7 @@ export default function Article() {
     description: a ? a.dek : 'This story is not in the Kuronami Journal.',
     image: a?.cover,
     type: 'article',
+    jsonLd: a ? articleJsonLd(a, 'Journal') : undefined,
   });
 
   if (!a) return <NotFound />;

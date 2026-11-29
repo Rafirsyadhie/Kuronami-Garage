@@ -44,7 +44,7 @@ React, TypeScript and Tailwind CSS, with a static JSON dataset and no backend.
 ```bash
 npm install
 npm run dev        # http://localhost:5173
-npm run build      # typecheck + data validation + production build
+npm run build      # typecheck + data validation + production build + pre-render
 npm run preview    # serve dist on http://localhost:4173
 ```
 
@@ -136,9 +136,31 @@ QA run reports zero axe-core WCAG A/AA and best-practice violations across the m
 
 ## Deployment
 
-The build output in `dist/` is a static single-page app. `vercel.json` and
-`public/_redirects` (Netlify) rewrite unknown paths to `index.html` so deep links work.
-Update `url` in `src/data/site.json` to the real domain for canonical and Open Graph URLs.
+`npm run build` produces a static site in `dist/`:
+
+1. `vite build` bundles the app.
+2. `vite build --ssr src/entry-server.tsx` builds a server copy of the same routes.
+3. `scripts/prerender.mjs` renders 42 paths (9 pages, 25 cars, 8 stories) to
+   `<path>.html`, each with its own head tags, JSON-LD and router state, and writes
+   1200x630 Open Graph cards to `dist/og/`, `sitemap.xml`, `robots.txt` and `spa.html`.
+
+In the browser, `src/main.tsx` hydrates the pre-rendered markup when it matches the visit
+(no query string) and renders fresh otherwise, for example for a filtered inventory URL.
+The stored comparison is empty on the server and on the first client render, so
+hydration is clean.
+
+- **Vercel**: `vercel.json` enables `cleanUrls` (so `/inventory` serves
+  `inventory.html`) and rewrites every other path to `spa.html`, where the app shows its
+  own 404 page.
+- **Netlify**: `public/_redirects` rewrites unknown paths to `spa.html`; Netlify serves
+  `x.html` for `/x` by default.
+- **Site URL**: canonical, Open Graph, JSON-LD and sitemap URLs use `SITE_URL` (or
+  `VITE_SITE_URL`) if set; on Vercel they fall back to the production domain
+  (`VERCEL_PROJECT_PRODUCTION_URL`), and elsewhere to `url` in `src/data/site.json`.
+  Set `SITE_URL` when using a custom domain.
+
+`npm run preview` serves `dist/` without clean URLs, so open pre-rendered pages there by
+their `.html` path.
 
 ## Credits
 

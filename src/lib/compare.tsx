@@ -1,9 +1,12 @@
-import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
+import { createContext, useContext, useMemo, useState, type ReactNode } from 'react';
 import { getVehicle } from './data';
+import { createStoredList, useStoredList } from './stored';
 import type { Vehicle } from '../types';
 
 export const COMPARE_LIMIT = 3;
-const STORAGE_KEY = 'kuronami:compare';
+// Shared store: the server and the first client render both see an empty list,
+// so pre-rendered pages hydrate cleanly; tabs stay in sync.
+const store = createStoredList('kuronami:compare', { limit: COMPARE_LIMIT, isValid: (s) => Boolean(getVehicle(s)) });
 
 interface CompareState {
   slugs: string[];
@@ -21,30 +24,12 @@ interface CompareState {
 
 const CompareContext = createContext<CompareState | null>(null);
 
-function readStored(): string[] {
-  try {
-    const raw: unknown = JSON.parse(localStorage.getItem(STORAGE_KEY) ?? '[]');
-    return Array.isArray(raw)
-      ? raw.filter((s): s is string => typeof s === 'string' && Boolean(getVehicle(s))).slice(0, COMPARE_LIMIT)
-      : [];
-  } catch {
-    return [];
-  }
-}
-
 const nameOf = (slug: string) => getVehicle(slug)?.fullName ?? 'Vehicle';
 
 export function CompareProvider({ children }: { children: ReactNode }) {
-  const [slugs, setSlugs] = useState<string[]>(readStored);
+  const slugs = useStoredList(store);
+  const setSlugs = store.set;
   const [announcement, setAnnouncement] = useState('');
-
-  useEffect(() => {
-    try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(slugs));
-    } catch {
-      /* storage unavailable: comparison still works for this visit */
-    }
-  }, [slugs]);
 
   const value = useMemo<CompareState>(() => {
     const remove = (slug: string) => {

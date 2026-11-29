@@ -28,6 +28,7 @@ import { VehicleCard } from '../components/vehicle/VehicleCard';
 import { PerformanceMeters } from '../components/vehicle/PerformanceMeters';
 import { Lightbox, type LightboxHandle } from '../components/vehicle/Lightbox';
 import { InquiryCta } from '../components/home/InquiryCta';
+import { vehicleJsonLd } from '../lib/structured';
 import NotFound from './NotFound';
 
 export default function VehicleDetail() {
@@ -39,6 +40,7 @@ export default function VehicleDetail() {
     title: v ? `${v.fullName} (${v.chassisCode}), ${v.year}` : 'Vehicle not found',
     description: v ? `${v.description} ${v.engine.code}, ${v.power.ps} PS, ${formatTransmission(v)}, ${v.drivetrain}.` : 'This vehicle is not in the Kuronami archive.',
     image: v?.image,
+    jsonLd: v ? vehicleJsonLd(v, 'Inventory') : undefined,
   });
 
   if (!v) return <NotFound />;
