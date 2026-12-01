@@ -32,6 +32,10 @@ React, TypeScript and Tailwind CSS, with a static JSON dataset and no backend.
   `src/data/chassis.json`, where only well-documented parts are split out, and
   `validate:data` checks that every car has an entry whose parts spell its code.
   Each detail page links to its own decoding.
+- **Quick search** (Ctrl+K / ⌘K, or the search button in the header): one box for cars,
+  stories, collections, makers, pages and chassis codes (`E-JZA80` finds the Supra and
+  offers to decode it). An ARIA combobox: arrows move, Enter opens, Escape closes.
+  Search logic lives in `src/lib/search.ts`.
 - **Collections** (`/collections`) and **makers** (`/brands`), both generated from the dataset.
 - **Journal** (`/journal`, `/journal/:slug`): eight demo stories with category filter,
   related vehicles and related stories.

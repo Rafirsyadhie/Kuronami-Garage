@@ -3,6 +3,7 @@ import { Outlet, ScrollRestoration, useLocation, useNavigation } from 'react-rou
 import { Header } from './Header';
 import { Footer } from './Footer';
 import { CompareTray } from '../compare/CompareTray';
+import { CommandPalette } from '../search/CommandPalette';
 import { useCompare } from '../../lib/compare';
 
 export function SiteLayout() {
@@ -50,6 +51,7 @@ export function SiteLayout() {
       <Footer />
 
       {trayVisible && <CompareTray />}
+      <CommandPalette />
       <ScrollRestoration />
     </div>
   );

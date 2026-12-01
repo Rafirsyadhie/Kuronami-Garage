@@ -66,7 +66,7 @@ export const activeFilterCount = (f: Filters) => facetKeys.reduce((n, k) => n + 
 
 /* ---------- Search ---------- */
 
-const normalise = (s: string) =>
+export const normalise = (s: string) =>
   s
     .normalize('NFKD')
     .replace(/[̀-ͯ]/g, '')

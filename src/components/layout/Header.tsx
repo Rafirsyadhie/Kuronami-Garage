@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router';
-import { Menu, X, Columns3 } from 'lucide-react';
+import { Menu, X, Columns3, Search } from 'lucide-react';
+import { openPalette } from '../search/CommandPalette';
 import { extraItems, navItems } from './nav';
 import { Wordmark } from './Wordmark';
 import { useCompare } from '../../lib/compare';
@@ -63,6 +64,18 @@ export function Header() {
           </nav>
 
           <div className="flex items-center gap-1">
+            <button
+              type="button"
+              onClick={openPalette}
+              aria-label="Search the site"
+              aria-keyshortcuts="Control+K Meta+K"
+              className="inline-flex min-h-11 items-center gap-2 px-2.5 text-[0.8125rem] font-[620] uppercase tracking-[0.08em] [font-stretch:88%] text-ink-soft transition-colors hover:text-ink"
+            >
+              <Search aria-hidden size={18} strokeWidth={1.6} />
+              <kbd aria-hidden className="hidden border border-line-strong px-1.5 font-sans text-[0.625rem] leading-5 tracking-[0.06em] text-meta xl:block">
+                Ctrl K
+              </kbd>
+            </button>
             <Link
               to="/compare"
               viewTransition
