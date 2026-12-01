@@ -181,7 +181,7 @@ export default function Inventory() {
             <ul className="grid gap-5 sm:grid-cols-2 xl:grid-cols-3">
               {results.map((v, i) => (
                 <li key={v.slug}>
-                  <VehicleCard vehicle={v} priority={i < 3} sizes="(min-width: 1280px) 25vw, (min-width: 640px) 45vw, 92vw" />
+                  <VehicleCard vehicle={v} priority={i === 0} sizes="(min-width: 1280px) 25vw, (min-width: 640px) 45vw, 92vw" />
                 </li>
               ))}
             </ul>

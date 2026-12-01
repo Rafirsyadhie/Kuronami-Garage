@@ -131,7 +131,7 @@ All 83 photographs come from Wikimedia Commons under CC0, public domain, CC BY o
 CC BY-SA licences, as listed on each file page at download time. Each was checked by
 eye to show the correct model, and trim or year where the Commons description states
 it (for example, the Supra entry uses a twin-turbo RZ-S, the RZ's sister trim, not an SZ). They are resized
-and converted to WebP (640/1280/1920 px) with no other edits. Credits appear when the
+and converted to WebP (640/960/1280/1920 px) with no other edits. Credits appear when the
 pointer is over a photograph (or focus is inside it), in the lightbox, and on `/credits`. Photographs show representative examples of each model,
 not specific cars for sale.
 

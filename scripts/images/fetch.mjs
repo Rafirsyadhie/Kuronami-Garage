@@ -19,7 +19,7 @@ const force = process.argv.includes('--force');
 
 const UA = 'KuronamiGarageImageTool/1.0 (portfolio build script)';
 const API = 'https://commons.wikimedia.org/w/api.php';
-const WIDTHS = [640, 1280, 1920];
+const WIDTHS = [640, 960, 1280, 1920];
 const OG_SOURCE = 'bnr32-1';
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
