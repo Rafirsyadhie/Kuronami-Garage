@@ -67,6 +67,8 @@ Requires Node 20+ (developed on Node 24).
 
 | Script | What it does |
 | --- | --- |
+| `npm test` | Unit tests (Vitest) for the pure logic in `src/lib` and the chart helpers |
+| `npm run test:e2e` | End-to-end tests (Playwright) against the built site; run `npm run build` first. `PW_CHANNEL=msedge` (or `chrome`) reuses an installed browser |
 | `npm run check` | TypeScript (`tsc -b`) plus `scripts/validate-data.mjs` |
 | `npm run validate:data` | Referential checks: brands, collections, images, related vehicles, cover/month features, chassis-code entries, subset-font coverage |
 | `npm run images:fetch` | Downloads the photos listed in `scripts/images/picks.json` from Wikimedia Commons, writes WebP sizes to `public/images/photos/` and regenerates `src/data/images.json` |
@@ -108,6 +110,20 @@ figures are compared.
 
 Specifications are catalogue figures for the stated model year. Where a detail was not
 certain it was left out rather than estimated.
+
+## Testing
+
+- **Unit** (`src/**/*.test.ts`, Vitest): URL filter state, faceted filtering and counts,
+  search normalisation (`gtr` finds GT-R, `makinen` finds Mäkinen), sorting, the chassis
+  decoder (prefixes, suggestions, every code spelled by its parts), quick search ordering,
+  unit conversions and the chart scales.
+- **End-to-end** (`e2e/`, Playwright): runs against `dist/` served like Vercel by
+  `scripts/serve-dist.mjs`. Checks that pre-rendered pages ship markup, head tags and
+  JSON-LD and hydrate with no console errors (desktop and a phone viewport), inventory
+  filters and search, the comparison surviving a reload, Ctrl+K search, the decoder, the
+  chart tooltips, axis switch and table views, and the 404 fallback. Every test fails on any
+  console error, and navigation waits for `html[data-ready]`, set once React is
+  interactive, so tests never click markup that has not hydrated yet.
 
 ## Images
 

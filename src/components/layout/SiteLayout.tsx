@@ -13,6 +13,11 @@ export function SiteLayout() {
   const mainRef = useRef<HTMLElement>(null);
   const firstRender = useRef(true);
 
+  // Marks the app as interactive (hydrated or rendered); E2E tests wait for it.
+  useEffect(() => {
+    document.documentElement.dataset.ready = 'true';
+  }, []);
+
   // Move focus to the new page's content on route changes so keyboard and
   // screen-reader users start at the top of what changed.
   useEffect(() => {

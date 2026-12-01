@@ -15,3 +15,8 @@ skills-lock.json
 .DS_Store
 
 dist-ssr
+
+# test output
+test-results
+playwright-report
+.lighthouseci
