@@ -69,6 +69,7 @@ Requires Node 20+ (developed on Node 24).
 | --- | --- |
 | `npm test` | Unit tests (Vitest) for the pure logic in `src/lib` and the chart helpers |
 | `npm run test:e2e` | End-to-end tests (Playwright) against the built site; run `npm run build` first. `PW_CHANNEL=msedge` (or `chrome`) reuses an installed browser |
+| `npm run lighthouse` | Lighthouse CI against the built site with the budgets in `lighthouserc.json` (`CHROME_PATH` can point at Edge or Chrome) |
 | `npm run check` | TypeScript (`tsc -b`) plus `scripts/validate-data.mjs` |
 | `npm run validate:data` | Referential checks: brands, collections, images, related vehicles, cover/month features, chassis-code entries, subset-font coverage |
 | `npm run images:fetch` | Downloads the photos listed in `scripts/images/picks.json` from Wikimedia Commons, writes WebP sizes to `public/images/photos/` and regenerates `src/data/images.json` |
@@ -124,6 +125,20 @@ certain it was left out rather than estimated.
   chart tooltips, axis switch and table views, and the 404 fallback. Every test fails on any
   console error, and navigation waits for `html[data-ready]`, set once React is
   interactive, so tests never click markup that has not hydrated yet.
+
+## Continuous integration
+
+`.github/workflows/ci.yml` runs on every push to `main` and every pull request:
+
+1. **checks**: `npm ci`, `npm run build` (typecheck, data validation, build, pre-render)
+   and `npm test`; the built `dist/` is shared with the next two jobs.
+2. **e2e**: installs Chromium and runs `npm run test:e2e`; the Playwright report is
+   uploaded when a test fails.
+3. **lighthouse**: `npm run lighthouse` (Lighthouse CI) on five pages, three runs each,
+   served like Vercel. Budgets in `lighthouserc.json`, median run: accessibility, best
+   practices and SEO >= 0.95 and CLS <= 0.1 fail the build; performance >= 0.75 fails it
+   too (measured 0.78-0.83 on the photo-led pages under simulated mobile Slow 4G);
+   LCP > 4 s and TBT > 200 ms warn. Reports are uploaded as an artifact.
 
 ## Images
 
