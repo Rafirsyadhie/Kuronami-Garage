@@ -73,6 +73,7 @@ for (const a of articles) {
   imageExists(a.cover, where);
   for (const s of a.relatedVehicles) if (!slugs.has(s)) fail(`${where}: unknown related vehicle ${s}`);
   for (const b of a.blocks) if (b.type === 'figure') imageExists(b.image, `${where} figure`);
+  for (const b of a.blocks) if (b.type === 'chart' && !['280ps'].includes(b.chart)) fail(`${where}: unknown chart "${b.chart}"`);
 }
 if (!articleSlugs.has(site.cover.article)) fail(`site.cover.article: unknown article ${site.cover.article}`);
 

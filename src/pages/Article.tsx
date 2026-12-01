@@ -8,6 +8,7 @@ import { SectionHead } from '../components/ui/SectionHead';
 import { Nb } from '../components/ui/Nb';
 import { ArticleCard } from '../components/journal/ArticleCard';
 import { articleJsonLd } from '../lib/structured';
+import { AgreementChart } from '../components/charts/AgreementChart';
 import NotFound from './NotFound';
 
 function Block({ block }: { block: ArticleBlock }) {
@@ -35,6 +36,12 @@ function Block({ block }: { block: ArticleBlock }) {
             </li>
           ))}
         </ul>
+      );
+    case 'chart':
+      return (
+        <div className="my-10 text-base leading-normal text-ink">
+          <AgreementChart compact />
+        </div>
       );
     case 'figure': {
       const img = getImage(block.image);

@@ -41,6 +41,16 @@ export function Footer() {
                 </Link>
               </li>
               <li>
+                <Link to="/timeline" viewTransition className={linkCls}>
+                  Timeline
+                </Link>
+              </li>
+              <li>
+                <Link to="/numbers" viewTransition className={linkCls}>
+                  In numbers
+                </Link>
+              </li>
+              <li>
                 <Link to="/decoder" viewTransition className={linkCls}>
                   Code decoder
                 </Link>

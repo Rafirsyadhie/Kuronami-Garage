@@ -95,7 +95,9 @@ export type ArticleBlock =
   | { type: 'h2'; text: string }
   | { type: 'quote'; text: string; cite?: string }
   | { type: 'list'; items: string[] }
-  | { type: 'figure'; image: string };
+  | { type: 'figure'; image: string }
+  /** An interactive chart; `chart` names one from src/components/charts. */
+  | { type: 'chart'; chart: '280ps' };
 
 export type ArticleCategory = 'History' | 'Culture' | 'Technical' | 'Motorsport' | 'Profile';
 

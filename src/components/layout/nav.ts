@@ -9,6 +9,8 @@ export const navItems = [
 
 /** Secondary destinations listed under the main links in the mobile menu. */
 export const extraItems = [
+  { to: '/timeline', label: 'Timeline' },
+  { to: '/numbers', label: 'In numbers' },
   { to: '/decoder', label: 'Code decoder' },
   { to: '/compare', label: 'Compare' },
 ] as const;

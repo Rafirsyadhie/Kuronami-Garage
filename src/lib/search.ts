@@ -23,6 +23,8 @@ export interface SearchResult {
 export const pages: SearchResult[] = [
   { id: 'page-home', kind: 'page', title: 'Home', detail: 'The cover and this issue', to: '/' },
   { id: 'page-inventory', kind: 'page', title: 'Inventory', detail: `All ${vehicles.length} cars, with filters`, to: '/inventory' },
+  { id: 'page-timeline', kind: 'page', title: 'Timeline', detail: 'Every car on one line, by maker and year', to: '/timeline' },
+  { id: 'page-numbers', kind: 'page', title: 'The archive in numbers', detail: 'Power, torque and the 280 PS era', to: '/numbers' },
   { id: 'page-decoder', kind: 'page', title: 'Chassis code decoder', detail: 'What BNR32 or JZA80 means', to: '/decoder' },
   { id: 'page-compare', kind: 'page', title: 'Compare', detail: 'Up to three cars side by side', to: '/compare' },
   { id: 'page-collections', kind: 'page', title: 'Collections', detail: 'Five editorial collections', to: '/collections' },

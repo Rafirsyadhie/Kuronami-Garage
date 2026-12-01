@@ -37,6 +37,7 @@
       { "type": "p", "text": "For fifteen years, almost every fast Japanese car claimed exactly the same peak output: 280 PS. It was not a coincidence of engineering. It was a voluntary limit agreed among Japanese manufacturers at the end of the 1980s, when road safety and the public image of speed were under scrutiny." },
       { "type": "h2", "text": "Where the number came from" },
       { "type": "p", "text": "The ceiling was set in 1989, and the Nissan Fairlady Z (Z32) Twin Turbo was the first car to reach it. Within a few years the Skyline GT-R, Supra, NSX, GTO, Lancer Evolution and Impreza WRX STi had all arrived at the same figure, and the RX-7 joined them in 1999." },
+      { "type": "chart", "chart": "280ps" },
       { "type": "p", "text": "The agreement covered what manufacturers would publish, not what their engines could do. Catalogue figures stayed fixed while torque, response and real-world pace kept rising, and it was widely believed that some engines produced more than the published number." },
       { "type": "quote", "text": "The number on the brochure stayed still. Everything around it kept moving." },
       { "type": "h2", "text": "Competing in the margins" },

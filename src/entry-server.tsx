@@ -18,6 +18,8 @@ export const prerenderPaths = [
   '/contact',
   '/credits',
   '/decoder',
+  '/timeline',
+  '/numbers',
   ...vehicles.map((v) => `/inventory/${v.slug}`),
   ...articles.map((a) => `/journal/${a.slug}`),
 ];

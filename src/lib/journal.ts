@@ -12,7 +12,7 @@ export const getArticle = (slug: string | undefined) => articles.find((a) => a.s
 export function readMinutes(a: Article) {
   const words = a.blocks.reduce((n, b) => {
     if (b.type === 'list') return n + b.items.join(' ').split(/\s+/).length;
-    if (b.type === 'figure') return n;
+    if (b.type === 'figure' || b.type === 'chart') return n;
     return n + b.text.split(/\s+/).length;
   }, a.dek.split(/\s+/).length);
   return Math.max(2, Math.round(words / 220));

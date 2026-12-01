@@ -32,6 +32,17 @@ React, TypeScript and Tailwind CSS, with a static JSON dataset and no backend.
   `src/data/chassis.json`, where only well-documented parts are split out, and
   `validate:data` checks that every car has an entry whose parts spell its code.
   Each detail page links to its own decoding.
+- **Timeline** (`/timeline`): every car on one time axis, one lane per maker; a track shows
+  each generation's production span, the 280 PS years are shaded, and hovering or tabbing
+  to a car fills a detail card. A by-decade list below is the text equivalent.
+- **The archive in numbers** (`/numbers`): headline figures, the 280 PS chart (catalogue
+  power by model year, the agreement-era cars in the accent, everything else grey) and a
+  power scatter whose vertical axis switches between torque and PS per litre. The 280 PS
+  chart also sits inside its journal story (an article block of type `chart`).
+  Charts are plain SVG (`src/components/charts/`): one y-axis, hairline grid, selective
+  direct labels that never cover another dot, a 24px hit area per dot with the same
+  tooltip on hover and keyboard focus, overlapping dots spread apart, and a
+  "View as table" twin. The accent and grey pair was checked for colour-blind separation.
 - **Quick search** (Ctrl+K / ⌘K, or the search button in the header): one box for cars,
   stories, collections, makers, pages and chassis codes (`E-JZA80` finds the Supra and
   offers to decode it). An ARIA combobox: arrows move, Enter opens, Escape closes.
