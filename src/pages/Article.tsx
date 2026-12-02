@@ -144,7 +144,7 @@ export default function Article() {
         </div>
 
         <aside aria-labelledby="in-story" className="lg:col-span-3 lg:col-start-10">
-          <div className="lg:sticky lg:top-24">
+          <div className="lg:sticky lg:top-32">
             <h2 id="in-story" className="t-label border-b-2 border-ink pb-2">
               Cars in this story
             </h2>

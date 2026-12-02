@@ -157,7 +157,7 @@ export default function Inventory() {
 
       <div className="mt-6 grid gap-10 lg:grid-cols-[15.5rem_1fr] xl:grid-cols-[17rem_1fr]">
         <aside aria-label="Filters" className="hidden lg:block">
-          <div className="sticky top-24 max-h-[calc(100svh-7rem)] overflow-y-auto pb-6 pr-1">
+          <div className="sticky top-32 max-h-[calc(100svh-9rem)] overflow-y-auto pb-6 pr-1">
             <h2 className="t-label mb-3 flex items-center justify-between">
               Filter the archive
               {facetCount > 0 && (

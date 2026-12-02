@@ -29,86 +29,89 @@ export function Header() {
 
   return (
     <>
-      <aside aria-label="Issue" className="hidden border-b border-line bg-paper md:block">
-        <div className="shell flex h-8 items-center justify-between t-label text-meta">
-          <p className="t-num">
-            Issue No. {issue.number} <span aria-hidden>—</span> {issue.month} {issue.year}
-          </p>
-          <p>{site.tagline}</p>
-        </div>
-      </aside>
-
-      <header className="sticky top-0 z-40 border-b border-ink bg-paper/95 backdrop-blur-[2px] supports-[backdrop-filter]:bg-paper/90">
-        <div className="shell flex h-16 items-center justify-between gap-6">
-          <Wordmark />
-
-          <nav aria-label="Primary" className="hidden lg:block">
-            <ul className="flex items-center gap-1">
-              {navItems.map((item) => (
-                <li key={item.to}>
-                  <NavLink
-                    to={item.to}
-                    end={item.end}
-                    viewTransition
-                    className={({ isActive }) =>
-                      `relative inline-flex h-16 items-center px-3 text-[0.8125rem] font-[620] uppercase tracking-[0.08em] [font-stretch:88%] transition-colors duration-150 after:absolute after:inset-x-3 after:bottom-[-1px] after:h-[3px] after:origin-left after:bg-vermilion after:transition-transform after:duration-300 after:ease-[var(--ease-out-strong)] ${
-                        isActive ? 'text-ink after:scale-x-100' : 'text-ink-soft hover:text-ink after:scale-x-0'
-                      }`
-                    }
-                  >
-                    {item.label}
-                  </NavLink>
-                </li>
-              ))}
-            </ul>
-          </nav>
-
-          <div className="flex items-center gap-1">
-            <button
-              type="button"
-              onClick={openPalette}
-              aria-label="Search the site"
-              aria-keyshortcuts="Control+K Meta+K"
-              className="inline-flex min-h-11 items-center gap-2 px-2.5 text-[0.8125rem] font-[620] uppercase tracking-[0.08em] [font-stretch:88%] text-ink-soft transition-colors hover:text-ink"
-            >
-              <Search aria-hidden size={18} strokeWidth={1.6} />
-              <kbd aria-hidden className="hidden border border-line-strong px-1.5 font-sans text-[0.625rem] leading-5 tracking-[0.06em] text-meta xl:block">
-                Ctrl K
-              </kbd>
-            </button>
-            <Link
-              to="/compare"
-              viewTransition
-              className="inline-flex min-h-11 items-center gap-2 px-2.5 text-[0.8125rem] font-[620] uppercase tracking-[0.08em] [font-stretch:88%] text-ink-soft transition-colors hover:text-ink"
-              aria-label={`Compare vehicles, ${slugs.length} selected`}
-            >
-              <Columns3 aria-hidden size={18} strokeWidth={1.6} />
-              <span className="hidden sm:inline">Compare</span>
-              <span
-                className={`t-num grid min-w-5 place-items-center px-1 text-[0.6875rem] leading-5 ${
-                  slugs.length ? 'bg-vermilion-deep text-white' : 'bg-paper-deep text-meta'
-                }`}
-              >
-                {slugs.length}
-              </span>
-            </Link>
-            <button
-              type="button"
-              className="inline-flex size-11 items-center justify-center lg:hidden"
-              aria-label="Open menu"
-              aria-haspopup="dialog"
-              aria-expanded={open}
-              aria-controls="mobile-menu"
-              onClick={() => {
-                dialogRef.current?.showModal();
-                setOpen(true);
-              }}
-            >
-              <Menu aria-hidden size={24} strokeWidth={1.6} />
-            </button>
+      {/* The issue strip and the header stick together as one block. */}
+      <div className="sticky top-0 z-40">
+        <aside aria-label="Issue" className="hidden border-b border-line bg-paper md:block">
+          <div className="shell flex h-8 items-center justify-between t-label text-meta">
+            <p className="t-num">
+              Issue No. {issue.number} <span aria-hidden>—</span> {issue.month} {issue.year}
+            </p>
+            <p>{site.tagline}</p>
           </div>
-        </div>
-      </header>
+        </aside>
+
+        <header className="border-b border-ink bg-paper/95 backdrop-blur-[2px] supports-[backdrop-filter]:bg-paper/90">
+          <div className="shell flex h-16 items-center justify-between gap-6">
+            <Wordmark />
+
+            <nav aria-label="Primary" className="hidden lg:block">
+              <ul className="flex items-center gap-1">
+                {navItems.map((item) => (
+                  <li key={item.to}>
+                    <NavLink
+                      to={item.to}
+                      end={item.end}
+                      viewTransition
+                      className={({ isActive }) =>
+                        `relative inline-flex h-16 items-center px-3 text-[0.8125rem] font-[620] uppercase tracking-[0.08em] [font-stretch:88%] transition-colors duration-150 after:absolute after:inset-x-3 after:bottom-[-1px] after:h-[3px] after:origin-left after:bg-vermilion after:transition-transform after:duration-300 after:ease-[var(--ease-out-strong)] ${
+                          isActive ? 'text-ink after:scale-x-100' : 'text-ink-soft hover:text-ink after:scale-x-0'
+                        }`
+                      }
+                    >
+                      {item.label}
+                    </NavLink>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+
+            <div className="flex items-center gap-1">
+              <button
+                type="button"
+                onClick={openPalette}
+                aria-label="Search the site"
+                aria-keyshortcuts="Control+K Meta+K"
+                className="inline-flex min-h-11 items-center gap-2 px-2.5 text-[0.8125rem] font-[620] uppercase tracking-[0.08em] [font-stretch:88%] text-ink-soft transition-colors hover:text-ink"
+              >
+                <Search aria-hidden size={18} strokeWidth={1.6} />
+                <kbd aria-hidden className="hidden border border-line-strong px-1.5 font-sans text-[0.625rem] leading-5 tracking-[0.06em] text-meta xl:block">
+                  Ctrl K
+                </kbd>
+              </button>
+              <Link
+                to="/compare"
+                viewTransition
+                className="inline-flex min-h-11 items-center gap-2 px-2.5 text-[0.8125rem] font-[620] uppercase tracking-[0.08em] [font-stretch:88%] text-ink-soft transition-colors hover:text-ink"
+                aria-label={`Compare vehicles, ${slugs.length} selected`}
+              >
+                <Columns3 aria-hidden size={18} strokeWidth={1.6} />
+                <span className="hidden sm:inline">Compare</span>
+                <span
+                  className={`t-num grid min-w-5 place-items-center px-1 text-[0.6875rem] leading-5 ${
+                    slugs.length ? 'bg-vermilion-deep text-white' : 'bg-paper-deep text-meta'
+                  }`}
+                >
+                  {slugs.length}
+                </span>
+              </Link>
+              <button
+                type="button"
+                className="inline-flex size-11 items-center justify-center lg:hidden"
+                aria-label="Open menu"
+                aria-haspopup="dialog"
+                aria-expanded={open}
+                aria-controls="mobile-menu"
+                onClick={() => {
+                  dialogRef.current?.showModal();
+                  setOpen(true);
+                }}
+              >
+                <Menu aria-hidden size={24} strokeWidth={1.6} />
+              </button>
+            </div>
+          </div>
+        </header>
+      </div>
 
       <dialog
         id="mobile-menu"

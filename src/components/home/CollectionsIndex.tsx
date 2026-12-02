@@ -70,7 +70,7 @@ export function CollectionsIndex() {
         </ol>
 
         <aside aria-hidden className="hidden lg:col-span-5 lg:block">
-          <div className="sticky top-24">
+          <div className="sticky top-32">
             <div className="relative aspect-[5/4] overflow-hidden bg-paper-deep">
               {collections.map((c, i) => (
                 <div

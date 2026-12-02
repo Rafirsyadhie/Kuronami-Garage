@@ -37,7 +37,7 @@ export default function Collections() {
           const list = vehiclesInCollection(c.id);
           const flip = i % 2 === 1;
           return (
-            <section key={c.id} id={c.id} aria-labelledby={`${c.id}-title`} className="scroll-mt-28 border-t-2 border-ink pt-6">
+            <section key={c.id} id={c.id} aria-labelledby={`${c.id}-title`} className="scroll-mt-28 md:scroll-mt-36 border-t-2 border-ink pt-6">
               <div className="grid gap-10 lg:grid-cols-12 lg:gap-12">
                 <figure className={`lg:col-span-6 ${flip ? 'lg:order-2' : ''}`}>
                   <div className="credit-host relative aspect-[4/3] overflow-hidden bg-paper-deep">

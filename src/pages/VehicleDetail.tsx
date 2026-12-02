@@ -197,7 +197,7 @@ export default function VehicleDetail() {
         </div>
 
         <aside className="lg:col-span-5" aria-label="Specification and actions">
-          <div className="border border-ink bg-white p-5 sm:p-6 lg:sticky lg:top-24">
+          <div className="border border-ink bg-white p-5 sm:p-6 lg:sticky lg:top-32">
             <div className="flex items-baseline justify-between">
               <p className="t-label text-meta">Specification</p>
               <span className="t-code text-lg text-vermilion-deep">{v.chassisCode}</span>
