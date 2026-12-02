@@ -3,6 +3,7 @@ import { CoverHero } from '../components/home/CoverHero';
 import { CollectionsIndex } from '../components/home/CollectionsIndex';
 import { BrandDirectory } from '../components/home/BrandDirectory';
 import { CuratedInventory } from '../components/home/CuratedInventory';
+import { ExploreArchive } from '../components/home/ExploreArchive';
 import { JournalPreview } from '../components/home/JournalPreview';
 import { CarOfTheMonth } from '../components/home/CarOfTheMonth';
 import { InquiryCta } from '../components/home/InquiryCta';
@@ -20,6 +21,7 @@ export default function Home() {
       <CollectionsIndex />
       <BrandDirectory />
       <CuratedInventory />
+      <ExploreArchive />
       <JournalPreview />
       <CarOfTheMonth />
       <InquiryCta />

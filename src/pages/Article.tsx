@@ -1,4 +1,5 @@
 import { Link, useParams } from 'react-router';
+import { ArrowRight } from 'lucide-react';
 import { useDocumentMeta } from '../lib/meta';
 import { formatDate, getArticle, readMinutes, relatedArticles } from '../lib/journal';
 import { displayName, getBrand, getImage, getVehicle } from '../lib/data';
@@ -41,6 +42,9 @@ function Block({ block }: { block: ArticleBlock }) {
       return (
         <div className="my-10 text-base leading-normal text-ink">
           <AgreementChart compact />
+          <Link to="/numbers" viewTransition className="link-rule mt-4">
+            More charts in The archive in numbers <ArrowRight aria-hidden size={15} strokeWidth={1.75} />
+          </Link>
         </div>
       );
     case 'figure': {

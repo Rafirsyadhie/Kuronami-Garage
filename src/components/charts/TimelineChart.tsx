@@ -1,5 +1,5 @@
-import { useState } from 'react';
-import { Link } from 'react-router';
+import { useEffect, useState } from 'react';
+import { Link, useSearchParams } from 'react-router';
 import { ArrowRight } from 'lucide-react';
 import { activeBrands, displayName, getBrand, vehicles, vehiclesByBrand } from '../../lib/data';
 import { Photo } from '../ui/Photo';
@@ -7,9 +7,11 @@ import { CURRENT_YEAR, chartColor as c, linear, productionSpan, ticks, useWidth 
 import { AGREEMENT } from './AgreementChart';
 
 const ROW = 46;
-const M = { top: 34, right: 24, bottom: 34, left: 112 };
+// Maker names sit in their own column outside the scrolling plot, so they stay
+// in view when a phone scrolls the years sideways.
+const M = { top: 34, right: 24, bottom: 34, left: 14 };
 const START = 1965;
-const MIN_WIDTH = 760;
+const MIN_WIDTH = 660;
 
 /**
  * Every car on one time axis, one lane per maker. The thin track is the
@@ -18,16 +20,39 @@ const MIN_WIDTH = 760;
  */
 export function TimelineChart() {
   const [ref, measured] = useWidth<HTMLDivElement>(960);
-  const [active, setActive] = useState<string>(vehicles[0].slug);
+  // ?car=<slug> (linked from each detail page) opens the timeline on that car.
+  const [params] = useSearchParams();
+  const requested = vehicles.find((x) => x.slug === params.get('car'))?.slug;
+  const [active, setActive] = useState<string>(requested ?? vehicles[0].slug);
   const w = Math.max(measured, MIN_WIDTH);
   const height = M.top + activeBrands.length * ROW + M.bottom;
   const sx = linear(START, CURRENT_YEAR, M.left, w - M.right);
   const v = vehicles.find((x) => x.slug === active)!;
+
+  // On narrow screens the chart scrolls sideways: bring the requested car into view.
+  useEffect(() => {
+    const el = ref.current;
+    if (!requested || !el || el.scrollWidth <= el.clientWidth) return;
+    el.scrollLeft = sx(vehicles.find((x) => x.slug === requested)!.year) - el.clientWidth / 2;
+    // Re-runs when the measured width settles, so the scroll position uses the real layout.
+  }, [requested, measured]);
   const [from, to] = productionSpan(v);
 
   return (
     <div>
-      <div ref={ref} className="-mx-5 overflow-x-auto px-5 [contain:inline-size] md:mx-0 md:px-0" tabIndex={-1}>
+      <div className="flex">
+      <div aria-hidden className="relative w-24 shrink-0 sm:w-28" style={{ height }}>
+        {activeBrands.map((b, row) => (
+          <span
+            key={b.id}
+            className="absolute right-0 -translate-y-1/2 text-[0.75rem] font-[680] uppercase tracking-[0.02em] text-ink"
+            style={{ top: M.top + row * ROW + ROW / 2 }}
+          >
+            {b.name}
+          </span>
+        ))}
+      </div>
+      <div ref={ref} className="-mr-5 min-w-0 flex-1 overflow-x-auto pr-5 [contain:inline-size] md:mr-0 md:pr-0" tabIndex={-1}>
         <svg width={w} height={height} role="group" aria-label="Timeline of every car in the archive, one row per maker. Each dot links to its car." className="block">
           <g aria-hidden>
             <rect x={sx(AGREEMENT.from)} y={M.top - 6} width={sx(AGREEMENT.to) - sx(AGREEMENT.from)} height={height - M.top - M.bottom + 12} fill={c.bandOnPaper} />
@@ -49,9 +74,6 @@ export function TimelineChart() {
             return (
               <g key={b.id}>
                 <line aria-hidden x1={M.left} x2={w - M.right} y1={cy} y2={cy} stroke={c.grid} />
-                <text aria-hidden x={M.left - 14} y={cy} dy="0.32em" textAnchor="end" fontSize={12} fill={c.ink} fontWeight={680} className="uppercase">
-                  {b.name}
-                </text>
                 {/* Production-span tracks: a passive layer under the dots, so overlapping spans never steal the pointer. */}
                 <g aria-hidden pointerEvents="none">
                   {vehiclesByBrand(b.id).map((car) => {
@@ -102,6 +124,7 @@ export function TimelineChart() {
             );
           })}
         </svg>
+      </div>
       </div>
       <p className="t-label mt-2 text-meta md:hidden" aria-hidden>
         Scroll sideways to see every year →

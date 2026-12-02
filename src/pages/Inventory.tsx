@@ -1,6 +1,6 @@
 import { useMemo, useRef } from 'react';
-import { useSearchParams } from 'react-router';
-import { LayoutGrid, List, Search, SlidersHorizontal, X } from 'lucide-react';
+import { Link, useSearchParams } from 'react-router';
+import { ArrowRight, LayoutGrid, List, Search, SlidersHorizontal, X } from 'lucide-react';
 import { useDocumentMeta } from '../lib/meta';
 import { vehicles } from '../lib/data';
 import {
@@ -63,6 +63,14 @@ export default function Inventory() {
       <p className="mt-5 max-w-2xl text-[1.0625rem] leading-relaxed text-ink-soft">
         Every car in the Kuronami archive, with catalogue specifications. Search by name, maker or chassis code, narrow by
         collection or era, and add up to three cars to a side-by-side comparison. Listings are illustrative.
+      </p>
+      <p className="mt-3 flex flex-wrap gap-x-6 gap-y-2">
+        <Link to="/timeline" viewTransition className="link-rule">
+          See every car on the timeline <ArrowRight aria-hidden size={15} strokeWidth={1.75} />
+        </Link>
+        <Link to="/numbers" viewTransition className="link-rule">
+          Compare them in charts <ArrowRight aria-hidden size={15} strokeWidth={1.75} />
+        </Link>
       </p>
 
       {/* Toolbar */}

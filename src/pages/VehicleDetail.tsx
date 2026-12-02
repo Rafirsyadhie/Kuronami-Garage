@@ -186,7 +186,12 @@ export default function VehicleDetail() {
               Generation
             </h2>
             <p className="t-display mt-3 text-xl">{v.generation}</p>
-            <p className="mt-1 t-num text-sm text-meta">Built {v.productionYears}</p>
+            <p className="mt-1 flex flex-wrap items-baseline gap-x-4 gap-y-1 text-sm text-meta">
+              <span className="t-num">Built {v.productionYears}</span>
+              <Link to={`/timeline?car=${v.slug}`} viewTransition className="link-rule">
+                See it on the timeline <ArrowRight aria-hidden size={14} strokeWidth={1.75} />
+              </Link>
+            </p>
             <p className="mt-4 leading-relaxed text-ink-soft">{v.generationNotes}</p>
           </section>
         </div>

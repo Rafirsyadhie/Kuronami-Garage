@@ -114,3 +114,32 @@ test.describe('charts', () => {
     await expect(page.getByText('built 1991–2002')).toBeVisible();
   });
 });
+
+test.describe('ways into the timeline, charts and decoder', () => {
+  test('the homepage links to all three', async ({ page }) => {
+    await page.goto('/');
+    const section = page.getByRole('region', { name: 'Other ways into the archive' });
+    for (const [name, url] of [
+      ['Six decades on one line', /\/timeline$/],
+      ['The archive in numbers', /\/numbers$/],
+      ['What does BNR32 mean?', /\/decoder$/],
+    ] as const) {
+      await page.goto('/');
+      await section.getByRole('link', { name: new RegExp(name.replace('?', '\?')) }).click();
+      await expect(page).toHaveURL(url);
+    }
+  });
+
+  test('a detail page opens the timeline on its own car', async ({ page }) => {
+    await page.goto('/inventory/mazda-rx-7-spirit-r-type-a-fd3s');
+    await page.getByRole('link', { name: 'See it on the timeline' }).click();
+    await expect(page).toHaveURL(/\/timeline\?car=mazda-rx-7-spirit-r-type-a-fd3s$/);
+    await expect(page.getByText('built 1991–2002')).toBeVisible();
+  });
+
+  test('the 280 PS story links to the charts', async ({ page }) => {
+    await page.goto('/journal/the-280-ps-gentlemens-agreement');
+    await page.getByRole('link', { name: /More charts in The archive in numbers/ }).click();
+    await expect(page).toHaveURL(/\/numbers$/);
+  });
+});

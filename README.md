@@ -43,6 +43,10 @@ React, TypeScript and Tailwind CSS, with a static JSON dataset and no backend.
   direct labels that never cover another dot, a 24px hit area per dot with the same
   tooltip on hover and keyboard focus, overlapping dots spread apart, and a
   "View as table" twin. The accent and grey pair was checked for colour-blind separation.
+- **Finding them**: an "Other ways into the archive" section on the homepage links to the
+  timeline, the charts and the decoder; each detail page links to its car on the timeline
+  (`/timeline?car=<slug>`, scrolled into view on phones); the inventory links to the
+  timeline and charts; the 280 PS story links to the charts.
 - **Quick search** (Ctrl+K / ⌘K, or the search button in the header): one box for cars,
   stories, collections, makers, pages and chassis codes (`E-JZA80` finds the Supra and
   offers to decode it). An ARIA combobox: arrows move, Enter opens, Escape closes.
